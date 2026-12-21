@@ -2,17 +2,59 @@
 # Angelegt in lernapps/geschichte-weimarer-republik (#520). #521 (NS-Diktatur) und #524 (Grundgesetz) übernehmen diese Datei.
 # Artikel: 20 (Reichstag, Wahl), 41 (Reichspräsident, Wahl), 25 (Auflösung), 48 (Notverordnungen), 53 (Kanzler), 54 (Misstrauen).
 kaesten:
-  - { id: volk, art: volk, platz: unten, name: { de: "Wahlberechtigte", en: "Voters" }, zeile: { de: "Männer und Frauen ab 20 Jahren", en: "men and women from age 20" }, satzVon: { de: "Die Wahlberechtigten", en: "The voters" }, satzNach: { de: "die Wahlberechtigten", en: "the voters" }, mehrzahl: true }
-  - { id: reichstag, art: versammlung, platz: links, name: { de: "Reichstag", en: "Reichstag" }, zeile: { de: "Parlament, Wahl alle 4 Jahre", en: "parliament, elected every 4 years" }, satzVon: { de: "Der Reichstag", en: "The Reichstag" }, satzNach: { de: "den Reichstag", en: "the Reichstag" } }
-  - { id: praesident, art: herrscher, platz: oben, name: { de: "Reichspräsident", en: "Reich President" }, zeile: { de: "Wahl alle 7 Jahre", en: "elected every 7 years" }, satzVon: { de: "Der Reichspräsident", en: "The Reich President" }, satzNach: { de: "den Reichspräsidenten", en: "the Reich President" } }
-  - { id: kanzler, art: amt, platz: rechts, name: { de: "Reichskanzler und Minister", en: "Chancellor and ministers" }, zeile: { de: "die Regierung", en: "the government" }, satzVon: { de: "Der Reichskanzler", en: "The Chancellor" }, satzNach: { de: "den Reichskanzler", en: "the Chancellor" } }
-  - { id: notverordnung, art: amt, platz: mitte, name: { de: "Notverordnungen", en: "Emergency decrees" }, zeile: { de: "Artikel 48", en: "Article 48" }, satzVon: { de: "Notverordnungen", en: "Emergency decrees" }, satzNach: { de: "Notverordnungen", en: "emergency decrees" }, mehrzahl: true }
+  - {
+      id: volk,
+      art: volk,
+      platz: unten,
+      name: { de: "Wahlberechtigte", en: "Voters" },
+      zeile: { de: "Männer und Frauen ab 20 Jahren", en: "men and women from age 20" },
+      satzVon: { de: "Die Wahlberechtigten", en: "The voters" },
+      satzNach: { de: "die Wahlberechtigten", en: "the voters" },
+      mehrzahl: true,
+    }
+  - {
+      id: reichstag,
+      art: versammlung,
+      platz: links,
+      name: { de: "Reichstag", en: "Reichstag" },
+      zeile: { de: "Parlament, Wahl alle 4 Jahre", en: "parliament, elected every 4 years" },
+      satzVon: { de: "Der Reichstag", en: "The Reichstag" },
+      satzNach: { de: "den Reichstag", en: "the Reichstag" },
+    }
+  - {
+      id: praesident,
+      art: herrscher,
+      platz: oben,
+      name: { de: "Reichspräsident", en: "Reich President" },
+      zeile: { de: "Wahl alle 7 Jahre", en: "elected every 7 years" },
+      satzVon: { de: "Der Reichspräsident", en: "The Reich President" },
+      satzNach: { de: "den Reichspräsidenten", en: "the Reich President" },
+    }
+  - {
+      id: kanzler,
+      art: amt,
+      platz: rechts,
+      name: { de: "Reichskanzler und Minister", en: "Chancellor and ministers" },
+      zeile: { de: "die Regierung", en: "the government" },
+      satzVon: { de: "Der Reichskanzler", en: "The Chancellor" },
+      satzNach: { de: "den Reichskanzler", en: "the Chancellor" },
+    }
+  - {
+      id: notverordnung,
+      art: amt,
+      platz: mitte,
+      name: { de: "Notverordnungen", en: "Emergency decrees" },
+      zeile: { de: "Artikel 48", en: "Article 48" },
+      satzVon: { de: "Notverordnungen", en: "Emergency decrees" },
+      satzNach: { de: "Notverordnungen", en: "emergency decrees" },
+      mehrzahl: true,
+    }
 pfeile:
   - { von: volk, nach: reichstag, verb: waehlt }
   - { von: volk, nach: praesident, verb: waehlt }
   - { von: praesident, nach: kanzler, verb: ernennt }
   - { von: praesident, nach: kanzler, verb: entlaesst }
-  - { von: reichstag, nach: kanzler, verb: kontrolliert }
+  - { von: reichstag, nach: kanzler, verb: stuerzt }
   - { von: praesident, nach: reichstag, verb: loest-auf }
   - { von: praesident, nach: notverordnung, verb: erlaesst }
   - { von: reichstag, nach: notverordnung, verb: hebt-auf }
@@ -20,10 +62,25 @@ verben:
   - { id: waehlt, text: { de: wählt, en: elects }, mehr: { de: wählen, en: elect } }
   - { id: ernennt, text: { de: ernennt, en: appoints }, mehr: { de: ernennen, en: appoint } }
   - { id: entlaesst, text: { de: entlässt, en: dismisses }, mehr: { de: entlassen, en: dismiss } }
-  - { id: kontrolliert, text: { de: "kann durch Misstrauen stürzen", en: "can topple by a vote of no confidence" }, mehr: { de: "können stürzen", en: "can topple" } }
-  - { id: loest-auf, text: { de: "löst auf", en: dissolves }, mehr: { de: "lösen auf", en: dissolve } }
+  - {
+      id: stuerzt,
+      text: { de: kann, en: "can topple" },
+      mehr: { de: können, en: "can topple" },
+      partikel: { de: stürzen, en: "" },
+    }
+  - {
+      id: loest-auf,
+      text: { de: löst, en: dissolves },
+      mehr: { de: lösen, en: dissolve },
+      partikel: { de: auf, en: "" },
+    }
   - { id: erlaesst, text: { de: erlässt, en: issues }, mehr: { de: erlassen, en: issue } }
-  - { id: hebt-auf, text: { de: "kann aufheben", en: "can cancel" }, mehr: { de: "können aufheben", en: "can cancel" } }
+  - {
+      id: hebt-auf,
+      text: { de: "kann", en: "can cancel" },
+      mehr: { de: "können", en: "can cancel" },
+      partikel: { de: aufheben, en: "" },
+    }
 texte:
   satz: { de: "{von} {verb} {nach}.", en: "{von} {verb} {nach}." }
   wegSatz: { de: "{satz} (Nicht mehr seit {datum}.)", en: "{satz} (No longer since {datum}.)" }
