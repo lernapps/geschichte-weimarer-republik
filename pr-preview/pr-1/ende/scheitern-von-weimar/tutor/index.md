@@ -168,10 +168,10 @@ Das Grundgesetz von 1949 zog Lehren aus Weimar. **Artikel 1** schützt die Würd
 - Aufgabe: Welche Antwort auf die Leitfrage ist am besten begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Republik scheiterte, weil die Weltwirtschaftskrise Millionen in Not brachte, die Verfassung dem Präsidenten viel Macht gab und Eliten Hitler 1933 an die Macht ließen. – Sie nennt mehrere Ursachen und verbindet sie: Not, Verfassung und Entscheidungen.
-  - ✗ Die Republik scheiterte, weil die Deutschen Demokratie nicht mochten. – Bis 1930 wählte die Mehrheit demokratische Parteien; 1932 hatten die Gegner der Republik zusammen über die Hälfte. Trotzdem ist die Aussage zu pauschal, viele wählten aus Not.
-  - ✗ Die Republik scheiterte, weil Hitler so geschickt war. – Sie nennt eine Person und lässt Not, Verfassung und Eliten weg.
-  - ✗ Die Republik scheiterte, weil sie aus der Niederlage im Krieg entstanden war. – Die Niederlage belastete sie, aber sie überlebte die ersten Jahre.
-- Lösung: Die Republik scheiterte, weil die Weltwirtschaftskrise Millionen in Not brachte, die Verfassung dem Präsidenten viel Macht gab und Eliten Hitler 1933 an die Macht ließen.
+  - ✓ Mehrere Ursachen wirkten zusammen: die Not der Krise, die Macht des Präsidenten und die Entscheidung der Eliten. – Sie nennt mehrere Ursachen und verbindet sie.
+  - ✗ Die Deutschen wollten die Demokratie nicht, deshalb wählten sie die Feinde der Republik. – Bis 1930 wählte die Mehrheit demokratische Parteien; 1932 hatten die Gegner über die Hälfte. Viele wählten aus Not.
+  - ✗ Hitler war so geschickt, dass er die Republik fast allein zerstörte, ohne dass jemand helfen musste. – Sie nennt eine Person und lässt Not, Verfassung und Eliten weg.
+  - ✗ Die Niederlage im Krieg war zu schwer, deshalb konnte die Republik nie richtig überleben. – Sie überlebte die ersten Jahre und hielt sich bis 1933.
+- Lösung: Mehrere Ursachen wirkten zusammen: die Not der Krise, die Macht des Präsidenten und die Entscheidung der Eliten.
 - Erklärung: Ein gutes Urteil nennt mehrere Ursachen, gewichtet sie und stützt sich auf Belege.
 - Link: [../?via=tutor#urteil-final](../?via=tutor#urteil-final)

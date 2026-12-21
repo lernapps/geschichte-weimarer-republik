@@ -108,9 +108,9 @@ The chart shows 1918 to 1920. Now estimate 1923.
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ Police and Reichswehr turned against the putschists and the population did not join in. – In 1923 the republic still had enough protection, although in crisis.
-  - ✗ The Allies intervened with troops in Munich. – It was an internal German matter.
-  - ✗ Hitler was sentenced to death at once and executed. – He got five years in a fortress prison and was out after about nine months.
-  - ✗ The putschists carried no weapons. – They were armed; several people died.
+  - ✗ The Reichswehr first helped the putschists but turned away after the first shot. – The Reichswehr and the Bavarian police opposed the putsch from the start.
+  - ✗ The putschists had no weapons, so the police could easily break them up. – They were armed; several people died.
+  - ✗ The Allies occupied Munich because they feared a new war. – It was an internal German matter.
 - Solution: Police and Reichswehr turned against the putschists and the population did not join in.
 - Explanation: The putsch failed, but the mild sentence shows how lenient many courts were towards right-wing offenders.
 - Link: [../?via=tutor#putsch-scheitert](../?via=tutor#putsch-scheitert)

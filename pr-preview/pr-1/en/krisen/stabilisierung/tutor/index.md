@@ -113,11 +113,11 @@ The chart shows 1918 to 1923. Now estimate 1924: Dawes Plan and new currency.
 - Task: A classmate says: “From 1924 on the republic was saved.” What speaks against it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The economy lived on short-term foreign loans, and many enemies of the republic had not gone. – Both would become dangerous in the Great Depression.
-  - ✗ The Reichsmark had already become worthless again in 1924. – The Reichsmark stayed stable until 1948.
-  - ✗ France declared war on Germany again in 1925. – France signed Locarno.
-  - ✗ Women lost the vote again in 1924. – Women's suffrage lasted until 1933.
-- Solution: The economy lived on short-term foreign loans, and many enemies of the republic had not gone.
+  - ✓ The economy lived on short-term foreign loans, and many enemies of the republic remained. – Both would become dangerous in the Great Depression.
+  - ✗ Reparations rose strongly again, and inflation returned in 1925. – The Reichsmark stayed stable, and the Dawes Plan lowered the instalments.
+  - ✗ The Locarno treaties were soon cancelled by France in 1925. – Locarno stayed in force and calmed the western border.
+  - ✗ Hindenburg's election in 1925 showed that the majority rejected the republic. – He won narrowly; many voters of other parties still backed the republic.
+- Solution: The economy lived on short-term foreign loans, and many enemies of the republic remained.
 - Explanation: A calm time can deceive. You learn that in the next chapter.
 - Link: [../?via=tutor#urteil-ruhe](../?via=tutor#urteil-ruhe)
 

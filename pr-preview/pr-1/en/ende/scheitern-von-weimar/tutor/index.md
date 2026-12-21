@@ -168,10 +168,10 @@ The Basic Law of 1949 drew lessons from Weimar. **Article 1** protects human dig
 - Task: Which answer to the key question is best argued?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The republic failed because the Great Depression brought millions into hardship, the constitution gave the President much power and elites let Hitler into power in 1933. – It names several causes and links them: hardship, constitution and decisions.
-  - ✗ The republic failed because Germans did not like democracy. – Until 1930 the majority voted for democratic parties; in 1932 the enemies of the republic together had over half. Still the statement is too sweeping; many voted out of hardship.
-  - ✗ The republic failed because Hitler was so clever. – It names one person and leaves out hardship, constitution and elites.
-  - ✗ The republic failed because it had come out of defeat in the war. – The defeat burdened it, but it survived the first years.
-- Solution: The republic failed because the Great Depression brought millions into hardship, the constitution gave the President much power and elites let Hitler into power in 1933.
+  - ✓ Several causes worked together: the hardship of the crisis, the President's power and the elites' decision. – It names several causes and links them.
+  - ✗ Germans did not want democracy, which is why they voted for the enemies of the republic. – Until 1930 the majority voted for democratic parties; in 1932 the enemies had over half. Many voted out of hardship.
+  - ✗ Hitler was so clever that he destroyed the republic almost alone, without anyone needing to help. – It names one person and leaves out hardship, constitution and elites.
+  - ✗ The defeat in the war was too heavy, so the republic could never really survive. – It survived the first years and lasted until 1933.
+- Solution: Several causes worked together: the hardship of the crisis, the President's power and the elites' decision.
 - Explanation: A good judgement names several causes, weighs them and rests on evidence.
 - Link: [../?via=tutor#urteil-final](../?via=tutor#urteil-final)

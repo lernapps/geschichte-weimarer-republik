@@ -108,9 +108,9 @@ Die Kurve zeigt 1918 bis 1920. Schätze jetzt 1923.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Polizei und Reichswehr stellten sich gegen die Putschisten, und die Bevölkerung schloss sich nicht an. – Die Republik hatte 1923 noch genug Schutz, obwohl sie in der Krise war.
-  - ✗ Die Alliierten griffen mit Truppen in München ein. – Es war eine innere deutsche Angelegenheit.
-  - ✗ Hitler wurde sofort zum Tode verurteilt und hingerichtet. – Er bekam fünf Jahre Festungshaft und kam nach etwa neun Monaten frei.
-  - ✗ Die Putschisten hatten keine Waffen dabei. – Sie waren bewaffnet; mehrere Menschen starben.
+  - ✗ Die Reichswehr half den Putschisten zuerst, wandte sich aber nach dem ersten Schuss ab. – Die Reichswehr und die bayerische Polizei stellten sich von Anfang an gegen den Putsch.
+  - ✗ Die Putschisten hatten keine Waffen, deshalb konnte die Polizei sie leicht auflösen. – Sie waren bewaffnet; mehrere Menschen starben.
+  - ✗ Die Alliierten besetzten München, weil sie einen neuen Krieg fürchteten. – Es war eine innere deutsche Angelegenheit.
 - Lösung: Polizei und Reichswehr stellten sich gegen die Putschisten, und die Bevölkerung schloss sich nicht an.
 - Erklärung: Der Putsch scheiterte, aber das milde Urteil zeigt, wie nachsichtig viele Gerichte gegenüber rechten Tätern waren.
 - Link: [../?via=tutor#putsch-scheitert](../?via=tutor#putsch-scheitert)

@@ -113,11 +113,11 @@ Die Kurve zeigt 1918 bis 1923. Schätze jetzt 1924: Dawes-Plan und neue Währung
 - Aufgabe: Ein Mitschüler sagt: „Ab 1924 war die Republik gerettet.“ Was spricht dagegen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Wirtschaft lebte von kurzfristigen Auslandskrediten, und viele Gegner der Republik waren nicht verschwunden. – Beides würde in der Weltwirtschaftskrise gefährlich.
-  - ✗ Die Reichsmark war 1924 schon wieder wertlos geworden. – Die Reichsmark blieb bis 1948 stabil.
-  - ✗ Frankreich erklärte Deutschland 1925 erneut den Krieg. – Frankreich unterschrieb Locarno.
-  - ✗ Die Frauen verloren 1924 das Wahlrecht wieder. – Das Frauenwahlrecht blieb bis 1933.
-- Lösung: Die Wirtschaft lebte von kurzfristigen Auslandskrediten, und viele Gegner der Republik waren nicht verschwunden.
+  - ✓ Die Wirtschaft lebte von kurzfristigen Krediten aus dem Ausland, und viele Gegner der Republik blieben. – Beides würde in der Weltwirtschaftskrise gefährlich.
+  - ✗ Die Reparationen stiegen wieder stark an, und die Inflation kehrte 1925 zurück. – Die Reichsmark blieb stabil, und der Dawes-Plan senkte die Raten.
+  - ✗ Die Verträge von Locarno wurden von Frankreich 1925 bald wieder gekündigt. – Locarno blieb in Kraft und beruhigte die Westgrenze.
+  - ✗ Die Wahl von Hindenburg 1925 zeigte, dass die Mehrheit die Republik ablehnte. – Er gewann knapp; viele Wähler anderer Parteien stützten die Republik weiter.
+- Lösung: Die Wirtschaft lebte von kurzfristigen Krediten aus dem Ausland, und viele Gegner der Republik blieben.
 - Erklärung: Eine ruhige Zeit kann trügen. Das lernst du im nächsten Kapitel.
 - Link: [../?via=tutor#urteil-ruhe](../?via=tutor#urteil-ruhe)
 
