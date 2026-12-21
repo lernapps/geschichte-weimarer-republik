@@ -1,10 +1,24 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
-languages: [de]
-chapters: [thema]
+strand: geschichte/weltkrieg-weimar
+title:
+  de: Die Weimarer Republik
+  en: The Weimar Republic
+intro:
+  de: |
+    Die Weimarer Republik war die erste Demokratie in Deutschland. Sie dauerte von 1918 bis 1933. Hier erfährst du, wie sie entstand, welche Krisen sie überstand und warum sie scheiterte.
+
+    Eine Familie aus Berlin begleitet dich: Die Familie Brandt ist **erfunden**, gestützt auf Quellen der Zeit. Großvater Karl wählt SPD, seine Frau Martha wählt Zentrum, ihr Sohn Paul liest die Zeitung der KPD, und Tochter Anna darf 1919 zum ersten Mal wählen. Am Küchentisch streiten sie über die Politik. Alle echten Menschen sprechen nur mit Worten aus Quellen.
+
+    Über allem steht eine Frage: **Warum scheiterte die erste deutsche Demokratie?** Am Ende urteilst du selbst.
+  en: |
+    The Weimar Republic was the first democracy in Germany. It lasted from 1918 to 1933. Here you find out how it began, which crises it survived and why it failed.
+
+    A family from Berlin goes with you: the Brandt family is **invented**, based on sources of the time. Grandfather Karl votes SPD, his wife Martha votes Centre, their son Paul reads the Communist newspaper, and daughter Anna may vote for the first time in 1919. At the kitchen table they argue about politics. All real people speak only with words from sources.
+
+    One question stands above everything: **Why did the first German democracy fail?** At the end you decide for yourself.
+languages:
+  - de
+  - en
+chapters:
+  - republik

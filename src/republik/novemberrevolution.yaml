@@ -1,0 +1,445 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Novemberrevolution 1918
+  en: The November Revolution 1918
+description:
+  de: "Wie 1918 das Kaiserreich endete und zwei Republiken ausgerufen wurden: mit zwei Quellen und der ersten Marke
+    der Fieberkurve."
+  en: "How the empire ended in 1918 and two republics were proclaimed: with two sources and the first mark of the
+    fever chart."
+competencies:
+  - novemberrevolution
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Eine Frage und ein Zeitstrahl
+      en: A question and a timeline
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie wurde aus dem Kaiserreich in wenigen Tagen eine Republik?**
+
+            Am Ende dieser Seite kannst du beschreiben, wie 1918 das Kaiserreich endete und die Republik ausgerufen wurde. Du weißt schon: Der Krieg war fast verloren, und die Menschen hungerten.
+          en: |
+            **Key question: How did the empire become a republic within a few days?**
+
+            At the end of this page you can describe how the empire ended in 1918 and how the republic was proclaimed. You already know: the war was almost lost, and people were starving.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 1918
+            bis: 1933
+            name:
+              de: Weimar
+              en: Weimar
+          frueher:
+            - name:
+                de: Erster Weltkrieg
+                en: First World War
+              jahr: 1914
+          ereignisse:
+            - name:
+                de: Revolution
+                en: Revolution
+              jahr: 1918
+            - name:
+                de: Verfassung
+                en: Constitution
+              jahr: 1919
+            - name:
+                de: Hitler Kanzler
+                en: Hitler chancellor
+              jahr: 1933
+          texte:
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            massstab:
+              de: "Maßstab: große Zeitleiste"
+              en: "Scale: big timeline"
+            kaestchen:
+              de: Ein Kästchen ist ein Jahrzehnt.
+              en: One box is a decade.
+            satz:
+              de: "Zeitstrahl: die Weimarer Republik von 1918 bis 1933, nach dem Ersten Weltkrieg."
+              en: "Timeline: the Weimar Republic from 1918 to 1933, after the First World War."
+        nojs:
+          de: "Zeitstrahl der Neuzeit mit dem Abschnitt 1918 bis 1933. Eingetragen: 1918 Revolution, 1919 Verfassung,
+            1933 Hitler wird Kanzler. Davor: 1914 Erster Weltkrieg."
+          en: "Timeline of modern times with the section 1918 to 1933. Marked: 1918 revolution, 1919 constitution, 1933
+            Hitler becomes chancellor. Before: 1914 First World War."
+  - type: section
+    id: ablauf
+    title:
+      de: Vom Matrosenaufstand zur Republik
+      en: From the sailors' revolt to the republic
+    blocks:
+      - type: text
+        text:
+          de: |
+            Ende Oktober 1918 sollte die Kriegsflotte noch einmal auslaufen, obwohl der Krieg verloren war. Matrosen in Kiel verweigerten den Befehl. Der Aufstand sprang in wenigen Tagen auf viele Städte über. Überall bildeten Arbeiter und Soldaten **Räte**, die vor Ort die Macht übernahmen.
+
+            Am 9. November 1918 gab Reichskanzler Max von Baden die **Abdankung** von Kaiser Wilhelm II. bekannt. Er übergab sein Amt an Friedrich Ebert von der SPD. Am selben Nachmittag riefen zwei Politiker zwei verschiedene Republiken aus. Den Kaiser fragte niemand mehr: Er floh in die Niederlande.
+          en: |
+            At the end of October 1918 the war fleet was to sail out once more, although the war was lost. Sailors in Kiel refused the order. Within days the revolt spread to many towns. Everywhere workers and soldiers formed **councils** that took over power on the spot.
+
+            On 9 November 1918 Chancellor Max von Baden announced the **abdication** of Emperor Wilhelm II. He handed his office to Friedrich Ebert of the SPD. The same afternoon two politicians proclaimed two different republics. Nobody asked the emperor any more: he fled to the Netherlands.
+      - type: definition
+        term:
+          de: Abdankung
+          en: Abdication
+        explanation:
+          de: Wenn ein Herrscher auf sein Amt verzichtet oder dazu gedrängt wird.
+          en: When a ruler gives up office or is pushed to do so.
+      - type: definition
+        term:
+          de: Räte
+          en: Councils
+        explanation:
+          de: Gewählte Vertreter von Arbeitern und Soldaten, die 1918 vor Ort Aufgaben der Regierung übernahmen.
+          en: Elected representatives of workers and soldiers who took over tasks of government on the spot in 1918.
+  - type: section
+    id: quellen
+    title:
+      de: Zwei Ausrufungen, zwei Ziele
+      en: Two proclamations, two aims
+    blocks:
+      - &id001
+        type: quote
+        text:
+          de: Das Alte und Morsche, die Monarchie, ist zusammengebrochen. Es lebe das Neue. Es lebe die deutsche Republik!
+          en: The old and rotten thing, the monarchy, has collapsed. Long live the new. Long live the German republic!
+        origin:
+          author: Philipp Scheidemann
+          work:
+            de: Memoiren eines Sozialdemokraten, 1928 (Erinnerung an die Rede vom 9. November 1918)
+            en: Memoirs of a Social Democrat, 1928 (recalling the speech of 9 November 1918)
+          year: 1928
+        source:
+          de: "Philipp Scheidemann, Memoiren eines Sozialdemokraten, Bd. 2, Dresden 1928; englisch: eigene Übersetzung"
+          en: "Philipp Scheidemann, Memoiren eines Sozialdemokraten, vol. 2, Dresden 1928; English: own translation"
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Scheidemann"
+          en: "Source card: Scheidemann"
+        rowHeaders: true
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Rede, später aufgeschrieben (Tradition)
+              en: Speech, written down later (tradition)
+          - - de: Wer?
+              en: Who?
+            - de: Philipp Scheidemann, SPD, Mitglied der Regierung
+              en: Philipp Scheidemann, SPD, member of the government
+          - - de: Wann?
+              en: When?
+            - de: 9. November 1918, Nachmittag; aufgeschrieben 1928
+              en: 9 November 1918, afternoon; written down 1928
+          - - de: Für wen?
+              en: For whom?
+            - de: Menschenmenge vor dem Reichstag, später Leser der Memoiren
+              en: Crowd in front of the Reichstag, later readers of the memoirs
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte der Menge zuvorkommen, die eine sozialistische Republik forderte.
+              en: He wanted to get ahead of the crowd that demanded a socialist republic.
+      - &id002
+        type: quote
+        text:
+          de: Ich proklamiere die freie sozialistische Republik Deutschland, die alle Stämme umfassen soll, in der es
+            keine Knechte mehr geben wird.
+          en: I proclaim the free socialist republic of Germany, which is to include all tribes and in which there will
+            be no more servants.
+        origin:
+          author: Karl Liebknecht
+          work:
+            de: Rede am Berliner Schloss, 9. November 1918 (überliefert)
+            en: Speech at the Berlin palace, 9 November 1918 (as handed down)
+          year: 1918
+        source:
+          de:
+            "Überlieferter Wortlaut nach Zeitungsberichten und Erinnerungen von Zuhörern; die Rede wurde nicht mitgeschrieben;
+            englisch: eigene Übersetzung"
+          en: "Wording as handed down from newspaper reports and listeners' memories; the speech was not taken down;
+            English: own translation"
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Liebknecht"
+          en: "Source card: Liebknecht"
+        rowHeaders: true
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Rede, im Wortlaut überliefert (Tradition)
+              en: Speech, wording handed down (tradition)
+          - - de: Wer?
+              en: Who?
+            - de: Karl Liebknecht, Spartakusbund, Gegner des Krieges
+              en: Karl Liebknecht, Spartacus League, opponent of the war
+          - - de: Wann?
+              en: When?
+            - de: 9. November 1918, später Nachmittag
+              en: 9 November 1918, late afternoon
+          - - de: Für wen?
+              en: For whom?
+            - de: Anhänger am Berliner Schloss
+              en: Supporters at the Berlin palace
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte eine Republik der Arbeiter und Soldaten.
+              en: He wanted a republic of workers and soldiers.
+  - type: section
+    id: kurve
+    title:
+      de: Die Fieberkurve beginnt
+      en: The fever chart begins
+    blocks:
+      - type: text
+        text:
+          de: |
+            Über alle Kapitel zeichnest du eine **Fieberkurve** der Republik. Sie zeigt, wie ernst die Lage war: von stabil bis schwere Krise. Der offene Punkt ist 1918. Schätze ihn unten ein.
+          en: |
+            Over all chapters you draw a **fever chart** of the republic. It shows how serious the situation was: from stable to severe crisis. The open point is 1918. Estimate it below.
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: stabil
+              en: stable
+            - de: angespannt
+              en: tense
+            - de: Krise
+              en: crisis
+            - de: große Krise
+              en: major crisis
+            - de: schwere Krise
+              en: severe crisis
+          punkte: []
+          offen:
+            jahr: 1918
+            name:
+              de: Revolution
+              en: Revolution
+          texte:
+            titel:
+              de: Fieberkurve der Republik
+              en: Fever chart of the republic
+            satz:
+              de: Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis schwere Krise.
+              en: Chart of the situation of the Weimar Republic, five levels from stable to severe crisis.
+            offen:
+              de: "Als Nächstes:"
+              en: "Next:"
+            figuren:
+              de: "Die Figuren:"
+              en: "The figures:"
+        nojs:
+          de: Fieberkurve der Republik mit fünf Stufen von stabil bis schwere Krise. Noch kein Punkt eingetragen; offen
+            ist 1918, Revolution.
+          en: Fever chart of the republic with five levels from stable to severe crisis. No point entered yet; open
+            is 1918, revolution.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: zwei-republiken
+        text:
+          de: Scheidemann und Liebknecht riefen am selben Tag eine Republik aus. Worin unterschieden sich ihre Ziele?
+          en: Scheidemann and Liebknecht proclaimed a republic on the same day. How did their aims differ?
+        material:
+          - *id001
+          - *id002
+        options:
+          - text:
+              de:
+                Scheidemann wollte eine Republik mit einem gewählten Parlament, Liebknecht eine sozialistische Republik
+                der Arbeiter und Soldaten.
+              en: Scheidemann wanted a republic with an elected parliament, Liebknecht a socialist republic of workers
+                and soldiers.
+            correct: true
+            info:
+              de:
+                Scheidemann sprach von der „deutschen Republik“ und meinte ein Parlament. Liebknecht wollte eine „sozialistische
+                Republik“ ohne „Knechte“.
+              en:
+                Scheidemann spoke of the “German republic” and meant a parliament. Liebknecht wanted a “socialist republic”
+                without “servants”.
+          - text:
+              de:
+                Scheidemann wollte den Kaiser durch einen schwächeren Kaiser ersetzen, Liebknecht wollte jede Monarchie
+                abschaffen.
+              en: Scheidemann wanted to replace the emperor with a weaker emperor, Liebknecht wanted to abolish every
+                monarchy.
+            correct: false
+            info:
+              de: "Beide wollten keinen Kaiser mehr: Scheidemann rief selbst die Republik aus."
+              en: "Neither wanted an emperor any more: Scheidemann himself proclaimed the republic."
+          - text:
+              de: Scheidemann sprach für die Räte der Matrosen, Liebknecht für die neue Regierung unter Friedrich Ebert.
+              en: Scheidemann spoke for the sailors' councils, Liebknecht for the new government under Friedrich Ebert.
+            correct: false
+            info:
+              de: "Es war umgekehrt: Scheidemann gehörte zur Regierung unter Ebert, Liebknecht stand ihr als Gegner gegenüber."
+              en: "It was the other way round: Scheidemann belonged to the government under Ebert, Liebknecht opposed
+                it."
+          - text:
+              de: Beide wollten dieselbe Republik und sprachen nur an zwei verschiedenen Orten in Berlin.
+              en: Both wanted the same republic and only spoke at two different places in Berlin.
+            correct: false
+            info:
+              de: "Der Ort sagt etwas über die Zuhörer, aber ihre Ziele waren verschieden: Parlament oder Herrschaft der
+                Räte."
+              en: "The place says something about the listeners, but their aims differed: parliament or rule by councils."
+        explanation:
+          de: "Die Quellen zeigen: Der Streit begann sofort. Parlament oder Räte war die Frage der nächsten Wochen."
+          en: The sources show that the dispute began at once. Parliament or councils was the question of the following
+            weeks.
+      - type: single-choice
+        id: wer-spricht
+        text:
+          de: Scheidemanns Rede ist nur durch seine Erinnerung von 1928 überliefert. Was bedeutet das für die Quelle?
+          en: Scheidemann's speech is only known through his memory of 1928. What does that mean for the source?
+        options:
+          - text:
+              de: Sie ist nützlich, aber der Wortlaut kann sich bei der Erinnerung verändert haben, und er stellt sich
+                selbst dar.
+              en: It is useful, but the wording may have changed in memory, and he presents himself.
+            correct: true
+            info:
+              de: "Eine Erinnerung nach zehn Jahren ist eine Tradition: Sie kann gefärbt sein."
+              en: "A memory after ten years is a tradition: it can be coloured."
+          - text:
+              de: Sie ist wertlos, weil Politiker immer lügen.
+              en: It is worthless, because politicians always lie.
+            correct: false
+            info:
+              de: Auch eine spätere Quelle sagt viel, etwa wie Scheidemann die Rede sehen wollte. Man liest sie nur vorsichtig.
+              en: A later source also tells a lot, for example how Scheidemann wanted the speech to be seen. You only
+                read it carefully.
+          - text:
+              de: Sie ist genauer als ein Zeitungsbericht von 1918, weil Scheidemann dabei war.
+              en: It is more exact than a newspaper report of 1918, because Scheidemann was there.
+            correct: false
+            info:
+              de: Dabei zu sein hilft, aber das Gedächtnis ist nach Jahren unsicherer als eine Mitschrift am selben Tag.
+              en: Being there helps, but memory is less sure after years than a note taken on the same day.
+          - text:
+              de: Sie ist eine Darstellung, weil sie nach 1918 geschrieben wurde.
+              en: It is an account, because it was written after 1918.
+            correct: false
+            info:
+              de: Scheidemann war Augenzeuge. Seine Memoiren sind eine Quelle, aber eine Tradition, kein Überrest.
+              en: Scheidemann was an eyewitness. His memoirs are a source, but a tradition, not a remnant.
+        explanation:
+          de: "Quellen sind nicht gleich gut: Wer wann und für wen schreibt, entscheidet, wie sehr man ihnen trauen
+            kann."
+          en: "Sources are not equally good: who writes when and for whom decides how far you can trust them."
+      - type: ordering
+        id: reihenfolge
+        text:
+          de: Bring die Ereignisse des Herbstes 1918 in die richtige Reihenfolge.
+          en: Put the events of autumn 1918 in the right order.
+        items:
+          - de: Matrosen in Kiel verweigern den Befehl
+            en: Sailors in Kiel refuse the order
+          - de: Arbeiter- und Soldatenräte entstehen in vielen Städten
+            en: Workers' and soldiers' councils appear in many towns
+          - de: Der Kanzler gibt die Abdankung des Kaisers bekannt
+            en: The chancellor announces the emperor's abdication
+          - de: Scheidemann ruft die Republik aus
+            en: Scheidemann proclaims the republic
+          - de: Die neue Regierung beendet den Krieg mit einem Waffenstillstand
+            en: The new government ends the war with an armistice
+        explanation:
+          de: Der Aufstand in Kiel löste die Räte aus. Am 9. November fiel der Kaiser, am 11. November 1918 unterschrieb
+            Matthias Erzberger den Waffenstillstand.
+          en: The revolt in Kiel set off the councils. On 9 November the emperor fell, on 11 November 1918 Matthias
+            Erzberger signed the armistice.
+      - type: single-choice
+        id: stufe-1918
+        text:
+          de: Wie ernst war die Lage der Republik Ende 1918? Schätze den offenen Punkt der Fieberkurve.
+          en: How serious was the republic's situation at the end of 1918? Estimate the open point of the fever chart.
+        options:
+          - text:
+              de: "stabil: Die neue Regierung stand fest, weil der Krieg zu Ende war."
+              en: "stable: the new government stood firm because the war was over."
+            correct: false
+            info:
+              de: Der Krieg war aus, aber Hunger, Räte, Bewaffnete und der Streit um die Ordnung blieben.
+              en: The war was over, but hunger, councils, armed men and the dispute about the order remained.
+          - text:
+              de: "große Krise: Der Staat hatte keinen Kaiser mehr, die Macht war umstritten, und viele waren bewaffnet."
+              en: "major crisis: the state had no emperor any more, power was disputed and many were armed."
+            correct: true
+            info:
+              de:
+                Ebert regierte mit den Räten, Rivalen forderten eine Räterepublik, und Soldaten kehrten bewaffnet heim.
+                Das war ernst, aber noch nicht das Schlimmste.
+              en: Ebert governed with the councils, rivals demanded a council republic, and soldiers came home armed.
+                That was serious, but not yet the worst.
+          - text:
+              de: "angespannt: Es gab Streit, aber die Verwaltung arbeitete wie vorher weiter."
+              en: "tense: there was dispute, but the administration went on working as before."
+            correct: false
+            info:
+              de: Die Verwaltung lief zwar weiter, aber das Machtgefüge war zusammengebrochen. Mehr als „angespannt“ ist
+                es.
+              en: The administration did keep working, but the structure of power had collapsed. It is more than “tense”.
+          - text:
+              de: "schwere Krise: Die Republik stand schon vor dem Ende und hatte keine Regierung mehr."
+              en: "severe crisis: the republic was already close to its end and had no government."
+            correct: false
+            info:
+              de: Es gab eine Regierung unter Ebert. Die schwerste Krise kam erst 1923.
+              en: There was a government under Ebert. The most severe crisis only came in 1923.
+        explanation:
+          de: "Die Stufe ist ein Urteil. Du begründest sie mit den Quellen: Die Macht war offen, aber es gab eine Regierung."
+          en: "The level is a judgement. You give reasons from the sources: power was open, but there was a government."

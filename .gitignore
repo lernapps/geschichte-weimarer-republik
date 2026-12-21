@@ -1,5 +1,6 @@
-node_modules/
-dist/
 _site/
-test-results/
+dist/
+node_modules/
 playwright-report/
+screenshots/
+test-results/

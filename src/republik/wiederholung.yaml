@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: "Kurze Wiederholung: Verfassung des Kaiserreichs, das Jahr 1917 und die Frauenbewegung."
+  en: "A short recap: the constitution of the empire, the year 1917 and the women's movement."
+recap:
+  - geschichte/verfassung-des-kaiserreichs
+  - geschichte/epochenjahr-1917
+  - geschichte/frauenbewegung
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? Dann geht es gleich los.
+
+        - **Verfassung des Kaiserreichs:** Ich kann die Verfassung des Kaiserreichs beschreiben und zeigen, wie viel Macht Kaiser, Kanzler und Reichstag hatten. Der Kaiser ernannte den Kanzler. Der Reichstag konnte den Kanzler nicht abwählen.
+        - **Epochenjahr 1917:** Ich kann erklären, warum 1917 als Epochenjahr gilt: Die USA traten in den Krieg ein, und in Russland begann die Revolution.
+        - **Frauenbewegung im Kaiserreich:** Ich kann erklären, wofür die Frauenbewegung im Kaiserreich kämpfte. Frauen forderten gleiche Rechte, Bildung und das Wahlrecht. Sie durften noch nicht wählen.
+      en: |
+        Can you do this already? Then let's start.
+
+        - **Constitution of the empire:** I can describe the constitution of the empire and show how much power the emperor, the chancellor and the Reichstag had. The emperor appointed the chancellor. The Reichstag could not vote the chancellor out.
+        - **The year 1917:** I can explain why 1917 is seen as a turning point: the USA entered the war, and in Russia the revolution began.
+        - **The women's movement in the empire:** I can explain what the women's movement in the empire fought for. Women demanded equal rights, education and the vote. They were not yet allowed to vote.

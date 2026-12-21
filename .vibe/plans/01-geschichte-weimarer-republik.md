@@ -28,6 +28,7 @@ Lernende erklären, wie die erste deutsche Demokratie entstand, welche Krisen si
 - Strang `geschichte/weltkrieg-weimar`, 3 Kapitel, 12 Seiten (eine je Baustein) plus je Kapitel eine Wiederholung (`recap`). Deutsch und Englisch.
 - Verfassungsschaubild in `src/data/verfassung-weimar.yaml` (für #521 und #524).
 - Wahlergebnisse 1928–1932 als eigenes SVG-Balkendiagramm (de/en) aus einer Datendatei, keine neue Komponente.
+- Kein `scope`: keine offene Aufgabe (`open-task`), kein Material des Auftraggebers.
 - Prüfpunkte (Checkpoints) meldet die Session dem Orchestrator und wartet nicht (Auftrag, regeln.md Abschnitt 6).
 
 ## Notes
@@ -143,14 +144,14 @@ Lernende erklären, wie die erste deutsche Demokratie entstand, welche Krisen si
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Musterseite: Kapitel republik, Seite novemberrevolution (Zeitstrahl, Quellen, Fieberkurve, Übungen) und die Wiederholung des Kapitels
+- [x] Musterseite: Kapitel republik, Seite novemberrevolution (Zeitstrahl, Quellen, Fieberkurve, Übungen) und die Wiederholung des Kapitels
 <!-- tasks: pattern (1 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
