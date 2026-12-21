@@ -1,0 +1,389 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Weimarer Reichsverfassung
+  en: The Weimar Constitution
+description:
+  de: "Wer in Weimar bestimmte, und wo die Verfassung Schwächen hatte: mit Schaubild und Artikel 48."
+  en: "Who decided in Weimar and where the constitution had weaknesses: with a diagram and Article 48."
+competencies:
+  - weimarer-verfassung
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wer bestimmt in Weimar?
+      en: Who decides in Weimar?
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie war die erste deutsche Demokratie aufgebaut, und wo lagen ihre Schwächen?**
+
+            Am Ende dieser Seite kannst du Stärken und Schwächen der Weimarer Reichsverfassung erklären. Du weißt schon: Die Nationalversammlung tagte 1919 in Weimar, weil Berlin unsicher war.
+          en: |
+            **Key question: How was the first German democracy built, and where were its weaknesses?**
+
+            At the end of this page you can explain strengths and weaknesses of the Weimar constitution. You already know: the National Assembly met in Weimar in 1919 because Berlin was not safe.
+      - type: vue-component
+        component: SchaubildAnzeige
+        props:
+          kaesten:
+            data: verfassung-weimar-kaesten
+          pfeile:
+            data: verfassung-weimar-pfeile
+          verben:
+            data: verfassung-weimar-verben
+          texte:
+            amt:
+              de: Amt
+              en: Office
+            herrscher:
+              de: Staatsoberhaupt
+              en: Head of state
+            liste:
+              de: "Die Pfeile als Sätze:"
+              en: "The arrows as sentences:"
+            satz:
+              de: "{von} {verb} {nach}."
+              en: "{von} {verb} {nach}."
+            titel:
+              de: "Schaubild: Verfassung von Weimar 1919"
+              en: "Diagram: the Weimar constitution of 1919"
+            versammlung:
+              de: Versammlung
+              en: Assembly
+            volk:
+              de: Volk
+              en: People
+            weg:
+              de: bis
+              en: until
+            wegSatz:
+              de: "{satz} (Nicht mehr seit {datum}.)"
+              en: "{satz} (No longer since {datum}.)"
+        nojs:
+          de: "Schaubild der Weimarer Verfassung: Die Wahlberechtigten wählen den Reichstag und den Reichspräsidenten.
+            Der Reichspräsident ernennt und entlässt den Reichskanzler und löst den Reichstag auf. Der Reichstag kann
+            den Kanzler stürzen. Der Reichspräsident erlässt Notverordnungen nach Artikel 48; der Reichstag kann sie
+            aufheben."
+          en: "Diagram of the Weimar constitution: The voters elect the Reichstag and the Reich President. The Reich
+            President appoints and dismisses the Chancellor and dissolves the Reichstag. The Reichstag can topple the
+            Chancellor. The Reich President issues emergency decrees under Article 48; the Reichstag can cancel them."
+  - type: section
+    id: erklaerung
+    title:
+      de: Das Schaubild lesen
+      en: Reading the diagram
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Verfassung vom 11. August 1919 machte das Volk zum Ausgangspunkt der Macht (Artikel 1). Männer und Frauen ab 20 Jahren wählten den **Reichstag**, das Parlament. Sie wählten auch den **Reichspräsidenten** für sieben Jahre. Der Reichspräsident ernannte den Kanzler, doch der Kanzler brauchte das Vertrauen des Reichstags.
+
+            Zwei Regeln waren riskant. Der Reichspräsident konnte mit **Artikel 48** Notverordnungen erlassen, also Gesetze ohne den Reichstag. Und der Reichstag konnte einen Kanzler stürzen, ohne dass ein neuer Kanzler feststand. Im Reichstag saßen oft viele kleine Parteien, weil es keine Mindestgrenze für Stimmen gab.
+          en: |
+            The constitution of 11 August 1919 made the people the source of power (Article 1). Men and women from age 20 elected the **Reichstag**, the parliament. They also elected the **Reich President** for seven years. The Reich President appointed the chancellor, but the chancellor needed the confidence of the Reichstag.
+
+            Two rules were risky. With **Article 48** the Reich President could issue emergency decrees, that is laws without the Reichstag. And the Reichstag could topple a chancellor without a new chancellor being ready. The Reichstag often held many small parties because there was no minimum share of votes.
+      - type: quote
+        text:
+          de: Das Deutsche Reich ist eine Republik. Die Staatsgewalt geht vom Volke aus.
+          en: The German Reich is a republic. State power comes from the people.
+        origin:
+          author: Weimarer Reichsverfassung
+          work:
+            de: Artikel 1
+            en: Article 1
+          year: 1919
+        source:
+          de: "Reichs-Gesetzblatt 1919, S. 1383; englisch: eigene Übersetzung"
+          en: "Reichs-Gesetzblatt 1919, p. 1383; English: own translation"
+        licence: gemeinfrei
+      - type: quote
+        text:
+          de: Wenn im Deutschen Reiche die öffentliche Sicherheit und Ordnung erheblich gestört oder gefährdet wird,
+            kann der Reichspräsident die zur Wiederherstellung der öffentlichen Sicherheit und Ordnung nötigen Maßnahmen
+            treffen. … Die Maßnahmen sind auf Verlangen des Reichstags außer Kraft zu setzen.
+          en: If public safety and order in the German Reich are seriously disturbed or endangered, the Reich President
+            may take the measures necessary to restore public safety and order. … The measures must be cancelled at
+            the request of the Reichstag.
+        origin:
+          author: Weimarer Reichsverfassung
+          work:
+            de: Artikel 48, Absätze 2 und 3 (gekürzt)
+            en: Article 48, paragraphs 2 and 3 (shortened)
+          year: 1919
+        source:
+          de: "Reichs-Gesetzblatt 1919, S. 1383; englisch: eigene Übersetzung"
+          en: "Reichs-Gesetzblatt 1919, p. 1383; English: own translation"
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Artikel 48"
+          en: "Source card: Article 48"
+        rowHeaders: true
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Artikel der Verfassung, ein Gesetzestext (Überrest)
+              en: Article of the constitution, a legal text (remains)
+          - - de: Wer?
+              en: Who?
+            - de: Die Nationalversammlung, 1919
+              en: The National Assembly, 1919
+          - - de: Wann?
+              en: When?
+            - de: Beschlossen im Juli, unterzeichnet am 11. August 1919
+              en: Passed in July, signed on 11 August 1919
+          - - de: Für wen?
+              en: For whom?
+            - de: Für alle Behörden, den Reichspräsidenten und das Volk
+              en: For all authorities, the Reich President and the people
+          - - de: Warum?
+              en: Why?
+            - de: Der Staat sollte in Aufständen handeln können.
+              en: The state was to be able to act in uprisings.
+      - type: definition
+        term:
+          de: Reichstag
+          en: Reichstag
+        explanation:
+          de: Das Parlament des Deutschen Reichs, gewählt alle vier Jahre.
+          en: The parliament of the German Reich, elected every four years.
+      - type: definition
+        term:
+          de: Notverordnung
+          en: Emergency decree
+        explanation:
+          de: Eine Anordnung des Reichspräsidenten nach Artikel 48, die wie ein Gesetz wirkt, ohne dass der Reichstag
+            zustimmt.
+          en: An order of the Reich President under Article 48 that works like a law without the Reichstag agreeing.
+  - type: section
+    id: kurve
+    title:
+      de: "Die Fieberkurve: 1919"
+      en: "The fever chart: 1919"
+    blocks:
+      - type: text
+        text:
+          de: |
+            Die Kurve zeigt 1918 als große Krise. Schätze jetzt 1919: Die Verfassung ist beschlossen.
+          en: |
+            The chart shows 1918 as a major crisis. Now estimate 1919: the constitution has been passed.
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: stabil
+              en: stable
+            - de: angespannt
+              en: tense
+            - de: Krise
+              en: crisis
+            - de: große Krise
+              en: major crisis
+            - de: schwere Krise
+              en: severe crisis
+          punkte:
+            - jahr: 1918
+              name:
+                de: Revolution
+                en: Revolution
+              stufe: 4
+          offen:
+            jahr: 1919
+            name:
+              de: Verfassung
+              en: Constitution
+          texte:
+            titel:
+              de: Fieberkurve der Republik
+              en: Fever chart of the republic
+            satz:
+              de: Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis schwere Krise.
+              en: Chart of the situation of the Weimar Republic, five levels from stable to severe crisis.
+            offen:
+              de: "Als Nächstes:"
+              en: "Next:"
+            figuren:
+              de: "Die Figuren:"
+              en: "The figures:"
+        nojs:
+          de: "Fieberkurve: 1918 Revolution auf Stufe große Krise. Offen ist 1919, Verfassung."
+          en: "Fever chart: 1918 revolution at level major crisis. Open is 1919, constitution."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: kanzler
+        text:
+          de: Nach der Verfassung wollte der Reichspräsident den Kanzler entlassen. Was durfte er?
+          en: Under the constitution the Reich President wanted to dismiss the chancellor. What was he allowed to do?
+        material:
+          - type: quote
+            text:
+              de: Der Reichskanzler und auf seinen Vorschlag die Reichsminister werden vom Reichspräsidenten ernannt und
+                entlassen. Der Reichskanzler und die Reichsminister bedürfen zu ihrer Amtsführung des Vertrauens des Reichstags.
+              en:
+                The Chancellor and, on his proposal, the Reich ministers are appointed and dismissed by the Reich President.
+                The Chancellor and the Reich ministers need the confidence of the Reichstag to carry out their office.
+            origin:
+              author: Weimarer Reichsverfassung
+              work:
+                de: Artikel 53 und 54
+                en: Articles 53 and 54
+              year: 1919
+            source:
+              de: "Reichs-Gesetzblatt 1919, S. 1383; englisch: eigene Übersetzung"
+              en: "Reichs-Gesetzblatt 1919, p. 1383; English: own translation"
+            licence: gemeinfrei
+        options:
+          - text:
+              de: Er durfte ihn entlassen und einen anderen ernennen, auch ohne den Reichstag zu fragen.
+              en: He could dismiss him and appoint another, even without asking the Reichstag.
+            correct: true
+            info:
+              de: Artikel 53 erlaubte das. Erst der neue Kanzler brauchte das Vertrauen des Reichstags (Artikel 54).
+              en: Article 53 allowed that. Only the new chancellor needed the confidence of the Reichstag (Article 54).
+          - text:
+              de: Er durfte ihn nur entlassen, wenn der Reichstag mit Mehrheit zugestimmt hatte.
+              en: He could only dismiss him if the Reichstag had agreed by a majority.
+            correct: false
+            info:
+              de: Eine solche Zustimmung verlangte die Verfassung nicht. Das war ein Machtüberschuss des Präsidenten.
+              en: The constitution did not demand such agreement. That was an excess of power for the President.
+          - text:
+              de: Er durfte es nicht, denn der Kanzler wurde vom Volk gewählt.
+              en: He could not, because the chancellor was elected by the people.
+            correct: false
+            info:
+              de: Das Volk wählte den Reichstag und den Präsidenten, nicht den Kanzler.
+              en: The people elected the Reichstag and the President, not the chancellor.
+          - text:
+              de: Er durfte es nur mit Zustimmung des Reichsrats, der Vertretung der Länder.
+              en: He could only do it with the agreement of the Reichsrat, the representation of the states.
+            correct: false
+            info:
+              de: Der Reichsrat hatte dabei kein Mitspracherecht.
+              en: The Reichsrat had no say in this.
+        explanation:
+          de: Der Präsident hatte viel Macht über die Regierung. Das war später wichtig.
+          en: The President had a lot of power over the government. That mattered later.
+      - type: matching
+        id: artikel
+        text:
+          de: Ordne jede Regel dem Organ zu, das sie ausübt.
+          en: Match each rule to the organ that uses it.
+        pairs:
+          - left:
+              de: Wahl alle vier Jahre, Verhältniswahl
+              en: Election every four years, proportional
+            right:
+              de: Reichstag
+              en: Reichstag
+          - left:
+              de: Wahl alle sieben Jahre, Auflösung des Reichstags möglich
+              en: Election every seven years, can dissolve the Reichstag
+            right:
+              de: Reichspräsident
+              en: Reich President
+          - left:
+              de: Braucht das Vertrauen des Reichstags
+              en: Needs the confidence of the Reichstag
+            right:
+              de: Reichskanzler
+              en: Chancellor
+        distractors:
+          - de: Reichsgericht
+            en: Supreme court
+        explanation:
+          de: "Die Aufgaben stehen im Schaubild: Wer gewählt wird, wer ernennt und wer das Vertrauen braucht."
+          en: "The tasks are in the diagram: who is elected, who appoints and who needs confidence."
+      - type: single-choice
+        id: schwaeche
+        text:
+          de: Welcher Satz beschreibt eine Schwäche der Verfassung, die die Republik später gefährdete?
+          en: Which sentence describes a weakness of the constitution that later endangered the republic?
+        options:
+          - text:
+              de: Der Reichspräsident konnte mit Notverordnungen regieren, auch wenn der Reichstag nicht zustimmte.
+              en: The Reich President could govern with emergency decrees even if the Reichstag did not agree.
+            correct: true
+            info:
+              de: Artikel 48 gab dem Präsidenten ein Mittel, das Parlament zu umgehen.
+              en: Article 48 gave the President a means to bypass parliament.
+          - text:
+              de: Frauen durften zwar wählen, aber nicht gewählt werden.
+              en: Women could vote but not be elected.
+            correct: false
+            info:
+              de: Frauen durften beides.
+              en: Women could do both.
+          - text:
+              de: Der Reichstag wurde nur alle zehn Jahre gewählt, daher ging die Politik langsam.
+              en: The Reichstag was only elected every ten years, so politics was slow.
+            correct: false
+            info:
+              de: Es waren vier Jahre.
+              en: It was four years.
+          - text:
+              de: Das Volk hatte kein Recht, den Präsidenten zu wählen.
+              en: The people had no right to elect the President.
+            correct: false
+            info:
+              de: Das Volk wählte den Präsidenten direkt.
+              en: The people elected the President directly.
+        explanation:
+          de: Starke Rechte des Präsidenten und viele kleine Parteien schwächten das Parlament.
+          en: Strong powers of the President and many small parties weakened parliament.
+      - type: single-choice
+        id: stufe-1919
+        text:
+          de: Wie ernst war die Lage der Republik 1919? Schätze den offenen Punkt der Fieberkurve.
+          en: How serious was the republic's situation in 1919? Estimate the open point on the fever chart.
+        options:
+          - text:
+              de: "angespannt: Die Verfassung stand, aber Gegner und Not blieben."
+              en: "tense: the constitution was in place, but opponents and hardship remained."
+            correct: false
+            info:
+              de:
+                Die Lage hatte sich beruhigt, aber noch nicht so, dass die Republik gesichert war. Der Versailler Vertrag
+                wurde 1919 auch unterzeichnet.
+              en:
+                The situation had calmed, but not enough for the republic to be safe. The Treaty of Versailles was also
+                signed in 1919.
+          - text:
+              de: "Krise: Die Verfassung war beschlossen, doch Aufstände, Not und der Versailler Vertrag belasteten die
+                Republik."
+              en: "crisis: the constitution was passed, but uprisings, hardship and the Treaty of Versailles weighed on
+                the republic."
+            correct: true
+            info:
+              de: Die Republik hatte eine Verfassung, aber viele Gegner und schwere Lasten.
+              en: The republic had a constitution but many opponents and heavy burdens.
+          - text:
+              de: "stabil: Mit der Verfassung hatte die Republik ihre Probleme gelöst."
+              en: "stable: with the constitution the republic had solved its problems."
+            correct: false
+            info:
+              de: Eine Verfassung allein löst weder Not noch Feindschaft.
+              en: A constitution alone solves neither hardship nor hostility.
+          - text:
+              de: "schwere Krise: Die Republik stand 1919 kurz vor dem Ende."
+              en: "severe crisis: the republic was close to its end in 1919."
+            correct: false
+            info:
+              de: Das war erst 1923 der Fall.
+              en: That was only the case in 1923.
+        explanation:
+          de: Die Stufe ist ein Urteil. Mehrere Stufen sind vertretbar, wenn du sie begründest.
+          en: The level is a judgement. Several levels are defensible if you give reasons.

@@ -1,0 +1,233 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Rätesystem oder Parlament
+  en: Council system or parliament
+description:
+  de: "Worüber 1918 und 1919 gestritten wurde: Räte oder ein gewähltes Parlament."
+  en: "What the dispute of 1918 and 1919 was about: councils or an elected parliament."
+competencies:
+  - raete-oder-parlament
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Am Küchentisch der Familie Brandt
+      en: At the Brandt family's kitchen table
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wer sollte nach der Revolution in Deutschland bestimmen: die Räte oder ein gewähltes Parlament?**
+
+            Am Ende dieser Seite kannst du Rätesystem und Parlament unterscheiden und erklären, worüber 1918 und 1919 gestritten wurde. Du kennst schon die zwei Republiken vom 9. November.
+
+            Die Familie Brandt aus Berlin ist erfunden, gestützt auf Quellen der Zeit. Im Dezember 1918 streiten sie:
+
+            **Karl** (Großvater, SPD, erfunden): „Wir wählen ein Parlament. Dann entscheidet das ganze Volk.“
+
+            **Paul** (Sohn, Spartakus-Anhänger, erfunden): „Alle Macht den Räten! Sonst bleibt alles beim Alten.“
+          en: |
+            **Key question: Who should decide in Germany after the revolution: the councils or an elected parliament?**
+
+            At the end of this page you can tell a council system from a parliament and explain what the argument of 1918 and 1919 was about. You already know the two republics of 9 November.
+
+            The Brandt family from Berlin is invented, based on sources of the time. In December 1918 they argue:
+
+            **Karl** (grandfather, SPD, invented): "We elect a parliament. Then the whole people decides."
+
+            **Paul** (son, Spartacus supporter, invented): "All power to the councils! Otherwise everything stays as it was.
+  - type: section
+    id: vergleich
+    title:
+      de: Zwei Ordnungen im Vergleich
+      en: Two orders compared
+    blocks:
+      - type: text
+        text:
+          de: |
+            Ein **Rätesystem** bedeutet: Gewählte Delegierte der Betriebe und Kasernen entscheiden. Ein **Parlament** bedeutet: Abgeordnete, die alle Wahlberechtigten wählen, machen die Gesetze. Beide Ordnungen gab es 1918 als Wunsch, nicht als fertiges System.
+          en: |
+            A **council system** means: elected delegates of factories and barracks decide. A **parliament** means: members chosen by all voters make the laws. In 1918 both orders existed as wishes, not as finished systems.
+      - type: table
+        caption:
+          de: Rätesystem und Parlament
+          en: Council system and parliament
+        header:
+          - de: Rätesystem
+            en: Council system
+          - de: Parlament
+            en: Parliament
+        rows:
+          - - de: Delegierte aus Betrieben und Kasernen
+              en: Delegates from factories and barracks
+            - de: Abgeordnete der Parteien, gewählt vom ganzen Volk
+              en: Members of the parties, elected by the whole people
+          - - de: Wer nicht arbeitet oder dient, ist kaum vertreten
+              en: Those who do not work or serve are barely represented
+            - de: Alle Wahlberechtigten haben eine Stimme
+              en: All eligible voters have one vote
+          - - de: Räte können Delegierte jederzeit abberufen
+              en: Councils can recall delegates at any time
+            - de: Abgeordnete gelten bis zur nächsten Wahl
+              en: Members hold their seat until the next election
+      - type: text
+        text:
+          de: |
+            Der Reichsrätekongress, die Versammlung der Räte aus ganz Deutschland, beschloss im Dezember 1918 mit großer Mehrheit: Es soll eine Nationalversammlung gewählt werden. Gewählt wurde am 19. Januar 1919. Der Spartakusbund lehnte das ab und versuchte im Januar in Berlin die Macht zu übernehmen. Die Regierung ließ den Aufstand von Freikorps, bewaffneten Freiwilligenverbänden, niederschlagen. Dabei wurden Karl Liebknecht und Rosa Luxemburg ermordet.
+          en: |
+            The National Congress of Councils, the meeting of councils from all over Germany, decided by a large majority in December 1918: a National Assembly should be elected. The election was held on 19 January 1919. The Spartacus League rejected this and tried to seize power in Berlin in January. The government had the uprising put down by Freikorps, armed volunteer units. In the fighting Karl Liebknecht and Rosa Luxemburg were murdered.
+      - type: definition
+        term:
+          de: Freikorps
+          en: Freikorps
+        explanation:
+          de: Bewaffnete Freiwilligenverbände aus ehemaligen Soldaten, die 1919 für die Regierung kämpften, aber oft
+            die Republik ablehnten.
+          en: Armed volunteer units of former soldiers who fought for the government in 1919 but often rejected the
+            republic.
+      - type: definition
+        term:
+          de: Nationalversammlung
+          en: National Assembly
+        explanation:
+          de: Das gewählte Parlament von 1919, das die Verfassung schrieb.
+          en: The elected parliament of 1919 that wrote the constitution.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: gruppen-ziele
+        text:
+          de: Ordne jede Gruppe ihrem Ziel zu.
+          en: Match each group to its aim.
+        pairs:
+          - left:
+              de: Ebert und die Mehrheit der SPD
+              en: Ebert and the majority of the SPD
+            right:
+              de: Schnell ein Parlament wählen, um Ordnung zu schaffen
+              en: Quickly elect a parliament to create order
+          - left:
+              de: Der Spartakusbund
+              en: The Spartacus League
+            right:
+              de: Die Macht den Räten geben und die Wirtschaft umbauen
+              en: Give power to the councils and rebuild the economy
+          - left:
+              de: Die Mehrheit im Reichsrätekongress
+              en: The majority in the National Congress of Councils
+            right:
+              de: Sich selbst zugunsten einer Nationalversammlung zurücknehmen
+              en: Step back in favour of a National Assembly
+        distractors:
+          - de: Den Kaiser zurückholen
+            en: Bring back the emperor
+        explanation:
+          de: Die Mehrheit der Räte war selbst für das Parlament. Das war kein Sieg der Gewalt, sondern ein Beschluss.
+          en: The majority of the councils themselves wanted a parliament. That was no victory of force, but a decision.
+      - type: single-choice
+        id: argument
+        text:
+          de: Welches Argument sprach für ein Parlament und gegen ein reines Rätesystem?
+          en: Which argument spoke for a parliament and against a pure council system?
+        options:
+          - text:
+              de: Alle Erwachsenen, auch Bäuerinnen und Beamte, konnten ihre Vertreter wählen, nicht nur Arbeiter und
+                Soldaten.
+              en:
+                All adults, also farmers' wives and civil servants, could choose their representatives, not only workers
+                and soldiers.
+            correct: true
+            info:
+              de: Im Rätesystem wären Gruppen ohne Betrieb oder Kaserne kaum vertreten gewesen.
+              en: In a council system groups without a factory or barracks would hardly have been represented.
+          - text:
+              de: Ein Parlament konnte Abgeordnete jederzeit abberufen, wenn sie gegen den Willen der Wähler handelten.
+              en: A parliament could recall members at any time if they acted against the voters' will.
+            correct: false
+            info:
+              de: Das Abberufen ist ein Merkmal des Rätesystems, nicht des Parlaments.
+              en: Recalling is a feature of the council system, not of parliament.
+          - text:
+              de: Ein Parlament war billiger, weil es keine Wahlen brauchte, sondern nur Ernennungen durch die Regierung.
+              en: A parliament was cheaper because it needed no elections, only appointments by the government.
+            correct: false
+            info:
+              de: Ein Parlament wird gewählt. Ernannt wurde im Kaiserreich der Kanzler.
+              en: A parliament is elected. In the empire it was the chancellor who was appointed.
+          - text:
+              de: Die Siegermächte verlangten für den Frieden einen Kaiser an der Spitze des Parlaments.
+              en: The victorious powers demanded an emperor at the head of parliament as the price for peace.
+            correct: false
+            info:
+              de: Die Alliierten verlangten keine bestimmte Staatsform; der Kaiser war schon gegangen.
+              en: The Allies did not demand a particular form of state; the emperor had already gone.
+        explanation:
+          de:
+            Das Parlament band mehr Gruppen ein. Genau deshalb waren auch Pauls Räte nicht „falsch“, sondern ein anderes
+            Verständnis von Demokratie.
+          en: Parliament included more groups. That is why Paul's councils were not simply “wrong” but a different idea
+            of democracy.
+      - type: single-choice
+        id: sicht
+        text:
+          de: "Karl sagt: „Wir wählen ein Parlament.“ Paul sagt: „Alle Macht den Räten!“ Was zeigt der Streit der beiden?"
+          en: "Karl says: “We elect a parliament.” Paul says: “All power to the councils!” What does the argument of
+            the two show?"
+        options:
+          - text:
+              de: Auch Menschen, die den Kaiser ablehnten, waren sich nicht einig, wie die neue Ordnung aussehen sollte.
+              en: Even people who rejected the emperor did not agree how the new order should look.
+            correct: true
+            info:
+              de: Der Streit ging nicht um den Kaiser, sondern um die Frage, wer künftig entscheidet.
+              en: The dispute was not about the emperor but about who would decide from now on.
+          - text:
+              de: Karl und Paul stritten, weil sie unterschiedliche Parteien im Kaiserreich gewählt hatten.
+              en: Karl and Paul argued because they had voted for different parties in the empire.
+            correct: false
+            info:
+              de: Der Streit betraf die Ordnung nach 1918, nicht ihre Wahl davor.
+              en: The dispute concerned the order after 1918, not their earlier votes.
+          - text:
+              de: Die Revolution war in Wahrheit gar keine Revolution, weil niemand etwas ändern wollte.
+              en: The revolution was in truth no revolution because nobody wanted change.
+            correct: false
+            info:
+              de: Beide wollten eine neue Ordnung; sie wollten nur verschiedene.
+              en: Both wanted a new order; they just wanted different ones.
+          - text:
+              de: "Die Familie spricht für alle Deutschen: Alle waren sich einig, nur Paul nicht."
+              en: "The family speaks for all Germans: everyone agreed, only Paul did not."
+            correct: false
+            info:
+              de: Die Brandts sind erfunden. Sie zeigen nur Sichten, die es gab; viele andere gab es auch.
+              en: The Brandts are invented. They only show views that existed; there were many others.
+        explanation:
+          de: Erfundene Figuren zeigen Sichten, belegen aber nichts. Belege kommen aus Quellen.
+          en: Invented figures show views but prove nothing. Proof comes from sources.
+      - type: ordering
+        id: wege
+        text:
+          de: Bring die Ereignisse vom Winter 1918/19 in die richtige Reihenfolge.
+          en: Put the events of winter 1918/19 in the right order.
+        items:
+          - de: Der Reichsrätekongress beschließt eine Nationalversammlung
+            en: The National Congress of Councils decides on a National Assembly
+          - de: Der Spartakusbund versucht in Berlin die Macht zu übernehmen
+            en: The Spartacus League tries to seize power in Berlin
+          - de: Freikorps schlagen den Aufstand nieder
+            en: Freikorps put down the uprising
+          - de: Die Wahl zur Nationalversammlung findet statt
+            en: The election to the National Assembly takes place
+          - de: Die Nationalversammlung tritt in Weimar zusammen
+            en: The National Assembly meets in Weimar
+        explanation:
+          de:
+            Der Beschluss im Dezember 1918 kam vor dem Aufstand. Die Wahl war am 19. Januar 1919, die Nationalversammlung
+            tagte ab Februar in Weimar.
+          en: The decision in December 1918 came before the uprising. The election was on 19 January 1919; the Assembly
+            met in Weimar from February.
