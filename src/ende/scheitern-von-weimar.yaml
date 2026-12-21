@@ -414,37 +414,38 @@ blocks:
           en: Which answer to the key question is best argued?
         options:
           - text:
-              de: Die Republik scheiterte, weil die Weltwirtschaftskrise Millionen in Not brachte, die Verfassung dem
-                Präsidenten viel Macht gab und Eliten Hitler 1933 an die Macht ließen.
-              en: The republic failed because the Great Depression brought millions into hardship, the constitution gave
-                the President much power and elites let Hitler into power in 1933.
+              de: "Mehrere Ursachen wirkten zusammen: die Not der Krise, die Macht des Präsidenten und die Entscheidung
+                der Eliten."
+              en: "Several causes worked together: the hardship of the crisis, the President's power and the elites'
+                decision."
             correct: true
             info:
-              de: "Sie nennt mehrere Ursachen und verbindet sie: Not, Verfassung und Entscheidungen."
-              en: "It names several causes and links them: hardship, constitution and decisions."
+              de: Sie nennt mehrere Ursachen und verbindet sie.
+              en: It names several causes and links them.
           - text:
-              de: Die Republik scheiterte, weil die Deutschen Demokratie nicht mochten.
-              en: The republic failed because Germans did not like democracy.
+              de: Die Deutschen wollten die Demokratie nicht, deshalb wählten sie die Feinde der Republik.
+              en: Germans did not want democracy, which is why they voted for the enemies of the republic.
             correct: false
             info:
-              de: Bis 1930 wählte die Mehrheit demokratische Parteien; 1932 hatten die Gegner der Republik zusammen über
-                die Hälfte. Trotzdem ist die Aussage zu pauschal, viele wählten aus Not.
-              en: Until 1930 the majority voted for democratic parties; in 1932 the enemies of the republic together had
-                over half. Still the statement is too sweeping; many voted out of hardship.
+              de:
+                Bis 1930 wählte die Mehrheit demokratische Parteien; 1932 hatten die Gegner über die Hälfte. Viele wählten
+                aus Not.
+              en: Until 1930 the majority voted for democratic parties; in 1932 the enemies had over half. Many voted
+                out of hardship.
           - text:
-              de: Die Republik scheiterte, weil Hitler so geschickt war.
-              en: The republic failed because Hitler was so clever.
+              de: Hitler war so geschickt, dass er die Republik fast allein zerstörte, ohne dass jemand helfen musste.
+              en: Hitler was so clever that he destroyed the republic almost alone, without anyone needing to help.
             correct: false
             info:
               de: Sie nennt eine Person und lässt Not, Verfassung und Eliten weg.
               en: It names one person and leaves out hardship, constitution and elites.
           - text:
-              de: Die Republik scheiterte, weil sie aus der Niederlage im Krieg entstanden war.
-              en: The republic failed because it had come out of defeat in the war.
+              de: Die Niederlage im Krieg war zu schwer, deshalb konnte die Republik nie richtig überleben.
+              en: The defeat in the war was too heavy, so the republic could never really survive.
             correct: false
             info:
-              de: Die Niederlage belastete sie, aber sie überlebte die ersten Jahre.
-              en: The defeat burdened it, but it survived the first years.
+              de: Sie überlebte die ersten Jahre und hielt sich bis 1933.
+              en: It survived the first years and lasted until 1933.
         explanation:
           de: Ein gutes Urteil nennt mehrere Ursachen, gewichtet sie und stützt sich auf Belege.
           en: A good judgement names several causes, weighs them and rests on evidence.

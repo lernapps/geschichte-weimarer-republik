@@ -275,26 +275,26 @@ blocks:
               de: Die Republik hatte 1923 noch genug Schutz, obwohl sie in der Krise war.
               en: In 1923 the republic still had enough protection, although in crisis.
           - text:
-              de: Die Alliierten griffen mit Truppen in München ein.
-              en: The Allies intervened with troops in Munich.
+              de: Die Reichswehr half den Putschisten zuerst, wandte sich aber nach dem ersten Schuss ab.
+              en: The Reichswehr first helped the putschists but turned away after the first shot.
             correct: false
             info:
-              de: Es war eine innere deutsche Angelegenheit.
-              en: It was an internal German matter.
+              de: Die Reichswehr und die bayerische Polizei stellten sich von Anfang an gegen den Putsch.
+              en: The Reichswehr and the Bavarian police opposed the putsch from the start.
           - text:
-              de: Hitler wurde sofort zum Tode verurteilt und hingerichtet.
-              en: Hitler was sentenced to death at once and executed.
-            correct: false
-            info:
-              de: Er bekam fünf Jahre Festungshaft und kam nach etwa neun Monaten frei.
-              en: He got five years in a fortress prison and was out after about nine months.
-          - text:
-              de: Die Putschisten hatten keine Waffen dabei.
-              en: The putschists carried no weapons.
+              de: Die Putschisten hatten keine Waffen, deshalb konnte die Polizei sie leicht auflösen.
+              en: The putschists had no weapons, so the police could easily break them up.
             correct: false
             info:
               de: Sie waren bewaffnet; mehrere Menschen starben.
               en: They were armed; several people died.
+          - text:
+              de: Die Alliierten besetzten München, weil sie einen neuen Krieg fürchteten.
+              en: The Allies occupied Munich because they feared a new war.
+            correct: false
+            info:
+              de: Es war eine innere deutsche Angelegenheit.
+              en: It was an internal German matter.
         explanation:
           de:
             Der Putsch scheiterte, aber das milde Urteil zeigt, wie nachsichtig viele Gerichte gegenüber rechten Tätern

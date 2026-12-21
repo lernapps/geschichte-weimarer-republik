@@ -247,33 +247,33 @@ blocks:
           en: "A classmate says: “From 1924 on the republic was saved.” What speaks against it?"
         options:
           - text:
-              de: Die Wirtschaft lebte von kurzfristigen Auslandskrediten, und viele Gegner der Republik waren nicht verschwunden.
-              en: The economy lived on short-term foreign loans, and many enemies of the republic had not gone.
+              de: Die Wirtschaft lebte von kurzfristigen Krediten aus dem Ausland, und viele Gegner der Republik blieben.
+              en: The economy lived on short-term foreign loans, and many enemies of the republic remained.
             correct: true
             info:
               de: Beides würde in der Weltwirtschaftskrise gefährlich.
               en: Both would become dangerous in the Great Depression.
           - text:
-              de: Die Reichsmark war 1924 schon wieder wertlos geworden.
-              en: The Reichsmark had already become worthless again in 1924.
+              de: Die Reparationen stiegen wieder stark an, und die Inflation kehrte 1925 zurück.
+              en: Reparations rose strongly again, and inflation returned in 1925.
             correct: false
             info:
-              de: Die Reichsmark blieb bis 1948 stabil.
-              en: The Reichsmark stayed stable until 1948.
+              de: Die Reichsmark blieb stabil, und der Dawes-Plan senkte die Raten.
+              en: The Reichsmark stayed stable, and the Dawes Plan lowered the instalments.
           - text:
-              de: Frankreich erklärte Deutschland 1925 erneut den Krieg.
-              en: France declared war on Germany again in 1925.
+              de: Die Verträge von Locarno wurden von Frankreich 1925 bald wieder gekündigt.
+              en: The Locarno treaties were soon cancelled by France in 1925.
             correct: false
             info:
-              de: Frankreich unterschrieb Locarno.
-              en: France signed Locarno.
+              de: Locarno blieb in Kraft und beruhigte die Westgrenze.
+              en: Locarno stayed in force and calmed the western border.
           - text:
-              de: Die Frauen verloren 1924 das Wahlrecht wieder.
-              en: Women lost the vote again in 1924.
+              de: Die Wahl von Hindenburg 1925 zeigte, dass die Mehrheit die Republik ablehnte.
+              en: Hindenburg's election in 1925 showed that the majority rejected the republic.
             correct: false
             info:
-              de: Das Frauenwahlrecht blieb bis 1933.
-              en: Women's suffrage lasted until 1933.
+              de: Er gewann knapp; viele Wähler anderer Parteien stützten die Republik weiter.
+              en: He won narrowly; many voters of other parties still backed the republic.
         explanation:
           de: Eine ruhige Zeit kann trügen. Das lernst du im nächsten Kapitel.
           en: A calm time can deceive. You learn that in the next chapter.
