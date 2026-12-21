@@ -11,3 +11,16 @@ pages:
   - inflation-1923
   - krisenjahr-1923
   - stabilisierung
+selfAssessment:
+  pages:
+    - exercises:
+        - /krisen/feinde-der-republik/#gegner
+        - /krisen/feinde-der-republik/#kapp-ende
+        - /krisen/inflation-1923/#brot
+    - exercises:
+        - /krisen/inflation-1923/#kette
+        - /krisen/krisenjahr-1923/#folge
+        - /krisen/krisenjahr-1923/#putsch-scheitert
+    - exercises:
+        - /krisen/stabilisierung/#vertraege
+        - /krisen/stabilisierung/#stationen

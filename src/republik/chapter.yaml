@@ -15,3 +15,16 @@ pages:
   - raete-oder-parlament
   - weimarer-verfassung
   - frauenwahlrecht
+selfAssessment:
+  pages:
+    - exercises:
+        - /republik/novemberrevolution/#reihenfolge
+        - /republik/novemberrevolution/#zwei-republiken
+        - /republik/raete-oder-parlament/#gruppen-ziele
+    - exercises:
+        - /republik/raete-oder-parlament/#wege
+        - /republik/weimarer-verfassung/#kanzler
+        - /republik/weimarer-verfassung/#artikel
+    - exercises:
+        - /republik/frauenwahlrecht/#anteil
+        - /republik/frauenwahlrecht/#reihenfolge

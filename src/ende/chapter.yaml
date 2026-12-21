@@ -12,3 +12,16 @@ pages:
   - praesidialkabinette
   - aufstieg-der-nsdap
   - scheitern-von-weimar
+selfAssessment:
+  pages:
+    - exercises:
+        - /ende/weltwirtschaftskrise/#faktor
+        - /ende/weltwirtschaftskrise/#kette-wwk
+        - /ende/praesidialkabinette/#verhaeltnis
+    - exercises:
+        - /ende/praesidialkabinette/#namen
+        - /ende/aufstieg-der-nsdap/#wahl-1930
+        - /ende/aufstieg-der-nsdap/#wahlfolge
+    - exercises:
+        - /ende/scheitern-von-weimar/#belege
+        - /ende/scheitern-von-weimar/#einseitig

@@ -33,12 +33,12 @@ Jede Seite: Abschnitt `einstieg` (Leitfrage, Ziel, Quelle oder Zeitstrahl), Absc
 - Zuordnen: `matching` (Artikel zu Organen, Gruppen zu Zielen).
 - Reihenfolge: `ordering` ohne Zahl in den Optionen.
 - Zahl lesen: `number` mit Toleranz (Wahlergebnisse, Preise).
-- Fieberkurve: Höhe der Krise einschätzen (`single-choice`), dann den Grund. Die Daten stehen in `src/data/fieberkurve.yaml`.
+- Fieberkurve: Höhe der Krise einschätzen (`single-choice`), dann den Grund. Die Punkte (Jahr, Name, Stufe) stehen je Seite in den Props von `VerlaufskurveAnzeige`; sie wachsen von Seite zu Seite (1918, 1919, 1920, 1923, 1924, 1926, 1929, 1930, 1932, 1933). Eine Seite zeigt die bisherigen Punkte und einen offenen, den die Lernenden einschätzen.
 
 ## Figures
 
-- `ZeitstrahlAnzeige` (G-01), `SchaubildAnzeige` (G-03, Daten `src/data/verfassung-weimar.yaml`, Erweiterung `partikel` für „löst den Reichstag auf“), `VerlaufskurveAnzeige` (G-04, Fieberkurve): Kopien aus dem Branch `vorgaben`, nur Anzeige, mit `nojs`-Text.
-- Wahlergebnisse 1928–1932: SVG in `src/images/` (de und en), erzeugt aus `src/data/wahlen.yaml`.
+- `ZeitstrahlAnzeige` (G-01), `SchaubildAnzeige` (G-03, Daten `src/data/verfassung-weimar-{kaesten,pfeile,verben}.yaml`, Erweiterung `partikel` für „löst den Reichstag auf“), `VerlaufskurveAnzeige` (G-04, Fieberkurve): Kopien aus dem Branch `vorgaben`, nur Anzeige, mit `nojs`-Text.
+- Wahlergebnisse 1928–1932: SVG `src/images/wahlen-1928-1932-de.svg` und `-en.svg` (eigene Darstellung nach der Statistik des Deutschen Reichs; Werte als Balkenbeschriftung, Alternativtext nennt alle Zahlen). Geändert wird jeder Wert in beiden Dateien.
 - Originalbilder (Plakate, Foto, Geldschein) mit Nachweis (`source`, `author`, `licence`); Plakate der NSDAP und KPD nur als eingeordnete Quelle mit Kärtchen. Keine Fotos von Toten oder Gewalt.
 
 ## Sources
@@ -47,7 +47,7 @@ Lernlandkarte; Lehrpläne HE, BY, NW; Fachliteratur: Heinrich August Winkler, �
 
 ## Adding a chapter or round
 
-1. Seite als Datei im Kapitelordner anlegen, in `pages` der `chapter.yaml` eintragen. 2. `competencies` der Karte nennen. 3. Muster der Nachbarseite kopieren (Einstieg, Quellenkärtchen, Übung). 4. Daten in `src/data/`. 5. `npx vp check --fix`, dann `npx --no -- lernapps check`, Commit.
+1. Seite als Datei im Kapitelordner anlegen, in `pages` der `chapter.yaml` eintragen. 2. `competencies` der Karte nennen. 3. Muster der Nachbarseite kopieren (Einstieg, Quellenkärtchen, Übung). 4. Daten in `src/data/`. 5. 1 bis 3 ihrer Übungen in `selfAssessment` der `chapter.yaml` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. 6. `npx vp check --fix`, dann `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
