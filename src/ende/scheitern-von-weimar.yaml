@@ -1,0 +1,351 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Scheitern der Weimarer Republik
+  en: Collapse of the Weimar Republic
+description:
+  de: Mehrere Ursachen für das Ende der Republik nennen und gewichten, mit einem eigenen Urteil.
+  en: Name and weigh several causes of the end of the republic, with your own judgement.
+competencies:
+  - scheitern-von-weimar
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Die Frage, die alles verbindet
+      en: The question that connects everything
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum scheiterte die erste deutsche Demokratie?**
+
+            Am Ende dieser Seite kannst du mehrere Ursachen für das Scheitern der Weimarer Republik nennen und gewichten, also sagen, welche am schwersten wog. Du kennst jetzt alle Stationen.
+
+            **Familie Brandt** (erfunden): Am Küchentisch streiten Karl, Martha, Paul und Anna im Januar 1933 darüber, wer schuld ist. Karl meint: die Wirtschaft. Paul meint: die Politiker. Anna meint: die Wähler. Jeder hat einen Teil der Wahrheit.
+          en: |
+            **Key question: Why did the first German democracy fail?**
+
+            At the end of this page you can name several causes of the failure of the Weimar Republic and weigh them, that is say which weighed most heavily. You now know all the stations.
+
+            **The Brandt family** (invented): At the kitchen table Karl, Martha, Paul and Anna argue in January 1933 about who is to blame. Karl says: the economy. Paul says: the politicians. Anna says: the voters. Each has a part of the truth.
+  - type: section
+    id: ende
+    title:
+      de: Der 30. Januar 1933
+      en: 30 January 1933
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach den Wahlen von 1932 hatte kein Kanzler eine Mehrheit. Franz von Papen und andere Männer aus der Politik und der Wirtschaft glaubten, sie könnten Hitler lenken. Sie überzeugten Hindenburg. Am 30. Januar 1933 **ernannte** der Reichspräsident Adolf Hitler zum Reichskanzler. Hitler war nicht gewählt worden. In seiner Regierung saßen nur drei Minister der NSDAP.
+
+            Wenige Wochen später begann die Diktatur: Notverordnungen, Verbote und das Ermächtigungsgesetz setzten die Demokratie außer Kraft. Das ist das Thema des nächsten Explainers.
+          en: |
+            After the elections of 1932 no chancellor had a majority. Franz von Papen and other men from politics and business believed they could steer Hitler. They convinced Hindenburg. On 30 January 1933 the Reich President **appointed** Adolf Hitler as chancellor. Hitler had not been elected. Only three ministers of the NSDAP sat in his government.
+
+            A few weeks later the dictatorship began: emergency decrees, bans and the Enabling Act put democracy out of force. That is the subject of the next explainer.
+  - type: section
+    id: kurve
+    title:
+      de: "Die Fieberkurve: 1933"
+      en: "The fever chart: 1933"
+    blocks:
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: stabil
+              en: stable
+            - de: angespannt
+              en: tense
+            - de: Krise
+              en: crisis
+            - de: große Krise
+              en: major crisis
+            - de: schwere Krise
+              en: severe crisis
+          punkte:
+            - jahr: 1918
+              name:
+                de: Revolution
+                en: Revolution
+              stufe: 4
+            - jahr: 1919
+              name:
+                de: Verfassung
+                en: Constitution
+              stufe: 3
+            - jahr: 1920
+              name:
+                de: Kapp-Putsch
+                en: Kapp putsch
+              stufe: 4
+            - jahr: 1923
+              name:
+                de: Krisenjahr
+                en: Crisis year
+              stufe: 5
+            - jahr: 1924
+              name:
+                de: Dawes-Plan
+                en: Dawes Plan
+              stufe: 2
+            - jahr: 1926
+              name:
+                de: Völkerbund
+                en: League of Nations
+              stufe: 1
+            - jahr: 1929
+              name:
+                de: Börsenkrach
+                en: Stock crash
+              stufe: 4
+            - jahr: 1930
+              name:
+                de: Brüning
+                en: Brüning
+              stufe: 4
+            - jahr: 1932
+              name:
+                de: Wahlen 1932
+                en: Elections 1932
+              stufe: 5
+          offen:
+            jahr: 1933
+            name:
+              de: Hitler Kanzler
+              en: Hitler chancellor
+          texte:
+            titel:
+              de: Fieberkurve der Republik
+              en: Fever chart of the republic
+            satz:
+              de: Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis schwere Krise.
+              en: Chart of the situation of the Weimar Republic, five levels from stable to severe crisis.
+            offen:
+              de: "Als Nächstes:"
+              en: "Next:"
+            figuren:
+              de: "Die Figuren:"
+              en: "The figures:"
+        nojs:
+          de: Fieberkurve bis 1932 schwere Krise. Offen ist 1933, Hitler wird Kanzler.
+          en: Fever chart up to 1932 severe crisis. Open is 1933, Hitler becomes chancellor.
+      - type: text
+        text:
+          de: |
+            Die Kurve zeigt die Jahre bis 1932. Schätze den letzten Punkt: 1933.
+          en: |
+            The chart shows the years up to 1932. Estimate the last point: 1933.
+  - type: section
+    id: urteil
+    title:
+      de: Ursachen gewichten
+      en: Weighing the causes
+    blocks:
+      - type: text
+        text:
+          de: |
+            Historiker nennen mehrere Ursachen, die zusammenwirkten:
+
+            - **Weltwirtschaftskrise:** Not und Arbeitslosigkeit machten Wähler offen für Radikale.
+            - **Schwächen der Verfassung:** Artikel 48, ein starker Präsident, keine Hürde für kleine Parteien.
+            - **Feinde der Demokratie:** NSDAP, KPD und die Rechten, die die Republik nie wollten.
+            - **Politische Eliten:** Hindenburg, Papen und andere öffneten Hitler die Tür.
+            - **Zerstrittene Demokraten:** Die Parteien fanden 1930 keinen Kompromiss mehr.
+            - **Belastungen seit 1919:** Versailler Vertrag, Dolchstoßlegende, Inflation.
+
+            Ein Urteil nennt Ursachen **und** sagt, welche wichtiger war, mit Belegen.
+          en: |
+            Historians name several causes that worked together:
+
+            - **Great Depression:** Hardship and unemployment made voters open to radicals.
+            - **Weaknesses of the constitution:** Article 48, a strong president, no threshold for small parties.
+            - **Enemies of democracy:** NSDAP, KPD and the right wing who never wanted the republic.
+            - **Political elites:** Hindenburg, Papen and others opened the door to Hitler.
+            - **Divided democrats:** The parties found no compromise in 1930.
+            - **Burdens since 1919:** Treaty of Versailles, stab-in-the-back myth, inflation.
+
+            A judgement names causes **and** says which was more important, with evidence.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: true-false
+        id: gewaehlt
+        text:
+          de: Hitler wurde 1933 von der Mehrheit der Wähler zum Reichskanzler gewählt.
+          en: Hitler was elected chancellor in 1933 by the majority of voters.
+        answer: false
+        explanation:
+          de: Hitler wurde von Hindenburg ernannt. Bei der letzten freien Wahl im November 1932 hatte die NSDAP etwas
+            mehr als ein Drittel der Stimmen bekommen.
+          en: Hitler was appointed by Hindenburg. In the last free election in November 1932 the NSDAP got a little
+            more than a third of the votes.
+      - type: matching
+        id: belege
+        text:
+          de: Ordne jeder Ursache einen passenden Beleg zu.
+          en: Match each cause to a fitting piece of evidence.
+        pairs:
+          - left:
+              de: Weltwirtschaftskrise
+              en: Great Depression
+            right:
+              de: Die Zahl der Arbeitslosen stieg von etwa 1,9 auf etwa 5,6 Millionen
+              en: The number of unemployed rose from about 1.9 to about 5.6 million
+          - left:
+              de: Schwäche der Verfassung
+              en: Weakness of the constitution
+            right:
+              de: 1932 gab es etwa 66 Notverordnungen und nur etwa 5 Gesetze
+              en: In 1932 there were about 66 emergency decrees and only about 5 laws
+          - left:
+              de: Feinde der Demokratie
+              en: Enemies of democracy
+            right:
+              de: Die NSDAP wuchs von 2,6 auf 37,3 Prozent der Stimmen
+              en: The NSDAP grew from 2.6 to 37.3 per cent of the votes
+          - left:
+              de: Politische Eliten
+              en: Political elites
+            right:
+              de: Hindenburg ernannte Hitler 1933 zum Kanzler
+              en: Hindenburg appointed Hitler chancellor in 1933
+        explanation:
+          de: "Jede Ursache hat ihren Beleg: Zahlen, Artikel, Wahlen und Entscheidungen."
+          en: "Each cause has its evidence: numbers, articles, elections and decisions."
+      - type: single-choice
+        id: einseitig
+        text:
+          de: Welche Aussage macht es sich mit der Erklärung zu leicht?
+          en: Which statement makes the explanation too easy?
+        options:
+          - text:
+              de: Die Republik scheiterte allein am Versailler Vertrag.
+              en: The republic failed solely because of the Treaty of Versailles.
+            correct: true
+            info:
+              de:
+                Der Vertrag belastete sie, aber ohne Weltwirtschaftskrise, Feinde der Demokratie und Fehlentscheidungen
+                wäre das Ende nicht gekommen.
+              en: The treaty burdened it, but without the Great Depression, enemies of democracy and wrong decisions the
+                end would not have come.
+          - text:
+              de: Die Republik scheiterte an mehreren Ursachen, die zusammenwirkten.
+              en: The republic failed because of several causes working together.
+            correct: false
+            info:
+              de: Das ist die Sicht der Forschung.
+              en: That is the view of research.
+          - text:
+              de: Die Weltwirtschaftskrise war ein wichtiger Grund, aber nicht der einzige.
+              en: The Great Depression was an important cause but not the only one.
+            correct: false
+            info:
+              de: "Das ist begründet: Die Republik hielt 1923 und überstand viele Krisen."
+              en: "That is justified: the republic held in 1923 and survived many crises."
+          - text:
+              de: Ohne Hindenburgs Entscheidung wäre Hitler am 30. Januar nicht Kanzler geworden.
+              en: Without Hindenburg's decision Hitler would not have become chancellor on 30 January.
+            correct: false
+            info:
+              de: "Das stimmt und zeigt, dass Menschen Entscheidungen trafen: Es war nicht unvermeidlich."
+              en: "That is true and shows that people made decisions: it was not unavoidable."
+        explanation:
+          de: Wer nur eine Ursache nennt, übersieht die anderen. Das Ende war nicht unvermeidlich.
+          en: Whoever names only one cause overlooks the others. The end was not unavoidable.
+      - type: single-choice
+        id: stufe-1933
+        text:
+          de: Wie ernst war die Lage 1933? Schätze den letzten Punkt der Fieberkurve.
+          en: How serious was the situation in 1933? Estimate the last point on the fever chart.
+        options:
+          - text:
+              de: "schwere Krise: Die Demokratie wurde in wenigen Wochen zerstört."
+              en: "severe crisis: democracy was destroyed within a few weeks."
+            correct: true
+            info:
+              de: Die Kurve endet auf der obersten Stufe, weil die Republik endete.
+              en: The chart ends at the top level because the republic ended.
+          - text:
+              de: "große Krise: Die Lage entspannte sich, weil Hindenburg wieder regierte."
+              en: "major crisis: the situation eased because Hindenburg ruled again."
+            correct: false
+            info:
+              de: Mit Hitler als Kanzler begann das Ende der Demokratie.
+              en: With Hitler as chancellor the end of democracy began.
+          - text:
+              de: "stabil: Mit einer Regierung ohne Notverordnungen war die Krise vorbei."
+              en: "stable: with a government without emergency decrees the crisis was over."
+            correct: false
+            info:
+              de: Die Regierung Hitler regierte bald mit Notverordnungen und Gewalt.
+              en: The Hitler government soon governed with emergency decrees and violence.
+          - text:
+              de: "Krise: Die Republik bestand weiter, nur mit neuem Kanzler."
+              en: "crisis: the republic went on, only with a new chancellor."
+            correct: false
+            info:
+              de: Die Verfassung wurde ausgehöhlt und die Republik beseitigt.
+              en: The constitution was hollowed out and the republic removed.
+        explanation:
+          de: Zum Urteil gehört die Begründung, nicht die Stufe allein.
+          en: A judgement includes the reason, not the level alone.
+      - type: single-choice
+        id: urteil-final
+        text:
+          de: Welche Antwort auf die Leitfrage ist am besten begründet?
+          en: Which answer to the key question is best argued?
+        options:
+          - text:
+              de: Die Republik scheiterte, weil die Weltwirtschaftskrise Millionen in Not brachte, die Verfassung dem
+                Präsidenten viel Macht gab und Eliten Hitler 1933 an die Macht ließen.
+              en: The republic failed because the Great Depression brought millions into hardship, the constitution gave
+                the President much power and elites let Hitler into power in 1933.
+            correct: true
+            info:
+              de: "Sie nennt mehrere Ursachen und verbindet sie: Not, Verfassung und Entscheidungen."
+              en: "It names several causes and links them: hardship, constitution and decisions."
+          - text:
+              de: Die Republik scheiterte, weil die Deutschen Demokratie nicht mochten.
+              en: The republic failed because Germans did not like democracy.
+            correct: false
+            info:
+              de: Die Mehrheit wählte demokratische Parteien; die Aussage ist zu pauschal.
+              en: The majority voted for democratic parties; the statement is too sweeping.
+          - text:
+              de: Die Republik scheiterte, weil Hitler so geschickt war.
+              en: The republic failed because Hitler was so clever.
+            correct: false
+            info:
+              de: Sie nennt eine Person und lässt Not, Verfassung und Eliten weg.
+              en: It names one person and leaves out hardship, constitution and elites.
+          - text:
+              de: Die Republik scheiterte, weil sie 1919 im Krieg besiegt worden war.
+              en: The republic failed because it had been born in the defeat of the war in 1919.
+            correct: false
+            info:
+              de: Die Niederlage belastete sie, aber sie überlebte die ersten Jahre.
+              en: The defeat burdened it, but it survived the first years.
+        explanation:
+          de: Ein gutes Urteil nennt mehrere Ursachen, gewichtet sie und stützt sich auf Belege.
+          en: A good judgement names several causes, weighs them and rests on evidence.
+  - type: section
+    id: gegenwart
+    title:
+      de: Was heißt das heute?
+      en: What does this mean today?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Das Grundgesetz von 1949 zog Lehren aus Weimar. **Artikel 1** schützt die Würde des Menschen und steht über allem. Eine Partei braucht in der Regel mindestens fünf Prozent der Stimmen, um in den Bundestag zu kommen. Ein Kanzler kann nur abgewählt werden, wenn der Bundestag zugleich einen Nachfolger wählt. Der Bundespräsident hat viel weniger Macht als der Reichspräsident.
+
+            Frage dich: Welche Regeln schützen eine Demokratie, und was kannst du selbst tun, damit sie hält? Auf der Seite zum Grundgesetz in einem späteren Explainer vergleichst du beide Verfassungen.
+          en: |
+            The Basic Law of 1949 drew lessons from Weimar. **Article 1** protects human dignity and stands above everything. A party usually needs at least five per cent of the votes to enter the Bundestag. A chancellor can only be voted out if the Bundestag at the same time elects a successor. The Federal President has much less power than the Reich President.
+
+            Ask yourself: Which rules protect a democracy, and what can you do yourself to keep it? On the page about the Basic Law in a later explainer you compare both constitutions.

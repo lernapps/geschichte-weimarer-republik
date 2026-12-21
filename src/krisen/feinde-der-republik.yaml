@@ -1,0 +1,453 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Feinde der Weimarer Republik
+  en: Enemies of the Weimar Republic
+description:
+  de: "Wer die Republik von rechts und links bekämpfte: Dolchstoßlegende, Kapp-Putsch, Morde und Aufstände."
+  en: "Who fought the republic from the right and the left: stab-in-the-back myth, Kapp putsch, murders and uprisings."
+competencies:
+  - feinde-der-republik
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Wer bekämpft die Republik?
+      en: Who fights the republic?
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wer kämpfte gegen die Weimarer Republik, und womit?**
+
+            Am Ende dieser Seite kannst du erklären, wie Gegner von rechts und links gegen die Demokratie kämpften, zum Beispiel mit der Dolchstoßlegende. Du weißt schon: Viele Deutsche lehnten den Versailler Vertrag ab, und die Revolution hatte die Gesellschaft gespalten.
+          en: |
+            **Key question: Who fought against the Weimar Republic, and with what?**
+
+            At the end of this page you can explain how enemies from the right and the left fought against democracy, for example with the stab-in-the-back myth. You already know: many Germans rejected the Treaty of Versailles, and the revolution had split society.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 1920
+            bis: 1929
+            name:
+              de: Krisen
+              en: Crises
+          frueher:
+            - name:
+                de: Weimarer Verfassung
+                en: Weimar constitution
+              jahr: 1919
+          ereignisse:
+            - name:
+                de: Kapp-Putsch
+                en: Kapp putsch
+              jahr: 1920
+            - name:
+                de: Krisenjahr
+                en: Crisis year
+              jahr: 1923
+            - name:
+                de: Dawes-Plan
+                en: Dawes Plan
+              jahr: 1924
+          texte:
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            massstab:
+              de: "Maßstab: große Zeitleiste"
+              en: "Scale: big timeline"
+            kaestchen:
+              de: Ein Kästchen ist ein Jahrzehnt.
+              en: One box is a decade.
+            satz:
+              de: "Zeitstrahl: die Jahre 1920 bis 1929 der Weimarer Republik."
+              en: "Timeline: the years 1920 to 1929 of the Weimar Republic."
+        nojs:
+          de: "Zeitstrahl der Neuzeit mit dem Abschnitt 1920 bis 1929. Eingetragen: 1920 Kapp-Putsch, 1923 Krisenjahr,
+            1924 Dawes-Plan."
+          en: "Timeline of modern times with the section 1920 to 1929. Marked: 1920 Kapp putsch, 1923 crisis year, 1924
+            Dawes Plan."
+  - type: section
+    id: rechts
+    title:
+      de: Feinde von rechts
+      en: Enemies on the right
+    blocks:
+      - type: text
+        text:
+          de: |
+            Rechte Gegner wollten die Republik und ihre Politiker bekämpfen. Sie verbreiteten die **Dolchstoßlegende**: Das Heer sei im Krieg nicht besiegt worden, sondern von Revolutionären und Politikern „von hinten erdolcht“ worden. Das stimmt nicht. Die Oberste Heeresleitung selbst hatte im Herbst 1918 den Waffenstillstand verlangt, weil sie nicht mehr siegen konnte.
+
+            Im März 1920 besetzten Freikorps unter Wolfgang Kapp Berlin. Die Regierung floh. Gewerkschaften und Arbeiter riefen den Generalstreik aus, und der **Kapp-Putsch** brach nach wenigen Tagen zusammen. Die Reichswehr hatte nicht auf die Putschisten geschossen. Rechte Attentäter ermordeten Politiker der Republik, 1921 Matthias Erzberger und 1922 Walther Rathenau.
+          en: |
+            Enemies on the right wanted to fight the republic and its politicians. They spread the **stab-in-the-back myth**: the army had not been beaten in the war but “stabbed in the back” by revolutionaries and politicians. That is not true. The army command itself had demanded the armistice in autumn 1918 because it could no longer win.
+
+            In March 1920 Freikorps under Wolfgang Kapp occupied Berlin. The government fled. Trade unions and workers called a general strike, and the **Kapp putsch** collapsed after a few days. The Reichswehr had not fired on the putschists. Right-wing assassins murdered politicians of the republic, Matthias Erzberger in 1921 and Walther Rathenau in 1922.
+      - &id001
+        type: quote
+        text:
+          de: "Ein englischer General hat mit Recht gesagt: Die deutsche Armee ist von hinten erdolcht worden."
+          en: "An English general rightly said: the German army was stabbed in the back."
+        origin:
+          author: Paul von Hindenburg
+          work:
+            de: Aussage vor dem Untersuchungsausschuss der Nationalversammlung, 18. November 1919
+            en: Statement before the inquiry committee of the National Assembly, 18 November 1919
+          year: 1919
+        source:
+          de: "Stenographischer Bericht, 1919; englisch: eigene Übersetzung"
+          en: "Shorthand record, 1919; English: own translation"
+        licence: gemeinfrei
+      - &id002
+        type: table
+        caption:
+          de: "Quellenkärtchen: Hindenburgs Aussage"
+          en: "Source card: Hindenburg's statement"
+        rowHeaders: true
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Aussage vor einem Ausschuss (Überrest)
+              en: Statement before a committee (remains)
+          - - de: Wer?
+              en: Who?
+            - de: Paul von Hindenburg, bis 1919 Chef der Obersten Heeresleitung
+              en: Paul von Hindenburg, until 1919 head of the army command
+          - - de: Wann?
+              en: When?
+            - de: 18. November 1919, ein Jahr nach der Revolution
+              en: 18 November 1919, a year after the revolution
+          - - de: Für wen?
+              en: For whom?
+            - de: Für den Ausschuss und die Zeitungen
+              en: For the committee and the newspapers
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte die Schuld an der Niederlage von der Armee auf die Politiker lenken.
+              en: He wanted to turn the blame for defeat from the army towards politicians.
+      - type: quote
+        text:
+          de: "Da steht der Feind, der sein Gift in die Wunden eines Volkes träufelt. – Da steht der Feind – und darüber
+            ist kein Zweifel: Dieser Feind steht rechts!"
+          en: "There stands the enemy, who drips his poison into the wounds of a people. There stands the enemy, and
+            there is no doubt: this enemy stands on the right!"
+        origin:
+          author: Joseph Wirth
+          work:
+            de: Reichstagsrede nach dem Mord an Walther Rathenau, 25. Juni 1922
+            en: Reichstag speech after the murder of Walther Rathenau, 25 June 1922
+          year: 1922
+        source:
+          de: "Stenographische Berichte des Reichstags, 1922; englisch: eigene Übersetzung"
+          en: "Shorthand reports of the Reichstag, 1922; English: own translation"
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Wirths Rede"
+          en: "Source card: Wirth's speech"
+        rowHeaders: true
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Rede im Parlament (Überrest)
+              en: Speech in parliament (remains)
+          - - de: Wer?
+              en: Who?
+            - de: Joseph Wirth, Reichskanzler, Zentrum
+              en: Joseph Wirth, chancellor, Centre Party
+          - - de: Wann?
+              en: When?
+            - de: 25. Juni 1922, einen Tag nach dem Mord an Rathenau
+              en: 25 June 1922, a day after the murder of Rathenau
+          - - de: Für wen?
+              en: For whom?
+            - de: Für die Abgeordneten und die Öffentlichkeit
+              en: For the members and the public
+          - - de: Warum?
+              en: Why?
+            - de: Er wollte vor der Gefahr von rechts warnen und die Republik verteidigen.
+              en: He wanted to warn of the danger from the right and to defend the republic.
+      - type: definition
+        term:
+          de: Dolchstoßlegende
+          en: Stab-in-the-back myth
+        explanation:
+          de: Die falsche Behauptung, das deutsche Heer sei 1918 unbesiegt gewesen und von Politikern und Revolutionären
+            verraten worden.
+          en: The false claim that the German army was undefeated in 1918 and betrayed by politicians and revolutionaries.
+      - type: definition
+        term:
+          de: Putsch
+          en: Putsch
+        explanation:
+          de: Der Versuch, mit Gewalt und gegen das Gesetz die Regierung zu stürzen.
+          en: An attempt to overthrow the government by force and against the law.
+  - type: section
+    id: links
+    title:
+      de: Feinde von links
+      en: Enemies on the left
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auch links gab es Gegner. Die **KPD**, die Kommunistische Partei, wollte statt der Republik eine Räterepublik nach dem Vorbild Sowjetrusslands. Sie rief mehrfach zu Aufständen auf, zum Beispiel 1921 in Mitteldeutschland und 1923 in Hamburg. Die Aufstände scheiterten. Die Republik antwortete mit Polizei und Reichswehr. Gegen rechts ging sie dagegen oft milder vor.
+          en: |
+            There were enemies on the left too. The **KPD**, the Communist Party, wanted a council republic on the model of Soviet Russia instead of the republic. It called several times for uprisings, for example in central Germany in 1921 and in Hamburg in 1923. The uprisings failed. The republic answered with police and the Reichswehr. Against the right it often acted more mildly.
+      - type: definition
+        term:
+          de: KPD
+          en: KPD
+        explanation:
+          de: Die Kommunistische Partei Deutschlands, gegründet 1918/19; sie wollte eine Räterepublik nach sowjetischem
+            Vorbild.
+          en: The Communist Party of Germany, founded 1918/19; it wanted a council republic on the Soviet model.
+  - type: section
+    id: kurve
+    title:
+      de: "Die Fieberkurve: 1920"
+      en: "The fever chart: 1920"
+    blocks:
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: stabil
+              en: stable
+            - de: angespannt
+              en: tense
+            - de: Krise
+              en: crisis
+            - de: große Krise
+              en: major crisis
+            - de: schwere Krise
+              en: severe crisis
+          punkte:
+            - jahr: 1918
+              name:
+                de: Revolution
+                en: Revolution
+              stufe: 4
+            - jahr: 1919
+              name:
+                de: Verfassung
+                en: Constitution
+              stufe: 3
+          offen:
+            jahr: 1920
+            name:
+              de: Kapp-Putsch
+              en: Kapp putsch
+          texte:
+            titel:
+              de: Fieberkurve der Republik
+              en: Fever chart of the republic
+            satz:
+              de: Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis schwere Krise.
+              en: Chart of the situation of the Weimar Republic, five levels from stable to severe crisis.
+            offen:
+              de: "Als Nächstes:"
+              en: "Next:"
+            figuren:
+              de: "Die Figuren:"
+              en: "The figures:"
+        nojs:
+          de: "Fieberkurve: 1918 große Krise, 1919 Krise. Offen ist 1920, Kapp-Putsch."
+          en: "Fever chart: 1918 major crisis, 1919 crisis. Open is 1920, Kapp putsch."
+      - type: text
+        text:
+          de: |
+            Die Kurve zeigt 1918 und 1919. Schätze jetzt 1920: den Kapp-Putsch.
+          en: |
+            The chart shows 1918 and 1919. Now estimate 1920: the Kapp putsch.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: dolchstoss
+        text:
+          de: Was wollte Hindenburg mit seiner Aussage über den „Dolchstoß“ erreichen?
+          en: What did Hindenburg want to achieve with his statement about the “stab in the back”?
+        material:
+          - *id001
+          - *id002
+        options:
+          - text:
+              de: Er wollte die Schuld an der Niederlage von der Armee auf andere lenken.
+              en: He wanted to shift the blame for defeat from the army onto others.
+            correct: true
+            info:
+              de: Die Armee hatte den Krieg verloren. Die Legende machte die Republik zum Sündenbock.
+              en: The army had lost the war. The myth made the republic the scapegoat.
+          - text:
+              de: Er wollte genau berichten, wie die Front im Herbst 1918 zusammengebrochen war.
+              en: He wanted to report exactly how the front collapsed in autumn 1918.
+            correct: false
+            info:
+              de: Er selbst hatte den Waffenstillstand verlangt, was die Legende ausblendet.
+              en: He himself had demanded the armistice, which the myth ignores.
+          - text:
+              de: Er wollte die Alliierten überzeugen, den Versailler Vertrag zu mildern.
+              en: He wanted to convince the Allies to soften the Treaty of Versailles.
+            correct: false
+            info:
+              de: Er sprach vor einem deutschen Ausschuss, nicht vor den Alliierten, und der Vertrag war schon unterzeichnet.
+              en: He spoke before a German committee, not the Allies, and the treaty was already signed.
+          - text:
+              de: Er wollte einem englischen General für seine Hilfe im Krieg danken.
+              en: He wanted to thank an English general for help in the war.
+            correct: false
+            info:
+              de: Der „englische General“ ist nur ein Zitat, das er für seine Behauptung benutzte.
+              en: The “English general” is only a quotation he used for his claim.
+        explanation:
+          de: "Eine Quelle zeigt die Sicht und die Absicht ihres Verfassers: Hindenburg verteidigte das Heer."
+          en: "A source shows its author's view and aim: Hindenburg defended the army."
+      - type: matching
+        id: gegner
+        text:
+          de: Ordne jedes Ereignis dem Lager zu, das dahinterstand.
+          en: Match each event to the camp behind it.
+        pairs:
+          - left:
+              de: Der Kapp-Putsch im März
+              en: The Kapp putsch in March
+            right:
+              de: Freikorps und Offiziere von rechts
+              en: Freikorps and officers from the right
+          - left:
+              de: Die Aufstände in Mitteldeutschland und Hamburg
+              en: The uprisings in central Germany and Hamburg
+            right:
+              de: Die KPD von links
+              en: The KPD from the left
+          - left:
+              de: Die Morde an Erzberger und Rathenau
+              en: The murders of Erzberger and Rathenau
+            right:
+              de: Rechte Attentäter
+              en: Right-wing assassins
+        distractors:
+          - de: Die Siegermächte
+            en: The victorious powers
+        explanation:
+          de: Gefahr kam von beiden Seiten. Die Morde und der Kapp-Putsch gingen von rechts aus.
+          en: Danger came from both sides. The murders and the Kapp putsch came from the right.
+      - type: single-choice
+        id: kapp-ende
+        text:
+          de: Wie wurde der Kapp-Putsch beendet?
+          en: How was the Kapp putsch ended?
+        options:
+          - text:
+              de: Durch einen Generalstreik von Gewerkschaften und Arbeitern.
+              en: By a general strike of trade unions and workers.
+            correct: true
+            info:
+              de: Ohne Verkehr, Strom und Verwaltung konnten die Putschisten nicht regieren.
+              en: Without transport, electricity and administration the putschists could not govern.
+          - text:
+              de: Die Reichswehr schlug ihn mit Waffengewalt nieder.
+              en: The Reichswehr put it down by force of arms.
+            correct: false
+            info:
+              de: "Die Reichswehr hielt sich zurück: „Truppe schießt nicht auf Truppe“."
+              en: "The Reichswehr held back: “troops do not fire on troops”."
+          - text:
+              de: Die Alliierten drohten mit einem neuen Krieg.
+              en: The Allies threatened a new war.
+            correct: false
+            info:
+              de: Das war eine innere Krise; die Alliierten griffen nicht ein.
+              en: It was an internal crisis; the Allies did not step in.
+          - text:
+              de: Kapp gab auf, weil die Wahl verloren war.
+              en: Kapp gave up because the election was lost.
+            correct: false
+            info:
+              de: Es gab keine Wahl, sondern einen Putsch.
+              en: There was no election but a putsch.
+        explanation:
+          de: Ohne die Arbeiter hätte die Republik das Jahr 1920 vielleicht nicht überstanden. Die Reichswehr schützte
+            sie nicht.
+          en: Without the workers the republic might not have survived 1920. The Reichswehr did not protect it.
+      - type: single-choice
+        id: stufe-1920
+        text:
+          de: Wie ernst war die Lage im Jahr des Kapp-Putsches? Schätze den offenen Punkt der Fieberkurve.
+          en: How serious was the situation in the year of the Kapp putsch? Estimate the open point on the fever chart.
+        options:
+          - text:
+              de: "große Krise: Die Regierung musste fliehen, und nur ein Streik rettete die Republik."
+              en: "major crisis: the government had to flee, and only a strike saved the republic."
+            correct: true
+            info:
+              de: Die Republik war kurz gestürzt. Es kam noch schlimmer, im Jahr 1923.
+              en: The republic was briefly overthrown. Worse was to come in 1923.
+          - text:
+              de: "stabil: Der Putsch scheiterte, also war die Republik wieder sicher."
+              en: "stable: the putsch failed, so the republic was safe again."
+            correct: false
+            info:
+              de: Die Gegner blieben, und die Morde gingen weiter.
+              en: The enemies remained, and the murders went on.
+          - text:
+              de: "angespannt: Der Putsch war eine Randerscheinung ohne Bedeutung."
+              en: "tense: the putsch was a side issue without importance."
+            correct: false
+            info:
+              de: "Die Regierung musste Berlin verlassen: das war mehr als eine Randerscheinung."
+              en: "The government had to leave Berlin: more than a side issue."
+          - text:
+              de: "schwere Krise: Die Republik war 1920 am Ende."
+              en: "severe crisis: the republic was finished in 1920."
+            correct: false
+            info:
+              de: Sie überlebte; die schwerste Stufe gilt 1923.
+              en: It survived; the severest level applies to 1923.
+        explanation:
+          de: Die Stufe ist ein Urteil mit Gründen.
+          en: The level is a judgement with reasons.

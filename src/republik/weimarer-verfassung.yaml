@@ -169,12 +169,6 @@ blocks:
       de: "Die Fieberkurve: 1919"
       en: "The fever chart: 1919"
     blocks:
-      - type: text
-        text:
-          de: |
-            Die Kurve zeigt 1918 als große Krise. Schätze jetzt 1919: Die Verfassung ist beschlossen.
-          en: |
-            The chart shows 1918 as a major crisis. Now estimate 1919: the constitution has been passed.
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -216,6 +210,12 @@ blocks:
         nojs:
           de: "Fieberkurve: 1918 Revolution auf Stufe große Krise. Offen ist 1919, Verfassung."
           en: "Fever chart: 1918 revolution at level major crisis. Open is 1919, constitution."
+      - type: text
+        text:
+          de: |
+            Die Kurve zeigt 1918 als große Krise. Schätze jetzt 1919: Die Verfassung ist beschlossen.
+          en: |
+            The chart shows 1918 as a major crisis. Now estimate 1919: the constitution has been passed.
   - type: section
     id: uebung
     title:

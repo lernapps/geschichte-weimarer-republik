@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Krisen und Stabilität
+  en: Crises and stability
+summary:
+  de: Wie die Republik von Feinden und Inflation bedroht wurde und sich dann Mitte der zwanziger Jahre stabilisierte.
+  en: How the republic was threatened by enemies and inflation and then stabilised in the mid-twenties.
+pages:
+  - wiederholung
+  - feinde-der-republik
+  - inflation-1923
+  - krisenjahr-1923
+  - stabilisierung

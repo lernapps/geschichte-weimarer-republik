@@ -1,0 +1,211 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Inflation von 1923
+  en: Hyperinflation of 1923
+description:
+  de: Was Inflation ist und wie sie 1923 die Ersparnisse vieler Menschen vernichtete.
+  en: What inflation is and how it destroyed the savings of many people in 1923.
+competencies:
+  - inflation-1923
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Das Geld wird wertlos
+      en: Money becomes worthless
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie konnte Geld so schnell wertlos werden, und wen traf das am härtesten?**
+
+            Am Ende dieser Seite kannst du erklären, was eine Inflation ist und wie die Inflation von 1923 die Ersparnisse vieler Menschen vernichtete. Du weißt schon: Deutschland hatte den Krieg mit Schulden bezahlt und musste Reparationen leisten.
+
+            **Karl** (Großvater, erfunden) hat sein Leben lang gespart: 10 000 Mark, genug für ein kleines Haus. 1923 reicht das Geld nicht mehr für ein Brot.
+          en: |
+            **Key question: How could money lose its value so fast, and who was hit hardest?**
+
+            At the end of this page you can explain what inflation is and how the inflation of 1923 destroyed the savings of many people. You already know: Germany had paid for the war with debts and had to pay reparations.
+
+            **Karl** (grandfather, invented) has saved all his life: 10,000 marks, enough for a small house. In 1923 the money is not enough for one loaf of bread.
+  - type: section
+    id: erklaerung
+    title:
+      de: Was ist Inflation?
+      en: What is inflation?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Bei einer **Inflation** steigen die Preise, und das Geld kauft immer weniger. Im Krieg und danach gab der Staat mehr Geld aus, als er hatte. Er druckte neues Papiergeld, aber es gab nicht mehr Waren. 1923 verschärfte sich das: Frankreich und Belgien besetzten das Ruhrgebiet, und die Regierung bezahlte den Widerstand mit gedrucktem Geld. Die Preise stiegen von Stunde zu Stunde. Löhne wurden täglich ausgezahlt, und die Menschen gaben das Geld sofort aus.
+
+            Verlierer waren Sparer und Rentner, deren Mark nichts mehr wert war. Gewinner waren Menschen mit Schulden und Besitzer von Land und Fabriken, deren Werte blieben.
+          en: |
+            In an **inflation** prices rise and money buys less and less. During and after the war the state spent more money than it had. It printed new paper money, but there were no more goods. In 1923 this got worse: France and Belgium occupied the Ruhr area, and the government paid for the resistance with printed money. Prices rose from hour to hour. Wages were paid daily, and people spent the money at once.
+
+            Losers were savers and pensioners whose marks were worth nothing. Winners were people with debts and owners of land and factories whose values stayed.
+      - type: table
+        caption:
+          de: Was ein Laib Brot in Berlin kostete (Preisstatistik)
+          en: What a loaf of bread cost in Berlin (price statistics)
+        header:
+          - de: Zeitpunkt
+            en: Time
+          - de: Preis in Mark
+            en: Price in marks
+        rows:
+          - - de: Januar 1923
+              en: January 1923
+            - de: "250"
+              en: "250"
+          - - de: Juli 1923
+              en: July 1923
+            - de: 3 465
+              en: 3,465
+          - - de: November 1923
+              en: November 1923
+            - de: 201 Milliarden
+              en: 201 billion
+      - type: definition
+        term:
+          de: Inflation
+          en: Inflation
+        explanation:
+          de: Ein Zustand, in dem alle Preise steigen und das Geld an Wert verliert.
+          en: A state in which all prices rise and money loses value.
+      - type: definition
+        term:
+          de: Reparationen
+          en: Reparations
+        explanation:
+          de: Zahlungen, die Deutschland nach dem Ersten Weltkrieg an die Siegermächte leisten musste.
+          en: Payments that Germany had to make to the victorious powers after the First World War.
+      - type: text
+        text:
+          de: |
+            Ende 1923 kostete ein Dollar 4,2 Billionen Mark. Vor dem Krieg waren es 4,2 Mark.
+          en: |
+            At the end of 1923 one dollar cost 4.2 trillion marks. Before the war it was 4.2 marks.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: number
+        id: brot
+        text:
+          de: Ein Laib Brot kostete im Januar 1923 250 Mark und im Juli 3 465 Mark. Um das Wievielfache stieg der Preis?
+            Runde auf eine Stelle nach dem Komma.
+          en: A loaf of bread cost 250 marks in January 1923 and 3,465 marks in July. By what factor did the price rise?
+            Round to one decimal place.
+        answer: 13.9
+        tolerance: 0.5
+        mistakes:
+          - answer: 3215
+            message:
+              de: de
+              en: en
+        explanation:
+          de: 3 465 geteilt durch 250 sind etwa 13,9. Der Preis stieg in sechs Monaten fast um das Vierzehnfache.
+          en: 3,465 divided by 250 is about 13.9. In six months the price rose almost fourteen times.
+      - type: single-choice
+        id: verlierer
+        text:
+          de: Karl hat 10 000 Mark gespart. Was geschah mit seinem Vermögen 1923?
+          en: Karl has saved 10,000 marks. What happened to his wealth in 1923?
+        options:
+          - text:
+              de: Die Zahl blieb gleich, aber das Geld kaufte am Ende kaum noch etwas.
+              en: The number stayed the same, but in the end the money bought hardly anything.
+            correct: true
+            info:
+              de: "Sparer verloren ihr Vermögen, ohne dass jemand es ihnen wegnahm: Der Wert verschwand."
+              en: "Savers lost their wealth without anyone taking it: the value vanished."
+          - text:
+              de: Es verdoppelte sich jede Woche, weil die Zahlen auf den Scheinen immer größer wurden.
+              en: It doubled every week because the numbers on the notes got ever bigger.
+            correct: false
+            info:
+              de: "Größere Zahlen auf den Scheinen heißen nur: Die Preise steigen noch schneller."
+              en: Bigger numbers on the notes only mean that prices rise even faster.
+          - text:
+              de: Der Staat zog es ein und gab ihm dafür eine Fabrik.
+              en: The state took it and gave him a factory for it.
+            correct: false
+            info:
+              de: Niemand wurde enteignet; das Geld verlor von selbst an Wert.
+              en: Nobody was expropriated; the money lost value by itself.
+          - text:
+              de: Es blieb mehr wert, weil Sparbücher von der Inflation ausgenommen waren.
+              en: It stayed worth more because savings books were exempt from inflation.
+            correct: false
+            info:
+              de: Auch Sparbücher und Kriegsanleihen verloren ihren Wert.
+              en: Savings books and war bonds lost their value too.
+        explanation:
+          de: Wer Geld auf der Bank hatte, verlor. Wer Sachwerte hatte, behielt sie.
+          en: Whoever had money in the bank lost. Whoever held real assets kept them.
+      - type: multiple-choice
+        id: ursachen
+        text:
+          de: Welche Ursachen hatte die Inflation von 1923? Wähle alle zutreffenden Aussagen.
+          en: What caused the inflation of 1923? Choose all that apply.
+        options:
+          - text:
+              de: Der Staat finanzierte den Krieg und danach seine Ausgaben mit gedrucktem Geld.
+              en: The state paid for the war and later its spending with printed money.
+            correct: true
+            info:
+              de: Mehr Geld ohne mehr Waren lässt Preise steigen.
+              en: More money without more goods makes prices rise.
+          - text:
+              de: Die Regierung bezahlte den Ruhrkampf mit gedrucktem Geld.
+              en: The government paid for the Ruhr resistance with printed money.
+            correct: true
+            info:
+              de: Der Ruhrkampf brachte die Industrie zum Stillstand und trieb die Geldmenge hoch.
+              en: The Ruhr resistance brought industry to a halt and drove up the money supply.
+          - text:
+              de: Die Reparationen belasteten den Staatshaushalt.
+              en: The reparations burdened the state budget.
+            correct: true
+            info:
+              de: Reparationen waren eine Last, aber nicht die einzige Ursache.
+              en: Reparations were a burden but not the only cause.
+          - text:
+              de: Die Arbeiter forderten und erhielten viel zu hohe Löhne und zerstörten so die Wirtschaft.
+              en: Workers demanded and received far too high wages and so destroyed the economy.
+            correct: false
+            info:
+              de: Löhne stiegen der Inflation hinterher.
+              en: Wages rose behind inflation.
+          - text:
+              de: Die Siegermächte druckten in Deutschland Geld, um es zu schwächen.
+              en: The victorious powers printed money in Germany to weaken it.
+            correct: false
+            info:
+              de: Das tat die deutsche Reichsbank.
+              en: It was the German Reichsbank that did so.
+        explanation:
+          de: "Es gab mehrere Ursachen zugleich: Kriegsschulden, Reparationen, Ruhrkampf."
+          en: "There were several causes at once: war debts, reparations, the Ruhr resistance."
+      - type: ordering
+        id: kette
+        text:
+          de: Bring die Kette der Inflation in die richtige Reihenfolge.
+          en: Put the chain of inflation in the right order.
+        items:
+          - de: Der Staat gibt mehr aus, als er einnimmt
+            en: The state spends more than it takes in
+          - de: Die Reichsbank druckt mehr Papiergeld
+            en: The Reichsbank prints more paper money
+          - de: Den Waren steht mehr Geld gegenüber
+            en: More money chases the same goods
+          - de: Die Preise steigen
+            en: Prices rise
+          - de: Ersparnisse verlieren ihren Wert
+            en: Savings lose their value
+        explanation:
+          de: "Eine Kette: Aus zu viel Geld folgen höhere Preise und der Verlust der Ersparnisse."
+          en: "A chain: too much money leads to higher prices and the loss of savings."

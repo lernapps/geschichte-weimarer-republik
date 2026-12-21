@@ -1,0 +1,294 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Stabilisierung der Weimarer Republik
+  en: Stabilisation of the Weimar Republic
+description:
+  de: Warum sich die Republik Mitte der zwanziger Jahre beruhigte und wie sicher diese Ruhe war.
+  en: Why the republic calmed in the mid-twenties and how safe this calm was.
+competencies:
+  - stabilisierung
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Die Goldenen Zwanziger
+      en: The Golden Twenties
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum ging es der Republik ab 1924 besser, und wie sicher war diese Ruhe?**
+
+            Am Ende dieser Seite kannst du erklären, warum sich die Republik Mitte der 1920er-Jahre stabilisierte, auch durch die Außenpolitik Stresemanns. Du kennst das Krisenjahr 1923.
+
+            **Anna** (Tochter, erfunden): Sie arbeitet als Schreibkraft in einem Berliner Büro, hört Radio und geht abends ins Kino. Sparen will sie nicht mehr: „Wer weiß, was das Geld morgen wert ist?“
+          en: |
+            **Key question: Why did things get better for the republic from 1924, and how safe was this calm?**
+
+            At the end of this page you can explain why the republic stabilised in the mid-1920s, also through Stresemann's foreign policy. You know the crisis year 1923.
+
+            **Anna** (daughter, invented): She works as a typist in a Berlin office, listens to the radio and goes to the cinema in the evening. She does not want to save any more: “Who knows what money will be worth tomorrow?”
+  - type: section
+    id: gruende
+    title:
+      de: Was die Lage beruhigte
+      en: What calmed the situation
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Neues Geld.** 1923 kam die Rentenmark, 1924 die Reichsmark. Die Inflation war vorbei.
+
+            **Ein neuer Weg nach außen.** Gustav Stresemann war Außenminister von 1923 bis 1929. Er wollte Deutschland durch Verträge wieder stark machen, nicht durch Drohungen. Der Dawes-Plan senkte die Last der Reparationen, und amerikanische Kredite kamen ins Land. Das Ruhrgebiet wurde 1925 geräumt.
+
+            **Mehr Sicherheit.** Mit den Verträgen von Locarno und der Aufnahme in den Völkerbund wurde Deutschland wieder anerkannt. Stresemann erhielt 1926 mit dem Franzosen Aristide Briand den Friedensnobelpreis.
+
+            **Kultur und Alltag.** Berlin war Weltstadt: Kino, Radio, Bauhaus, Theater, Zeitschriften.
+          en: |
+            **New money.** In 1923 the Rentenmark came, in 1924 the Reichsmark. The inflation was over.
+
+            **A new way abroad.** Gustav Stresemann was foreign minister from 1923 to 1929. He wanted to make Germany strong again through treaties, not through threats. The Dawes Plan lowered the burden of reparations, and American loans came into the country. The Ruhr was evacuated in 1925.
+
+            **More security.** With the Locarno treaties and admission to the League of Nations, Germany was recognised again. In 1926 Stresemann received the Nobel Peace Prize together with the Frenchman Aristide Briand.
+
+            **Culture and daily life.** Berlin was a world city: cinema, radio, Bauhaus, theatre, magazines.
+      - type: table
+        caption:
+          de: Die Außenpolitik der Mitte der zwanziger Jahre
+          en: Foreign policy of the mid-twenties
+        rowHeaders: true
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rows:
+          - - de: Dawes-Plan, 1924
+              en: Dawes Plan, 1924
+            - de: Reparationen nach Zahlungskraft; amerikanische Kredite für die Wirtschaft
+              en: Reparations according to ability to pay; American loans for the economy
+          - - de: Locarno, 1925
+              en: Locarno, 1925
+            - de: Deutschland erkennt seine Westgrenzen an, Frankreich und Belgien auch
+              en: Germany accepts its western borders, as do France and Belgium
+          - - de: Völkerbund, 1926
+              en: League of Nations, 1926
+            - de: Deutschland wird aufgenommen und erhält einen ständigen Ratssitz
+              en: Germany is admitted and gets a permanent seat on the Council
+      - type: definition
+        term:
+          de: Dawes-Plan
+          en: Dawes Plan
+        explanation:
+          de: "Plan von 1924: Deutschland zahlt Reparationen nach seiner Wirtschaftskraft und bekommt Kredite aus den
+            USA."
+          en: "Plan of 1924: Germany pays reparations according to its economic strength and gets loans from the USA."
+      - type: definition
+        term:
+          de: Völkerbund
+          en: League of Nations
+        explanation:
+          de: Internationale Organisation seit 1920, die den Frieden sichern sollte. Deutschland trat 1926 bei.
+          en: International organisation since 1920 meant to keep peace. Germany joined in 1926.
+      - type: text
+        text:
+          de: |
+            Die Ruhe war brüchig. Die Wirtschaft hing von kurzfristigen Krediten aus den USA ab. Die Arbeitslosigkeit blieb hoch. Und 1925 wählte das Volk nach dem Tod Friedrich Eberts Paul von Hindenburg zum Reichspräsidenten, einen Mann, der die Republik nie geliebt hatte.
+          en: |
+            The calm was fragile. The economy depended on short-term loans from the USA. Unemployment stayed high. And in 1925, after the death of Friedrich Ebert, the people elected Paul von Hindenburg as Reich President, a man who had never loved the republic.
+  - type: section
+    id: kurve
+    title:
+      de: "Die Fieberkurve: 1924"
+      en: "The fever chart: 1924"
+    blocks:
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: stabil
+              en: stable
+            - de: angespannt
+              en: tense
+            - de: Krise
+              en: crisis
+            - de: große Krise
+              en: major crisis
+            - de: schwere Krise
+              en: severe crisis
+          punkte:
+            - jahr: 1918
+              name:
+                de: Revolution
+                en: Revolution
+              stufe: 4
+            - jahr: 1919
+              name:
+                de: Verfassung
+                en: Constitution
+              stufe: 3
+            - jahr: 1920
+              name:
+                de: Kapp-Putsch
+                en: Kapp putsch
+              stufe: 4
+            - jahr: 1923
+              name:
+                de: Krisenjahr
+                en: Crisis year
+              stufe: 5
+          offen:
+            jahr: 1924
+            name:
+              de: Dawes-Plan
+              en: Dawes Plan
+          texte:
+            titel:
+              de: Fieberkurve der Republik
+              en: Fever chart of the republic
+            satz:
+              de: Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis schwere Krise.
+              en: Chart of the situation of the Weimar Republic, five levels from stable to severe crisis.
+            offen:
+              de: "Als Nächstes:"
+              en: "Next:"
+            figuren:
+              de: "Die Figuren:"
+              en: "The figures:"
+        nojs:
+          de: "Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise, 1923 schwere Krise. Offen ist 1924, Dawes-Plan."
+          en: "Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis, 1923 severe crisis. Open is 1924, Dawes
+            Plan."
+      - type: text
+        text:
+          de: |
+            Die Kurve zeigt 1918 bis 1923. Schätze jetzt 1924: Dawes-Plan und neue Währung.
+          en: |
+            The chart shows 1918 to 1923. Now estimate 1924: Dawes Plan and new currency.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: matching
+        id: vertraege
+        text:
+          de: Ordne jeden Vertrag seiner Wirkung zu.
+          en: Match each treaty to its effect.
+        pairs:
+          - left:
+              de: Der Dawes-Plan
+              en: The Dawes Plan
+            right:
+              de: Weniger Last durch Reparationen, dazu Kredite aus den USA
+              en: Less burden from reparations, plus loans from the USA
+          - left:
+              de: Die Verträge von Locarno
+              en: The Locarno treaties
+            right:
+              de: Anerkennung der Westgrenzen durch Deutschland, Frankreich und Belgien
+              en: Recognition of the western borders by Germany, France and Belgium
+          - left:
+              de: Die Aufnahme in den Völkerbund
+              en: Admission to the League of Nations
+            right:
+              de: Ein Platz am Tisch der Großmächte
+              en: A place at the table of the great powers
+        distractors:
+          - de: Das Ende des Versailler Vertrags
+            en: The end of the Treaty of Versailles
+        explanation:
+          de: Alle drei Schritte machten Deutschland wieder zu einem anerkannten Partner.
+          en: All three steps made Germany a recognised partner again.
+      - type: single-choice
+        id: stufe-1924
+        text:
+          de: Wie ernst war die Lage ab 1924? Schätze den offenen Punkt der Fieberkurve.
+          en: How serious was the situation from 1924? Estimate the open point on the fever chart.
+        options:
+          - text:
+              de: "angespannt: Die Inflation war vorbei, aber die Wirtschaft hing an ausländischen Krediten."
+              en: "tense: the inflation was over, but the economy depended on foreign loans."
+            correct: true
+            info:
+              de: Es ging aufwärts, doch die Grundlage war unsicher.
+              en: Things were looking up, but the foundation was unsafe.
+          - text:
+              de: "schwere Krise: Die Inflation ging weiter, nur langsamer."
+              en: "severe crisis: the inflation went on, only more slowly."
+            correct: false
+            info:
+              de: Die Reichsmark war stabil.
+              en: The Reichsmark was stable.
+          - text:
+              de: "große Krise: Die Besetzung des Ruhrgebiets begann gerade erst."
+              en: "major crisis: the occupation of the Ruhr had just begun."
+            correct: false
+            info:
+              de: Die Besetzung begann 1923 und endete 1925.
+              en: The occupation began in 1923 and ended in 1925.
+          - text:
+              de: "Krise: Die Reparationen mussten voll weitergezahlt werden."
+              en: "crisis: the reparations had to be paid in full."
+            correct: false
+            info:
+              de: Der Dawes-Plan senkte die Raten.
+              en: The Dawes Plan lowered the instalments.
+        explanation:
+          de: Die Kurve fällt, aber die Republik war nicht gesichert. Wichtig ist die Begründung.
+          en: The chart falls, but the republic was not safe. The reason matters.
+      - type: single-choice
+        id: urteil-ruhe
+        text:
+          de: "Ein Mitschüler sagt: „Ab 1924 war die Republik gerettet.“ Was spricht dagegen?"
+          en: "A classmate says: “From 1924 on the republic was saved.” What speaks against it?"
+        options:
+          - text:
+              de: Die Wirtschaft lebte von kurzfristigen Auslandskrediten, und viele Gegner der Republik waren nicht verschwunden.
+              en: The economy lived on short-term foreign loans, and many enemies of the republic had not gone.
+            correct: true
+            info:
+              de: Beides würde in der Weltwirtschaftskrise gefährlich.
+              en: Both would become dangerous in the Great Depression.
+          - text:
+              de: Die Reichsmark war 1924 schon wieder wertlos geworden.
+              en: The Reichsmark had already become worthless again in 1924.
+            correct: false
+            info:
+              de: Die Reichsmark blieb bis 1948 stabil.
+              en: The Reichsmark stayed stable until 1948.
+          - text:
+              de: Frankreich erklärte Deutschland 1925 erneut den Krieg.
+              en: France declared war on Germany again in 1925.
+            correct: false
+            info:
+              de: Frankreich unterschrieb Locarno.
+              en: France signed Locarno.
+          - text:
+              de: Die Frauen verloren 1924 das Wahlrecht wieder.
+              en: Women lost the vote again in 1924.
+            correct: false
+            info:
+              de: Das Frauenwahlrecht blieb bis 1933.
+              en: Women's suffrage lasted until 1933.
+        explanation:
+          de: Eine ruhige Zeit kann trügen. Das lernst du im nächsten Kapitel.
+          en: A calm time can deceive. You learn that in the next chapter.
+      - type: ordering
+        id: stationen
+        text:
+          de: Bring die Schritte der Stabilisierung in die richtige Reihenfolge.
+          en: Put the steps of stabilisation in the right order.
+        items:
+          - de: Die Rentenmark beendet die Inflation
+            en: The Rentenmark ends the inflation
+          - de: Der Dawes-Plan ordnet die Reparationen neu
+            en: The Dawes Plan reorganises the reparations
+          - de: Die Verträge von Locarno werden geschlossen
+            en: The Locarno treaties are concluded
+          - de: Deutschland tritt dem Völkerbund bei
+            en: Germany joins the League of Nations
+        explanation:
+          de: Erst das Geld, dann die Reparationen, dann die Sicherheit, dann der Völkerbund (1923, 1924, 1925, 1926).
+          en: First money, then reparations, then security, then the League (1923, 1924, 1925, 1926).

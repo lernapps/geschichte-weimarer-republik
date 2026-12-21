@@ -211,6 +211,27 @@ blocks:
           de: Das Wahlrecht war ein großer Schritt, aber keine volle Gleichstellung. „Grundsätzlich“ ließ Ausnahmen
             zu.
           en: The right to vote was a big step but not full equality. “In principle” allowed exceptions.
+      - type: ordering
+        id: reihenfolge
+        text:
+          de: Bring die Schritte zum Frauenwahlrecht in die richtige Reihenfolge.
+          en: Put the steps towards women's suffrage in the right order.
+        items:
+          - de: Die Frauenbewegung fordert im Kaiserreich das Wahlrecht
+            en: The women's movement demands the vote in the empire
+          - de: Die neue Regierung verkündet das Wahlrecht für Frauen
+            en: The new government announces the vote for women
+          - de: Frauen wählen und werden gewählt
+            en: Women vote and are elected
+          - de: Marie Juchacz spricht als erste Frau im Parlament
+            en: Marie Juchacz speaks as the first woman in parliament
+          - de: Die Verfassung nennt gleiche Rechte „grundsätzlich“
+            en: The constitution names equal rights “in principle”
+        explanation:
+          de: Die Forderung kam aus der Frauenbewegung, die Regierung erfüllte sie im November 1918, die Wahl folgte
+            im Januar 1919, die Rede im Februar, die Verfassung im August.
+          en: The demand came from the women's movement, the government met it in November 1918, the election followed
+            in January 1919, the speech in February and the constitution in August.
       - type: single-choice
         id: urteil
         text:

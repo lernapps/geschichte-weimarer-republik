@@ -238,12 +238,6 @@ blocks:
       de: Die Fieberkurve beginnt
       en: The fever chart begins
     blocks:
-      - type: text
-        text:
-          de: |
-            Über alle Kapitel zeichnest du eine **Fieberkurve** der Republik. Sie zeigt, wie ernst die Lage war: von stabil bis schwere Krise. Der offene Punkt ist 1918. Schätze ihn unten ein.
-          en: |
-            Over all chapters you draw a **fever chart** of the republic. It shows how serious the situation was: from stable to severe crisis. The open point is 1918. Estimate it below.
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -282,6 +276,12 @@ blocks:
             ist 1918, Revolution.
           en: Fever chart of the republic with five levels from stable to severe crisis. No point entered yet; open
             is 1918, revolution.
+      - type: text
+        text:
+          de: |
+            Über alle Kapitel zeichnest du eine **Fieberkurve** der Republik. Sie zeigt, wie ernst die Lage war: von stabil bis schwere Krise. Der offene Punkt ist 1918. Schätze ihn unten ein.
+          en: |
+            Over all chapters you draw a **fever chart** of the republic. It shows how serious the situation was: from stable to severe crisis. The open point is 1918. Estimate it below.
   - type: section
     id: uebung
     title:

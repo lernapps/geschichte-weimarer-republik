@@ -48,3 +48,7 @@ Lernlandkarte; Lehrpläne HE, BY, NW; Fachliteratur: Heinrich August Winkler, �
 ## Adding a chapter or round
 
 1. Seite als Datei im Kapitelordner anlegen, in `pages` der `chapter.yaml` eintragen. 2. `competencies` der Karte nennen. 3. Muster der Nachbarseite kopieren (Einstieg, Quellenkärtchen, Übung). 4. Daten in `src/data/`. 5. `npx vp check --fix`, dann `npx --no -- lernapps check`, Commit.
+
+## Rules learned from mistakes
+
+Die Regeln zu Quellen und Bildern stehen in den Gemeinsamen Regeln des Epics (Abschnitt „Quellen und Bilder“): Originale statt Nachzeichnungen, Propaganda nur als eingeordnete Quelle, keine Fotos von Toten oder Gewalt. Übungen sind nicht ohne den Seitentext lösbar; falsche Optionen sind gleich lang.

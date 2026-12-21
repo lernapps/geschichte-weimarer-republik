@@ -1,0 +1,377 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Weltwirtschaftskrise
+  en: The Great Depression
+description:
+  de: Wie der Börsenkrach von 1929 in Deutschland zu Massenarbeitslosigkeit und Not führte.
+  en: How the stock crash of 1929 led to mass unemployment and hardship in Germany.
+competencies:
+  - weltwirtschaftskrise
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Die Kredite bleiben aus
+      en: The loans stop
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Wie führte eine Krise an der Börse in New York zu Not und Hunger in Deutschland?**
+
+            Hinweis: Diese Seite und die nächsten handeln von Not, politischer Gewalt und dem Ende einer Demokratie.
+
+            Am Ende dieser Seite kannst du erklären, wie die Weltwirtschaftskrise ab 1929 in Deutschland zu Massenarbeitslosigkeit und Not führte. Du weißt schon: Die Wirtschaft lebte von Krediten aus den USA.
+          en: |
+            **Key question: How did a crash on the stock exchange in New York lead to hardship and hunger in Germany?**
+
+            Note: This page and the next ones deal with hardship, political violence and the end of a democracy.
+
+            At the end of this page you can explain how the Great Depression from 1929 led to mass unemployment and hardship in Germany. You already know: the economy lived on loans from the USA.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 1929
+            bis: 1933
+            name:
+              de: Ende
+              en: End
+          frueher:
+            - name:
+                de: Dawes-Plan
+                en: Dawes Plan
+              jahr: 1924
+          ereignisse:
+            - name:
+                de: Börsenkrach
+                en: Stock crash
+              jahr: 1929
+            - name:
+                de: Brüning
+                en: Brüning
+              jahr: 1930
+            - name:
+                de: Hitler Kanzler
+                en: Hitler chancellor
+              jahr: 1933
+          texte:
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            massstab:
+              de: "Maßstab: große Zeitleiste"
+              en: "Scale: big timeline"
+            kaestchen:
+              de: Ein Kästchen ist ein Jahrzehnt.
+              en: One box is a decade.
+            satz:
+              de: "Zeitstrahl: die Jahre 1929 bis 1933 der Weimarer Republik."
+              en: "Timeline: the years 1929 to 1933 of the Weimar Republic."
+        nojs:
+          de: Zeitstrahl der Neuzeit mit dem Abschnitt 1929 bis 1933.
+          en: Timeline of modern times with the section 1929 to 1933.
+  - type: section
+    id: ablauf
+    title:
+      de: Vom Börsenkrach zur Massenarbeitslosigkeit
+      en: From the stock crash to mass unemployment
+    blocks:
+      - type: text
+        text:
+          de: |
+            Im Oktober 1929 stürzten die Aktienkurse an der Börse in New York ab. Amerikanische Banken brauchten Geld und forderten ihre kurzfristigen Kredite aus Deutschland zurück. Deutsche Firmen konnten nicht weiter investieren, viele gingen pleite. Die Industrie stellte 1932 fast die Hälfte weniger her als 1929. Dazu kam 1931 eine Bankenkrise: Sparer holten ihr Geld ab, einige Banken brachen zusammen.
+
+            Die Zahl der **Arbeitslosen** stieg von etwa 1,9 Millionen im Jahr 1929 auf etwa 5,6 Millionen im Jahr 1932 (Jahresdurchschnitt). Das war etwa jeder dritte Arbeiter. Die Arbeitslosenversicherung zahlte nur kurz, danach gab es Fürsorge, oft nur wenig.
+
+            **Paul** (Sohn, erfunden): Er verliert 1931 seine Arbeit in einer Fabrik und steht stundenlang vor dem Arbeitsamt.
+          en: |
+            In October 1929 share prices collapsed on the stock exchange in New York. American banks needed money and demanded their short-term loans back from Germany. German firms could not invest any more, and many went bankrupt. In 1932 industry made almost half less than in 1929. In 1931 there was also a banking crisis: savers withdrew their money and some banks collapsed.
+
+            The number of **unemployed** rose from about 1.9 million in 1929 to about 5.6 million in 1932 (yearly average). That was about one in three workers. Unemployment insurance paid only for a short time, after that there was welfare, often very little.
+
+            **Paul** (son, invented): He loses his job in a factory in 1931 and stands for hours in front of the employment office.
+      - type: definition
+        term:
+          de: Weltwirtschaftskrise
+          en: Great Depression
+        explanation:
+          de: Die weltweite Wirtschaftskrise ab 1929, mit Massenarbeitslosigkeit und Armut.
+          en: The worldwide economic crisis from 1929, with mass unemployment and poverty.
+      - type: definition
+        term:
+          de: Arbeitslosigkeit
+          en: Unemployment
+        explanation:
+          de: Menschen, die arbeiten wollen und können, aber keine Arbeit finden.
+          en: People who want and are able to work but cannot find a job.
+      - type: table
+        caption:
+          de: Arbeitslose in Deutschland (Jahresdurchschnitt, Statistik)
+          en: Unemployed in Germany (yearly average, statistics)
+        rowHeaders: true
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rows:
+          - - de: "1929"
+              en: "1929"
+            - de: etwa 1,9 Millionen
+              en: about 1.9 million
+          - - de: "1930"
+              en: "1930"
+            - de: etwa 3,1 Millionen
+              en: about 3.1 million
+          - - de: "1931"
+              en: "1931"
+            - de: etwa 4,5 Millionen
+              en: about 4.5 million
+          - - de: "1932"
+              en: "1932"
+            - de: etwa 5,6 Millionen
+              en: about 5.6 million
+  - type: section
+    id: kurve
+    title:
+      de: "Die Fieberkurve: 1929"
+      en: "The fever chart: 1929"
+    blocks:
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: stabil
+              en: stable
+            - de: angespannt
+              en: tense
+            - de: Krise
+              en: crisis
+            - de: große Krise
+              en: major crisis
+            - de: schwere Krise
+              en: severe crisis
+          punkte:
+            - jahr: 1918
+              name:
+                de: Revolution
+                en: Revolution
+              stufe: 4
+            - jahr: 1919
+              name:
+                de: Verfassung
+                en: Constitution
+              stufe: 3
+            - jahr: 1920
+              name:
+                de: Kapp-Putsch
+                en: Kapp putsch
+              stufe: 4
+            - jahr: 1923
+              name:
+                de: Krisenjahr
+                en: Crisis year
+              stufe: 5
+            - jahr: 1924
+              name:
+                de: Dawes-Plan
+                en: Dawes Plan
+              stufe: 2
+            - jahr: 1926
+              name:
+                de: Völkerbund
+                en: League of Nations
+              stufe: 1
+          offen:
+            jahr: 1929
+            name:
+              de: Börsenkrach
+              en: Stock crash
+          texte:
+            titel:
+              de: Fieberkurve der Republik
+              en: Fever chart of the republic
+            satz:
+              de: Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis schwere Krise.
+              en: Chart of the situation of the Weimar Republic, five levels from stable to severe crisis.
+            offen:
+              de: "Als Nächstes:"
+              en: "Next:"
+            figuren:
+              de: "Die Figuren:"
+              en: "The figures:"
+        nojs:
+          de: "Fieberkurve: 1924 angespannt, 1926 stabil. Offen ist 1929, Börsenkrach."
+          en: "Fever chart: 1924 tense, 1926 stable. Open is 1929, stock crash."
+      - type: text
+        text:
+          de: |
+            Die Kurve zeigt die Jahre bis 1926. Schätze jetzt 1929.
+          en: |
+            The chart shows the years up to 1926. Now estimate 1929.
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: number
+        id: faktor
+        text:
+          de:
+            Die Zahl der Arbeitslosen stieg von etwa 1,9 Millionen (1929) auf etwa 5,6 Millionen (1932). Um das Wievielfache
+            stieg sie? Runde auf eine Stelle nach dem Komma.
+          en: The number of unemployed rose from about 1.9 million (1929) to about 5.6 million (1932). By what factor
+            did it rise? Round to one decimal place.
+        answer: 2.9
+        tolerance: 0.2
+        mistakes:
+          - answer: 3.7
+            message:
+              de: de
+              en: en
+        explanation:
+          de: "5,6 geteilt durch 1,9 ist etwa 2,9: fast das Dreifache."
+          en: "5.6 divided by 1.9 is about 2.9: almost three times."
+      - type: single-choice
+        id: kette-wwk
+        text:
+          de: Welche Kette erklärt, warum die Krise aus den USA in Deutschland so hart ankam?
+          en: Which chain explains why the crisis from the USA hit Germany so hard?
+        options:
+          - text:
+              de: Amerikanische Banken riefen kurzfristige Kredite zurück, deutsche Firmen verloren Geld, und Arbeiter
+                wurden entlassen.
+              en: American banks called in short-term loans, German firms lost money and workers were laid off.
+            correct: true
+            info:
+              de: Der Dawes-Plan hatte die Wirtschaft von diesen Krediten abhängig gemacht.
+              en: The Dawes Plan had made the economy depend on these loans.
+          - text:
+              de: Die Reichsbank druckte wieder Geld, und die Inflation von 1923 kehrte zurück.
+              en: The Reichsbank printed money again, and the inflation of 1923 returned.
+            correct: false
+            info:
+              de: Die Krise 1929 brachte keine Inflation, sondern sinkende Preise und Arbeitslosigkeit.
+              en: The crisis of 1929 brought no inflation but falling prices and unemployment.
+          - text:
+              de: Die Siegermächte erhöhten die Reparationen, bis Betriebe schließen mussten.
+              en: The victorious powers raised the reparations until firms had to close.
+            correct: false
+            info:
+              de: Die Reparationen waren gesenkt worden und endeten 1932 faktisch.
+              en: Reparations had been lowered and in effect ended in 1932.
+          - text:
+              de: Die Arbeiter streikten monatelang, und die Betriebe standen still.
+              en: The workers went on strike for months and the firms stood idle.
+            correct: false
+            info:
+              de: Die Arbeiter wurden entlassen, sie streikten nicht.
+              en: Workers were laid off; they did not strike.
+        explanation:
+          de: Die Verbindung zur Weltwirtschaft machte Deutschland verwundbar.
+          en: The link to the world economy made Germany vulnerable.
+      - type: single-choice
+        id: folge
+        text:
+          de: Welche Folge der Not hatte später politisch das größte Gewicht?
+          en: Which result of the hardship later had the greatest political weight?
+        options:
+          - text:
+              de: Viele Menschen verloren das Vertrauen in die Parteien der Republik und wählten Parteien, die radikal
+                Hilfe versprachen.
+              en: Many people lost trust in the parties of the republic and voted for parties that promised help radically.
+            correct: true
+            info:
+              de: Not und Angst machten die Wähler offen für einfache Versprechen.
+              en: Hardship and fear made voters open to simple promises.
+          - text:
+              de: Die Menschen zogen in großer Zahl auf das Land und wählten dort gar nicht mehr.
+              en: People moved to the country in large numbers and did not vote there at all.
+            correct: false
+            info:
+              de: Die Wahlbeteiligung stieg auf über 80 von 100.
+              en: Turnout rose to over 80 in 100.
+          - text:
+              de: Die Parteien der Republik einigten sich schnell auf einen gemeinsamen Plan gegen die Krise.
+              en: The parties of the republic quickly agreed on a joint plan against the crisis.
+            correct: false
+            info:
+              de: Gerade das gelang nicht, wie du auf der nächsten Seite siehst.
+              en: That was exactly what did not work, as you see on the next page.
+          - text:
+              de: Der Kaiser wurde zurückgeholt, weil die Menschen sich die alte Zeit wünschten.
+              en: The emperor was brought back because people wished for the old days.
+            correct: false
+            info:
+              de: Eine Rückkehr des Kaisers gab es nicht.
+              en: There was no return of the emperor.
+        explanation:
+          de: "Wirtschaftsnot wird politisch: Sie nützt denen, die einfache Antworten bieten."
+          en: "Economic hardship becomes political: it helps those who offer simple answers."
+      - type: single-choice
+        id: stufe-1929
+        text:
+          de: Wie ernst war die Lage im Jahr 1929? Schätze den offenen Punkt der Fieberkurve.
+          en: How serious was the situation in 1929? Estimate the open point on the fever chart.
+        options:
+          - text:
+              de: "große Krise: Der Börsenkrach löste eine schwere Wirtschaftskrise aus, die die Republik erfasste."
+              en: "major crisis: the stock crash set off a severe economic crisis that gripped the republic."
+            correct: true
+            info:
+              de: Die Lage verschlechterte sich rasch von stabil auf große Krise.
+              en: The situation worsened quickly from stable to major crisis.
+          - text:
+              de: "stabil: Der Börsenkrach betraf nur die Börse in New York."
+              en: "stable: the stock crash only affected the exchange in New York."
+            correct: false
+            info:
+              de: Die Folgen kamen über Kredite und Handel nach Deutschland.
+              en: The effects came to Germany through loans and trade.
+          - text:
+              de: "angespannt: Nur wenige Betriebe schlossen."
+              en: "tense: only a few firms closed."
+            correct: false
+            info:
+              de: Millionen verloren ihre Arbeit.
+              en: Millions lost their jobs.
+          - text:
+              de: "schwere Krise: Die Republik war 1929 am Ende."
+              en: "severe crisis: the republic was finished in 1929."
+            correct: false
+            info:
+              de: Das Ende kam erst 1933; 1929 begann der Absturz.
+              en: The end came only in 1933; the fall began in 1929.
+        explanation:
+          de: Die Kurve steigt wieder, nach ein paar ruhigen Jahren.
+          en: The chart rises again after a few calm years.
