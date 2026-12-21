@@ -5,59 +5,46 @@ description: Use for any content work in this app - researching, writing, extend
 
 # Content guide of this app
 
-<!--
-Skeleton. Delete this comment when you fill the guide.
-- When: after the plan is confirmed, before any content. Replace every placeholder comment below; none may remain
-  (`lernapps check`, rule app-content-guide, fails once the plan is in Commit).
-- Keep the headings.
-- Concrete, for an agent without your conversation: files, ids, data files, one example.
-  - No: "Use varied exercises with figures where they help."
-  - Yes: "Every page ends with section `uebung`: one `generated` exercise of pattern 'Ohmsches Gesetz' from
-    `src/data/widerstaende.yaml`, one `matching` of symbols and parts."
-- Content decision changes → update this file in the same commit.
-- Public: no personal data, no goals of one learner.
--->
+Explainer „Die Weimarer Republik“, Strang `geschichte/weltkrieg-weimar` der Lernlandkarte, Deutsch und Englisch.
 
 ## Curriculum
 
-<!-- FILL IN: Land, Schulform, Jahrgang; orientation (Lehrplan: document, issuer, year, address, page and unit per
-part; welcome, not required); where the creator's material differs, and which one the app follows. -->
+Deutschland, Sekundarstufe I, Geschichte. Orientierung: die Lernlandkarte (https://lernapps.net/apps/map/geschichte.json) und die Lehrpläne Hessen, Bayern, Nordrhein-Westfalen (Recherche des Epics lernapps/apps#546). Die Themen stehen je Bundesland in verschiedenen Jahren; deshalb nennt der Explainer nirgends eine Klassenstufe. Die App folgt der Karte.
 
 ## Competencies
 
-<!-- FILL IN: every competency as "Ich kann …", grouped by chapter; per competency: page or round (file, id),
-exercise ids. -->
+Kapitel `republik` (`src/republik/`): `wiederholung` (Wiederholung: verfassung-des-kaiserreichs, epochenjahr-1917, frauenbewegung), `novemberrevolution`, `raete-oder-parlament`, `weimarer-verfassung`, `frauenwahlrecht`.
+Kapitel `krisen` (`src/krisen/`): `wiederholung` (versailler-vertrag), `feinde-der-republik`, `inflation-1923`, `krisenjahr-1923`, `stabilisierung`.
+Kapitel `ende` (`src/ende/`): `weltwirtschaftskrise`, `praesidialkabinette`, `aufstieg-der-nsdap`, `scheitern-von-weimar`.
+Jede Seite übt die Kompetenz gleichen Namens; ihre „Ich kann …“-Sätze stehen in der Karte. Übungs-Ids stehen in den Dateien der Seiten.
 
 ## Content structure
 
-<!-- FILL IN: how a chapter, page or round is built: sections or question groups in order, ids or titles, what
-each holds; length. -->
+Jede Seite: Abschnitt `einstieg` (Leitfrage, Ziel, Quelle oder Zeitstrahl), Abschnitte mit Erklärung und Quelle (je mit Quellenkärtchen als `table`), Abschnitt `uebung` (mindestens vier Übungen, gemischte Arten), Schluss mit Ausblick. Höchstens 350 Wörter Lesetext je Seite. Kapitelanfang: `ZeitstrahlAnzeige`. Kapitelende: Urteil zur Leitfrage des Kapitels (Seite `scheitern-von-weimar` im letzten Kapitel). Gegenwartsbezug am Ende des letzten Kapitels.
 
 ## Terminology
 
-<!-- FILL IN: terms used and avoided (why); units, notation; how learners are addressed; glossary terms with
-wording. -->
+„Du“ in einfacher Sprache (ISO 24495), Englisch in plain English, „you“. Keine Klassenstufe. Jahre: „1918“, „1923“. Fachwörter beim ersten Vorkommen auf jeder Seite kurz erklärt; ein Glossarbegriff (`definition`) steht nur einmal in der App. Sprache der Täter und der NS-Zeit steht in Anführungszeichen („Volksgemeinschaft“, „Machtergreifung“). Die Republik heißt „Weimarer Republik“, die Verfassung „Weimarer Reichsverfassung“.
 
 ## Exercise patterns
 
-<!-- FILL IN: per pattern: name, competency, archetype form (block or question type, fixed parts, what varies),
-one example (file, id), data file. -->
+- Quelle einordnen: `quote` oder `figure` im Material, `single-choice` zu Absicht oder Sicht.
+- Grund wählen und Folge ableiten: `multiple-choice` und `single-choice`; falsche Optionen sind typische Fehlvorstellungen, gleich lang.
+- Zuordnen: `matching` (Artikel zu Organen, Gruppen zu Zielen).
+- Reihenfolge: `ordering` ohne Zahl in den Optionen.
+- Zahl lesen: `number` mit Toleranz (Wahlergebnisse, Preise).
+- Fieberkurve: Höhe der Krise einschätzen (`single-choice`), dann den Grund. Die Daten stehen in `src/data/fieberkurve.yaml`.
 
 ## Figures
 
-<!-- FILL IN: figure kinds and images, for what; conventions (colours, labels, units, orientation, sizes); alt
-texts and captions; image origin and licence. -->
+- `ZeitstrahlAnzeige` (G-01), `SchaubildAnzeige` (G-03, Daten `src/data/verfassung-weimar.yaml`, Erweiterung `partikel` für „löst den Reichstag auf“), `VerlaufskurveAnzeige` (G-04, Fieberkurve): Kopien aus dem Branch `vorgaben`, nur Anzeige, mit `nojs`-Text.
+- Wahlergebnisse 1928–1932: SVG in `src/images/` (de und en), erzeugt aus `src/data/wahlen.yaml`.
+- Originalbilder (Plakate, Foto, Geldschein) mit Nachweis (`source`, `author`, `licence`); Plakate der NSDAP und KPD nur als eingeordnete Quelle mit Kärtchen. Keine Fotos von Toten oder Gewalt.
 
 ## Sources
 
-<!-- FILL IN: sources linked or relied on (Lehrplan, second explanations, videos, articles), how verified, what
-is left out; the creator's material stays local, never committed. -->
+Lernlandkarte; Lehrpläne HE, BY, NW; Fachliteratur: Heinrich August Winkler, „Weimar 1918–1933“; Eberhard Kolb, „Die Weimarer Republik“; Ursula Büttner, „Weimar. Die überforderte Republik“. Wortlaut der Verfassung: Reichsgesetzblatt 1919 (gemeinfrei). Wahlzahlen: Statistisches Reichsamt, „Statistik des Deutschen Reichs“. Ausgelassen, was die Forschung strittig sieht, ohne es zu nennen.
 
 ## Adding a chapter or round
 
-<!-- FILL IN: the steps for a new chapter (explainer) or round (quiz), in order, with the files: competencies,
-content, exercises from the patterns, entry topics, check, commit. -->
-
-## Rules learned from mistakes
-
-<!-- FILL IN: one line per rule with the mistake it came from. "None yet." until the first. -->
+1. Seite als Datei im Kapitelordner anlegen, in `pages` der `chapter.yaml` eintragen. 2. `competencies` der Karte nennen. 3. Muster der Nachbarseite kopieren (Einstieg, Quellenkärtchen, Übung). 4. Daten in `src/data/`. 5. `npx vp check --fix`, dann `npx --no -- lernapps check`, Commit.
