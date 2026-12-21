@@ -107,7 +107,7 @@ blocks:
 
             **Aufstände.** Im Oktober scheiterte ein kommunistischer Aufstand in Hamburg. Die Regierung setzte in Sachsen und Thüringen Reichstruppen ein, weil dort Kommunisten mitregierten.
 
-            **Hitlerputsch.** Am 8. und 9. November 1923 versuchte Adolf Hitler, die Regierung in München zu stürzen. Die Polizei stoppte den Zug seiner Anhänger vor der Feldherrnhalle mit Schüssen. Hitler wurde zu fünf Jahren Festungshaft verurteilt, aber nach etwa neun Monaten entlassen.
+            **Hitlerputsch.** Am 8. und 9. November 1923 versuchte Adolf Hitler, die Regierung in München zu stürzen. Die Polizei stoppte den Zug seiner Anhänger vor der Feldherrnhalle mit Schüssen. Hitler wurde zu fünf Jahren Festungshaft verurteilt, kam aber nach etwa neun Monaten frei.
 
             **Rettung.** Im November führte die Regierung die Rentenmark ein. Sie war durch Land und Industrie gedeckt, und die Inflation endete.
           en: |
@@ -133,7 +133,7 @@ blocks:
           en: Rentenmark
         explanation:
           de: Die neue Währung vom November 1923, gedeckt durch Land und Industrie. Eine Rentenmark entsprach einer
-            Billion Papiermark.
+            Billion Papiermark (eine Billion sind tausend Milliarden).
           en: The new currency of November 1923, backed by land and industry. One Rentenmark equalled one trillion paper
             marks.
   - type: section
@@ -303,37 +303,38 @@ blocks:
       - type: single-choice
         id: stufe-1923
         text:
-          de: Wie ernst war die Lage 1923? Schätze den offenen Punkt der Fieberkurve.
-          en: How serious was the situation in 1923? Estimate the open point on the fever chart.
+          de: Die Fieberkurve hat fünf Stufen von stabil bis schwere Krise. Wie ernst war die Lage der Republik 1923?
+          en: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation
+            in 1923?
         options:
           - text:
-              de: "schwere Krise: Besatzung, Inflation, Aufstände und Putsch gab es im selben Jahr."
-              en: "severe crisis: occupation, inflation, uprisings and putsch all came in the same year."
+              de: "angespannt: Wegen der Besatzung gab es Streit, aber kaum wirtschaftliche Not."
+              en: "tense: the occupation caused dispute but hardly any economic hardship."
+            correct: false
+            info:
+              de: Die Inflation vernichtete die Ersparnisse vieler Menschen.
+              en: The inflation destroyed the savings of many people.
+          - text:
+              de: "Krise: Nur die Inflation war ein Problem, sonst blieb es ruhig."
+              en: "crisis: only the inflation was a problem, otherwise it stayed calm."
+            correct: false
+            info:
+              de: Es kamen Besatzung, Aufstände und ein Putschversuch dazu.
+              en: Occupation, uprisings and an attempted putsch came on top.
+          - text:
+              de: "große Krise: Besatzung und Inflation belasteten, aber der Staat hatte alles im Griff."
+              en: "major crisis: occupation and inflation weighed, but the state had everything under control."
+            correct: false
+            info:
+              de: Länder und Währung gerieten außer Kontrolle.
+              en: States and currency ran out of control.
+          - text:
+              de: "schwere Krise: Besatzung, Inflation, Aufstände und Putschversuch trafen zusammen."
+              en: "severe crisis: occupation, inflation, uprisings and an attempted putsch came together."
             correct: true
             info:
-              de: Nie war die Republik so bedroht wie 1923.
-              en: The republic was never so threatened as in 1923.
-          - text:
-              de: "große Krise: Es gab Probleme, aber nur im Ruhrgebiet."
-              en: "major crisis: there were problems, but only in the Ruhr area."
-            correct: false
-            info:
-              de: Die Krise betraf ganz Deutschland, zum Beispiel durch die Inflation.
-              en: The crisis affected the whole of Germany, for example through inflation.
-          - text:
-              de: "Krise: Die Lage glich der von 1919."
-              en: "crisis: the situation was like that of 1919."
-            correct: false
-            info:
-              de: 1923 verbanden sich mehr Krisen zugleich.
-              en: In 1923 more crises came together.
-          - text:
-              de: "angespannt: Die Regierung blieb ruhig, weil sie alles im Griff hatte."
-              en: "tense: the government stayed calm because it had everything under control."
-            correct: false
-            info:
-              de: Die Regierung hatte vieles nicht im Griff; Länder und Währung gerieten außer Kontrolle.
-              en: The government did not have much under control; states and currency ran out of control.
+              de: "Viele Krisen zugleich: Die Republik stand am Rand, überlebte aber."
+              en: "Many crises at once: the republic stood on the edge but survived."
         explanation:
-          de: Das Krisenjahr 1923 ist der Höhepunkt der Kurve vor dem Ende der Republik.
-          en: The crisis year 1923 is the peak of the chart before the end of the republic.
+          de: Die Stufe ist ein Urteil; du begründest sie mit dem, was die Seite zeigt.
+          en: The level is a judgement; you give reasons from what the page shows.

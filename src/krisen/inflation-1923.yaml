@@ -21,13 +21,13 @@ blocks:
 
             Am Ende dieser Seite kannst du erklären, was eine Inflation ist und wie die Inflation von 1923 die Ersparnisse vieler Menschen vernichtete. Du weißt schon: Deutschland hatte den Krieg mit Schulden bezahlt und musste Reparationen leisten.
 
-            **Karl** (Großvater, erfunden) hat sein Leben lang gespart: 10 000 Mark, genug für ein kleines Haus. 1923 reicht das Geld nicht mehr für ein Brot.
+            **Karl** (Vater, erfunden) hat sein Leben lang gespart: 10 000 Mark, genug für ein kleines Haus. 1923 reicht das Geld nicht mehr für ein Brot.
           en: |
             **Key question: How could money lose its value so fast, and who was hit hardest?**
 
             At the end of this page you can explain what inflation is and how the inflation of 1923 destroyed the savings of many people. You already know: Germany had paid for the war with debts and had to pay reparations.
 
-            **Karl** (grandfather, invented) has saved all his life: 10,000 marks, enough for a small house. In 1923 the money is not enough for one loaf of bread.
+            **Karl** (father, invented) has saved all his life: 10,000 marks, enough for a small house. In 1923 the money is not enough for one loaf of bread.
   - type: section
     id: erklaerung
     title:
@@ -44,6 +44,20 @@ blocks:
             In an **inflation** prices rise and money buys less and less. During and after the war the state spent more money than it had. It printed new paper money, but there were no more goods. In 1923 this got worse: France and Belgium occupied the Ruhr area, and the government paid for the resistance with printed money. Prices rose from hour to hour. Wages were paid daily, and people spent the money at once.
 
             Losers were savers and pensioners whose marks were worth nothing. Winners were people with debts and owners of land and factories whose values stayed.
+      - type: figure
+        image: images/100-billionen-mark-1924.jpg
+        alt:
+          de: Reichsbanknote über hundert Billionen Mark von 1924 mit Porträt
+          en: Reichsbank note for one hundred trillion marks of 1924 with a portrait
+        caption:
+          de: Eine Banknote über 100 Billionen Mark, Berlin, 15. Februar 1924. Die Note wurde wegen der Hyperinflation
+            1923/24 gedruckt.
+          en:
+            A banknote for 100 trillion marks, Berlin, 15 February 1924. The note was printed because of the hyperinflation
+            of 1923/24.
+        source: https://smb.museum-digital.de/object/157419
+        author: "Reichsbankdirektorium, Berlin; Foto: Münzkabinett, Staatliche Museen zu Berlin"
+        licence: gemeinfrei
       - type: table
         caption:
           de: Was ein Laib Brot in Berlin kostete (Preisstatistik)
@@ -83,9 +97,9 @@ blocks:
       - type: text
         text:
           de: |
-            Ende 1923 kostete ein Dollar 4,2 Billionen Mark. Vor dem Krieg waren es 4,2 Mark.
+            Mitte November 1923 kostete ein Dollar 4,2 Billionen Mark. Vor dem Krieg waren es 4,2 Mark.
           en: |
-            At the end of 1923 one dollar cost 4.2 trillion marks. Before the war it was 4.2 marks.
+            In mid-November 1923 one dollar cost 4.2 trillion marks. Before the war it was 4.2 marks.
   - type: section
     id: uebung
     title:
@@ -104,8 +118,8 @@ blocks:
         mistakes:
           - answer: 3215
             message:
-              de: de
-              en: en
+              de: Das ist die Differenz. Gefragt ist nach dem Vielfachen, also der Teilung.
+              en: That is the difference. The question asks for the multiple, so divide.
         explanation:
           de: 3 465 geteilt durch 250 sind etwa 13,9. Der Preis stieg in sechs Monaten fast um das Vierzehnfache.
           en: 3,465 divided by 250 is about 13.9. In six months the price rose almost fourteen times.
@@ -181,12 +195,12 @@ blocks:
               de: Löhne stiegen der Inflation hinterher.
               en: Wages rose behind inflation.
           - text:
-              de: Die Siegermächte druckten in Deutschland Geld, um es zu schwächen.
-              en: The victorious powers printed money in Germany to weaken it.
+              de: Die Reparationen allein waren die Ursache, alles andere spielte keine Rolle.
+              en: The reparations alone were the cause, nothing else played a role.
             correct: false
             info:
-              de: Das tat die deutsche Reichsbank.
-              en: It was the German Reichsbank that did so.
+              de: Die Reparationen waren nur ein Teil der Ursachen.
+              en: Reparations were only one part of the causes.
         explanation:
           de: "Es gab mehrere Ursachen zugleich: Kriegsschulden, Reparationen, Ruhrkampf."
           en: "There were several causes at once: war debts, reparations, the Ruhr resistance."

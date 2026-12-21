@@ -117,6 +117,13 @@ blocks:
             On 9 November 1918 Chancellor Max von Baden announced the **abdication** of Emperor Wilhelm II. He handed his office to Friedrich Ebert of the SPD. The same afternoon two politicians proclaimed two different republics. Nobody asked the emperor any more: he fled to the Netherlands.
       - type: definition
         term:
+          de: Waffenstillstand
+          en: Armistice
+        explanation:
+          de: Die Vereinbarung, die Kämpfe zu beenden, bevor der Friedensvertrag folgt.
+          en: The agreement to stop fighting before the peace treaty follows.
+      - type: definition
+        term:
           de: Abdankung
           en: Abdication
         explanation:
@@ -135,6 +142,50 @@ blocks:
       de: Zwei Ausrufungen, zwei Ziele
       en: Two proclamations, two aims
     blocks:
+      - type: figure
+        image: images/berliner-tageblatt-1918-11-10.jpg
+        alt:
+          de: Titelseite des Berliner Tageblatts vom 10. November 1918 mit der Schlagzeile „Der Erfolg der Revolution“
+          en: Front page of the Berliner Tageblatt of 10 November 1918 with the headline “Der Erfolg der Revolution”
+            (The success of the revolution)
+        caption:
+          de: Titelseite des Berliner Tageblatts, Morgen-Ausgabe vom 10. November 1918, mit Eberts Aufruf als Reichskanzler.
+          en: Front page of the Berliner Tageblatt, morning edition of 10 November 1918, with Ebert's proclamation as
+            chancellor.
+        source: http://resolver.staatsbibliothek-berlin.de/SBB0000F91200000000
+        author: Berliner Tageblatt (Rudolf Mosse Verlag); Digitalisat Staatsbibliothek zu Berlin
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Zeitungsseite"
+          en: "Source card: newspaper page"
+        rowHeaders: true
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Titelseite einer Tageszeitung (Überrest)
+              en: Front page of a daily newspaper (remains)
+          - - de: Wer?
+              en: Who?
+            - de: Berliner Tageblatt, eine liberale Zeitung
+              en: Berliner Tageblatt, a liberal newspaper
+          - - de: Wann?
+              en: When?
+            - de: 10. November 1918, einen Tag nach der Ausrufung
+              en: 10 November 1918, a day after the proclamation
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Leser in Berlin und ganz Deutschland
+              en: For readers in Berlin and all over Germany
+          - - de: Warum?
+              en: Why?
+            - de: Die Zeitung meldete die Revolution und wollte Ruhe und Ordnung.
+              en: The paper reported the revolution and wanted calm and order.
       - &id001
         type: quote
         text:
@@ -232,6 +283,21 @@ blocks:
               en: Why?
             - de: Er wollte eine Republik der Arbeiter und Soldaten.
               en: He wanted a republic of workers and soldiers.
+      - type: definition
+        term:
+          de: Überrest
+          en: Remains
+        explanation:
+          de: Eine Quelle, die direkt aus der Zeit stammt und nicht für spätere Leser gemacht wurde, zum Beispiel ein
+            Gesetz.
+          en: A source that comes directly from the time and was not made for later readers, for example a law.
+      - type: definition
+        term:
+          de: Tradition
+          en: Tradition
+        explanation:
+          de: Eine Quelle, die erzählt oder erinnert und für spätere Leser gemacht wurde, zum Beispiel Memoiren.
+          en: A source that tells or remembers and was made for later readers, for example memoirs.
   - type: section
     id: kurve
     title:
@@ -405,41 +471,39 @@ blocks:
       - type: single-choice
         id: stufe-1918
         text:
-          de: Wie ernst war die Lage der Republik Ende 1918? Schätze den offenen Punkt der Fieberkurve.
-          en: How serious was the republic's situation at the end of 1918? Estimate the open point of the fever chart.
+          de: Die Fieberkurve hat fünf Stufen von stabil bis schwere Krise. Wie ernst war die Lage der Republik Ende
+            1918?
+          en: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation
+            in Ende 1918?
         options:
           - text:
-              de: "stabil: Die neue Regierung stand fest, weil der Krieg zu Ende war."
-              en: "stable: the new government stood firm because the war was over."
+              de: "angespannt: Der Krieg war vorbei, und die Lage beruhigte sich schnell."
+              en: "tense: the war was over and the situation calmed quickly."
             correct: false
             info:
-              de: Der Krieg war aus, aber Hunger, Räte, Bewaffnete und der Streit um die Ordnung blieben.
-              en: The war was over, but hunger, councils, armed men and the dispute about the order remained.
+              de: Hunger, Räte und Bewaffnete blieben, die Lage beruhigte sich nicht schnell.
+              en: Hunger, councils and armed men remained; things did not calm quickly.
           - text:
-              de: "große Krise: Der Staat hatte keinen Kaiser mehr, die Macht war umstritten, und viele waren bewaffnet."
-              en: "major crisis: the state had no emperor any more, power was disputed and many were armed."
+              de: "Krise: Die Regierung stand fest, und die Verwaltung arbeitete wie vorher."
+              en: "crisis: the government stood firm and the administration worked as before."
+            correct: false
+            info:
+              de: Die Macht war umstritten, das ist mehr als eine einfache Krise.
+              en: Power was disputed, which is more than a simple crisis.
+          - text:
+              de: "große Krise: Der Kaiser war weg, die Macht umstritten, viele trugen Waffen."
+              en: "major crisis: the emperor was gone, power was disputed and many carried arms."
             correct: true
             info:
-              de:
-                Ebert regierte mit den Räten, Rivalen forderten eine Räterepublik, und Soldaten kehrten bewaffnet heim.
-                Das war ernst, aber noch nicht das Schlimmste.
-              en: Ebert governed with the councils, rivals demanded a council republic, and soldiers came home armed.
-                That was serious, but not yet the worst.
+              de: Die Lage war ernst, und doch gab es eine Regierung unter Ebert.
+              en: The situation was serious, and yet there was a government under Ebert.
           - text:
-              de: "angespannt: Es gab Streit, aber die Verwaltung arbeitete wie vorher weiter."
-              en: "tense: there was dispute, but the administration went on working as before."
+              de: "schwere Krise: Der Staat war zerfallen, und niemand regierte mehr."
+              en: "severe crisis: the state had collapsed and nobody governed any more."
             correct: false
             info:
-              de: Die Verwaltung lief zwar weiter, aber das Machtgefüge war zusammengebrochen. Mehr als „angespannt“ ist
-                es.
-              en: The administration did keep working, but the structure of power had collapsed. It is more than “tense”.
-          - text:
-              de: "schwere Krise: Die Republik stand schon vor dem Ende und hatte keine Regierung mehr."
-              en: "severe crisis: the republic was already close to its end and had no government."
-            correct: false
-            info:
-              de: Es gab eine Regierung unter Ebert. Die schwerste Krise kam erst 1923.
-              en: There was a government under Ebert. The most severe crisis only came in 1923.
+              de: Es gab eine Regierung unter Ebert und eine funktionierende Verwaltung.
+              en: There was a government under Ebert and a working administration.
         explanation:
-          de: "Die Stufe ist ein Urteil. Du begründest sie mit den Quellen: Die Macht war offen, aber es gab eine Regierung."
-          en: "The level is a judgement. You give reasons from the sources: power was open, but there was a government."
+          de: Die Stufe ist ein Urteil; du begründest sie mit dem, was die Seite zeigt.
+          en: The level is a judgement; you give reasons from what the page shows.

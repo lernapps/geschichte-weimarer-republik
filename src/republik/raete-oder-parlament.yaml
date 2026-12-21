@@ -23,7 +23,7 @@ blocks:
 
             Die Familie Brandt aus Berlin ist erfunden, gestützt auf Quellen der Zeit. Im Dezember 1918 streiten sie:
 
-            **Karl** (Großvater, SPD, erfunden): „Wir wählen ein Parlament. Dann entscheidet das ganze Volk.“
+            **Karl** (Vater, SPD, erfunden): „Wir wählen ein Parlament. Dann entscheidet das ganze Volk.“
 
             **Paul** (Sohn, Spartakus-Anhänger, erfunden): „Alle Macht den Räten! Sonst bleibt alles beim Alten.“
           en: |
@@ -33,9 +33,9 @@ blocks:
 
             The Brandt family from Berlin is invented, based on sources of the time. In December 1918 they argue:
 
-            **Karl** (grandfather, SPD, invented): "We elect a parliament. Then the whole people decides."
+            **Karl** (father, SPD, invented): "We elect a parliament. Then the whole people decides."
 
-            **Paul** (son, Spartacus supporter, invented): "All power to the councils! Otherwise everything stays as it was.
+            **Paul** (son, Spartacus supporter, invented): "All power to the councils! Otherwise everything stays as it was.”
   - type: section
     id: vergleich
     title:
@@ -73,9 +73,9 @@ blocks:
       - type: text
         text:
           de: |
-            Der Reichsrätekongress, die Versammlung der Räte aus ganz Deutschland, beschloss im Dezember 1918 mit großer Mehrheit: Es soll eine Nationalversammlung gewählt werden. Gewählt wurde am 19. Januar 1919. Der Spartakusbund lehnte das ab und versuchte im Januar in Berlin die Macht zu übernehmen. Die Regierung ließ den Aufstand von Freikorps, bewaffneten Freiwilligenverbänden, niederschlagen. Dabei wurden Karl Liebknecht und Rosa Luxemburg ermordet.
+            Der Reichsrätekongress, die Versammlung der Räte aus ganz Deutschland, beschloss im Dezember 1918 mit großer Mehrheit: Es soll eine Nationalversammlung gewählt werden. Gewählt wurde am 19. Januar 1919. Teile der radikalen Linken, darunter der Spartakusbund, lehnten das ab und erhoben sich im Januar in Berlin. Die Regierung ließ den Aufstand von Freikorps, bewaffneten Freiwilligenverbänden, niederschlagen. Kurz danach ermordeten Freikorps-Offiziere Karl Liebknecht und Rosa Luxemburg.
           en: |
-            The National Congress of Councils, the meeting of councils from all over Germany, decided by a large majority in December 1918: a National Assembly should be elected. The election was held on 19 January 1919. The Spartacus League rejected this and tried to seize power in Berlin in January. The government had the uprising put down by Freikorps, armed volunteer units. In the fighting Karl Liebknecht and Rosa Luxemburg were murdered.
+            The National Congress of Councils, the meeting of councils from all over Germany, decided by a large majority in December 1918: a National Assembly should be elected. The election was held on 19 January 1919. Parts of the radical left, among them the Spartacus League, rejected this and rose up in Berlin in January. The government had the uprising put down by Freikorps, armed volunteer units. Soon after, Freikorps officers murdered Karl Liebknecht and Rosa Luxemburg.
       - type: definition
         term:
           de: Freikorps
@@ -101,8 +101,8 @@ blocks:
       - type: matching
         id: gruppen-ziele
         text:
-          de: Ordne jede Gruppe ihrem Ziel zu.
-          en: Match each group to its aim.
+          de: Im Winter 1918/19 stritten Gruppen in Berlin über die neue Ordnung. Ordne jede Gruppe ihrem Ziel zu.
+          en: In winter 1918/19 groups in Berlin argued about the new order. Match each group to its aim.
         pairs:
           - left:
               de: Ebert und die Mehrheit der SPD
@@ -145,26 +145,26 @@ blocks:
               de: Im Rätesystem wären Gruppen ohne Betrieb oder Kaserne kaum vertreten gewesen.
               en: In a council system groups without a factory or barracks would hardly have been represented.
           - text:
-              de: Ein Parlament konnte Abgeordnete jederzeit abberufen, wenn sie gegen den Willen der Wähler handelten.
-              en: A parliament could recall members at any time if they acted against the voters' will.
+              de: Ein Parlament konnte Delegierte jederzeit abberufen, wenn sie gegen den Willen der Wähler handelten.
+              en: A parliament could recall delegates at any time if they acted against the voters' will.
             correct: false
             info:
               de: Das Abberufen ist ein Merkmal des Rätesystems, nicht des Parlaments.
               en: Recalling is a feature of the council system, not of parliament.
           - text:
-              de: Ein Parlament war billiger, weil es keine Wahlen brauchte, sondern nur Ernennungen durch die Regierung.
-              en: A parliament was cheaper because it needed no elections, only appointments by the government.
+              de: Ein Parlament band alle Parteien gleichermaßen ein, weil die Regierung seine Mitglieder ernannte.
+              en: A parliament included all parties equally because the government appointed its members.
             correct: false
             info:
               de: Ein Parlament wird gewählt. Ernannt wurde im Kaiserreich der Kanzler.
               en: A parliament is elected. In the empire it was the chancellor who was appointed.
           - text:
-              de: Die Siegermächte verlangten für den Frieden einen Kaiser an der Spitze des Parlaments.
-              en: The victorious powers demanded an emperor at the head of parliament as the price for peace.
+              de: Die Siegermächte verlangten ein Rätesystem, damit Deutschland sich nicht erholen könne.
+              en: The victorious powers demanded a council system so that Germany could not recover.
             correct: false
             info:
-              de: Die Alliierten verlangten keine bestimmte Staatsform; der Kaiser war schon gegangen.
-              en: The Allies did not demand a particular form of state; the emperor had already gone.
+              de: Die Alliierten verlangten keine bestimmte Staatsform.
+              en: The Allies did not demand a particular form of state.
         explanation:
           de:
             Das Parlament band mehr Gruppen ein. Genau deshalb waren auch Pauls Räte nicht „falsch“, sondern ein anderes
@@ -193,18 +193,18 @@ blocks:
               de: Der Streit betraf die Ordnung nach 1918, nicht ihre Wahl davor.
               en: The dispute concerned the order after 1918, not their earlier votes.
           - text:
-              de: Die Revolution war in Wahrheit gar keine Revolution, weil niemand etwas ändern wollte.
-              en: The revolution was in truth no revolution because nobody wanted change.
+              de: Die Revolution war nur ein Streit um den Kaiser, über die Ordnung danach waren sich alle einig.
+              en: The revolution was only a dispute about the emperor; everybody agreed on the order afterwards.
             correct: false
             info:
-              de: Beide wollten eine neue Ordnung; sie wollten nur verschiedene.
-              en: Both wanted a new order; they just wanted different ones.
+              de: Der Streit ging gerade darum, wie die Ordnung nach dem Kaiser aussehen sollte.
+              en: The dispute was precisely about what the order after the emperor should look like.
           - text:
-              de: "Die Familie spricht für alle Deutschen: Alle waren sich einig, nur Paul nicht."
-              en: "The family speaks for all Germans: everyone agreed, only Paul did not."
+              de: Die Familie spricht für alle Deutschen, und Paul vertritt die Mehrheit der Berliner.
+              en: The family speaks for all Germans, and Paul represents the majority of Berliners.
             correct: false
             info:
-              de: Die Brandts sind erfunden. Sie zeigen nur Sichten, die es gab; viele andere gab es auch.
+              de: Die Brandts sind erfunden und zeigen nur Sichten, die es gab.
               en: The Brandts are invented. They only show views that existed; there were many others.
         explanation:
           de: Erfundene Figuren zeigen Sichten, belegen aber nichts. Belege kommen aus Quellen.
@@ -212,8 +212,8 @@ blocks:
       - type: ordering
         id: wege
         text:
-          de: Bring die Ereignisse vom Winter 1918/19 in die richtige Reihenfolge.
-          en: Put the events of winter 1918/19 in the right order.
+          de: Im Winter 1918/19 stritten Räte und Parlament um die Macht. Bring die Ereignisse in die richtige Reihenfolge.
+          en: In winter 1918/19 councils and parliament fought over power. Put the events in the right order.
         items:
           - de: Der Reichsrätekongress beschließt eine Nationalversammlung
             en: The National Congress of Councils decides on a National Assembly

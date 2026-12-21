@@ -19,9 +19,13 @@ blocks:
           de: |
             **Leitfrage: Wer kämpfte gegen die Weimarer Republik, und womit?**
 
+            Hinweis: Diese Seite spricht von politischen Morden.
+
             Am Ende dieser Seite kannst du erklären, wie Gegner von rechts und links gegen die Demokratie kämpften, zum Beispiel mit der Dolchstoßlegende. Du weißt schon: Viele Deutsche lehnten den Versailler Vertrag ab, und die Revolution hatte die Gesellschaft gespalten.
           en: |
             **Key question: Who fought against the Weimar Republic, and with what?**
+
+            Note: This page speaks of political murders.
 
             At the end of this page you can explain how enemies from the right and the left fought against democracy, for example with the stab-in-the-back myth. You already know: many Germans rejected the Treaty of Versailles, and the revolution had split society.
       - type: vue-component
@@ -108,15 +112,46 @@ blocks:
           de: |
             Rechte Gegner wollten die Republik und ihre Politiker bekämpfen. Sie verbreiteten die **Dolchstoßlegende**: Das Heer sei im Krieg nicht besiegt worden, sondern von Revolutionären und Politikern „von hinten erdolcht“ worden. Das stimmt nicht. Die Oberste Heeresleitung selbst hatte im Herbst 1918 den Waffenstillstand verlangt, weil sie nicht mehr siegen konnte.
 
-            Im März 1920 besetzten Freikorps unter Wolfgang Kapp Berlin. Die Regierung floh. Gewerkschaften und Arbeiter riefen den Generalstreik aus, und der **Kapp-Putsch** brach nach wenigen Tagen zusammen. Die Reichswehr hatte nicht auf die Putschisten geschossen. Rechte Attentäter ermordeten Politiker der Republik, 1921 Matthias Erzberger und 1922 Walther Rathenau.
+            Im März 1920 besetzten Freikorps unter General von Lüttwitz Berlin und riefen Wolfgang Kapp zum Kanzler aus. Die Regierung floh. Gewerkschaften und Arbeiter riefen den Generalstreik aus, und der **Kapp-Putsch** brach nach wenigen Tagen zusammen.  Rechte Attentäter ermordeten Politiker der Republik, 1921 Matthias Erzberger und 1922 Walther Rathenau.
           en: |
             Enemies on the right wanted to fight the republic and its politicians. They spread the **stab-in-the-back myth**: the army had not been beaten in the war but “stabbed in the back” by revolutionaries and politicians. That is not true. The army command itself had demanded the armistice in autumn 1918 because it could no longer win.
 
-            In March 1920 Freikorps under Wolfgang Kapp occupied Berlin. The government fled. Trade unions and workers called a general strike, and the **Kapp putsch** collapsed after a few days. The Reichswehr had not fired on the putschists. Right-wing assassins murdered politicians of the republic, Matthias Erzberger in 1921 and Walther Rathenau in 1922.
+            In March 1920 Freikorps under General von Lüttwitz occupied Berlin and proclaimed Wolfgang Kapp chancellor. The government fled. Trade unions and workers called a general strike, and the **Kapp putsch** collapsed after a few days.  Right-wing assassins murdered politicians of the republic, Matthias Erzberger in 1921 and Walther Rathenau in 1922.
+      - type: definition
+        term:
+          de: Dolchstoßlegende
+          en: Stab-in-the-back myth
+        explanation:
+          de: Die falsche Behauptung, das deutsche Heer sei 1918 unbesiegt gewesen und von Politikern und Revolutionären
+            verraten worden.
+          en: The false claim that the German army was undefeated in 1918 and betrayed by politicians and revolutionaries.
+      - type: definition
+        term:
+          de: Generalstreik
+          en: General strike
+        explanation:
+          de: Ein Streik, an dem fast alle Arbeiter eines Landes teilnehmen und das ganze Leben still steht.
+          en: A strike in which almost all workers of a country take part and all life stands still.
+      - type: true-false
+        id: heer-waffenstillstand
+        text:
+          de: Die Oberste Heeresleitung verlangte im Herbst 1918 selbst einen Waffenstillstand.
+          en: In autumn 1918 the army command itself demanded an armistice.
+        answer: true
+        explanation:
+          de: "Das stimmt: Die Generäle sahen keine Chance mehr zu siegen. Die Dolchstoßlegende verschwieg das."
+          en: "That is true: the generals saw no chance of winning any more. The myth hid this."
+      - type: definition
+        term:
+          de: Putsch
+          en: Putsch
+        explanation:
+          de: Der Versuch, mit Gewalt und gegen das Gesetz die Regierung zu stürzen.
+          en: An attempt to overthrow the government by force and against the law.
       - &id001
         type: quote
         text:
-          de: "Ein englischer General hat mit Recht gesagt: Die deutsche Armee ist von hinten erdolcht worden."
+          de: "Ein englischer General sagte mit Recht: Die deutsche Armee ist von hinten erdolcht worden."
           en: "An English general rightly said: the German army was stabbed in the back."
         origin:
           author: Paul von Hindenburg
@@ -158,8 +193,8 @@ blocks:
               en: For the committee and the newspapers
           - - de: Warum?
               en: Why?
-            - de: Er wollte die Schuld an der Niederlage von der Armee auf die Politiker lenken.
-              en: He wanted to turn the blame for defeat from the army towards politicians.
+            - de: Die Aussage lenkte die Schuld an der Niederlage von der Armee auf die Politiker.
+              en: The statement turned the blame for defeat from the army towards politicians.
       - type: quote
         text:
           de: "Da steht der Feind, der sein Gift in die Wunden eines Volkes träufelt. – Da steht der Feind – und darüber
@@ -207,21 +242,6 @@ blocks:
               en: Why?
             - de: Er wollte vor der Gefahr von rechts warnen und die Republik verteidigen.
               en: He wanted to warn of the danger from the right and to defend the republic.
-      - type: definition
-        term:
-          de: Dolchstoßlegende
-          en: Stab-in-the-back myth
-        explanation:
-          de: Die falsche Behauptung, das deutsche Heer sei 1918 unbesiegt gewesen und von Politikern und Revolutionären
-            verraten worden.
-          en: The false claim that the German army was undefeated in 1918 and betrayed by politicians and revolutionaries.
-      - type: definition
-        term:
-          de: Putsch
-          en: Putsch
-        explanation:
-          de: Der Versuch, mit Gewalt und gegen das Gesetz die Regierung zu stürzen.
-          en: An attempt to overthrow the government by force and against the law.
   - type: section
     id: links
     title:
@@ -231,9 +251,15 @@ blocks:
       - type: text
         text:
           de: |
-            Auch links gab es Gegner. Die **KPD**, die Kommunistische Partei, wollte statt der Republik eine Räterepublik nach dem Vorbild Sowjetrusslands. Sie rief mehrfach zu Aufständen auf, zum Beispiel 1921 in Mitteldeutschland und 1923 in Hamburg. Die Aufstände scheiterten. Die Republik antwortete mit Polizei und Reichswehr. Gegen rechts ging sie dagegen oft milder vor.
+            Auch links gab es Gegner. Die **KPD** wollte statt der Republik eine Räterepublik nach dem Vorbild Sowjetrusslands. Sie rief mehrfach zu Aufständen auf, zum Beispiel 1921 in Mitteldeutschland und 1923 in Hamburg. Die Aufstände scheiterten. Die Republik antwortete mit Polizei und Reichswehr. Gegen rechts ging sie dagegen oft milder vor.
           en: |
-            There were enemies on the left too. The **KPD**, the Communist Party, wanted a council republic on the model of Soviet Russia instead of the republic. It called several times for uprisings, for example in central Germany in 1921 and in Hamburg in 1923. The uprisings failed. The republic answered with police and the Reichswehr. Against the right it often acted more mildly.
+            There were enemies on the left too. The **KPD** wanted a council republic on the model of Soviet Russia instead of the republic. It called several times for uprisings, for example in central Germany in 1921 and in Hamburg in 1923. The uprisings failed. The republic answered with police and the Reichswehr. Against the right it often acted more mildly.
+      - type: text
+        text:
+          de: |
+            Ein KPD-Wahlplakat von 1924 versprach höhere Löhne, den Achtstundentag und Brot für hungernde Kinder. Du findest es bei der [Landesbibliothek Stuttgart](http://digital.wlb-stuttgart.de/purl/kxp192836103X). Wir zeigen es nicht: Es ist vermutlich noch urheberrechtlich geschützt.
+          en: |
+            A KPD election poster of 1924 promised higher wages, the eight-hour day and bread for hungry children. You can find it at the [Stuttgart State Library](http://digital.wlb-stuttgart.de/purl/kxp192836103X). We do not show it: it is probably still protected by copyright.
       - type: definition
         term:
           de: KPD
@@ -316,7 +342,7 @@ blocks:
           - *id002
         options:
           - text:
-              de: Er wollte die Schuld an der Niederlage von der Armee auf andere lenken.
+              de: Er wollte die Armee entlasten und die Schuld an der Niederlage anderen geben.
               en: He wanted to shift the blame for defeat from the army onto others.
             correct: true
             info:
@@ -349,8 +375,10 @@ blocks:
       - type: matching
         id: gegner
         text:
-          de: Ordne jedes Ereignis dem Lager zu, das dahinterstand.
-          en: Match each event to the camp behind it.
+          de: Die Republik wurde von 1919 bis 1923 von rechts und von links bekämpft. Ordne jedes Ereignis dem Lager
+            zu, das dahinterstand.
+          en: From 1919 to 1923 the republic was attacked from the right and from the left. Match each event to the
+            camp behind it.
         pairs:
           - left:
               de: Der Kapp-Putsch im März
@@ -379,8 +407,8 @@ blocks:
       - type: single-choice
         id: kapp-ende
         text:
-          de: Wie wurde der Kapp-Putsch beendet?
-          en: How was the Kapp putsch ended?
+          de: Im März 1920 besetzten Freikorps Berlin, die Regierung floh (Kapp-Putsch). Wie wurde der Putsch beendet?
+          en: In March 1920 Freikorps occupied Berlin and the government fled (Kapp putsch). How was the putsch ended?
         options:
           - text:
               de: Durch einen Generalstreik von Gewerkschaften und Arbeitern.
@@ -417,37 +445,38 @@ blocks:
       - type: single-choice
         id: stufe-1920
         text:
-          de: Wie ernst war die Lage im Jahr des Kapp-Putsches? Schätze den offenen Punkt der Fieberkurve.
-          en: How serious was the situation in the year of the Kapp putsch? Estimate the open point on the fever chart.
+          de: Die Fieberkurve hat fünf Stufen von stabil bis schwere Krise. Wie ernst war die Lage der Republik 1920?
+          en: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation
+            in 1920?
         options:
           - text:
-              de: "große Krise: Die Regierung musste fliehen, und nur ein Streik rettete die Republik."
-              en: "major crisis: the government had to flee, and only a strike saved the republic."
+              de: "angespannt: Der Putsch war schnell vorbei und änderte kaum etwas."
+              en: "tense: the putsch was soon over and changed hardly anything."
+            correct: false
+            info:
+              de: "Die Regierung musste Berlin verlassen: Das änderte viel."
+              en: "The government had to leave Berlin: that changed a lot."
+          - text:
+              de: "Krise: Der Putsch betraf nur Berlin, und die Armee schlug ihn schnell nieder."
+              en: "crisis: the putsch only affected Berlin and the army put it down quickly."
+            correct: false
+            info:
+              de: Die Reichswehr schlug ihn nicht nieder, ein Generalstreik tat es.
+              en: The Reichswehr did not put it down; a general strike did.
+          - text:
+              de: "große Krise: Die Regierung musste Berlin verlassen, und ein Streik beendete den Putsch."
+              en: "major crisis: the government had to leave Berlin and a strike ended the putsch."
             correct: true
             info:
-              de: Die Republik war kurz gestürzt. Es kam noch schlimmer, im Jahr 1923.
-              en: The republic was briefly overthrown. Worse was to come in 1923.
+              de: Die Republik wurde vertrieben und gerettet, aber nicht von ihrer Armee.
+              en: The republic was driven out and saved, but not by its army.
           - text:
-              de: "stabil: Der Putsch scheiterte, also war die Republik wieder sicher."
-              en: "stable: the putsch failed, so the republic was safe again."
+              de: "schwere Krise: Die Republik war gestürzt, und eine Militärregierung herrschte."
+              en: "severe crisis: the republic had fallen and a military government ruled."
             correct: false
             info:
-              de: Die Gegner blieben, und die Morde gingen weiter.
-              en: The enemies remained, and the murders went on.
-          - text:
-              de: "angespannt: Der Putsch war eine Randerscheinung ohne Bedeutung."
-              en: "tense: the putsch was a side issue without importance."
-            correct: false
-            info:
-              de: "Die Regierung musste Berlin verlassen: das war mehr als eine Randerscheinung."
-              en: "The government had to leave Berlin: more than a side issue."
-          - text:
-              de: "schwere Krise: Die Republik war 1920 am Ende."
-              en: "severe crisis: the republic was finished in 1920."
-            correct: false
-            info:
-              de: Sie überlebte; die schwerste Stufe gilt 1923.
-              en: It survived; the severest level applies to 1923.
+              de: Die Regierung kehrte zurück; eine Militärregierung gab es nicht.
+              en: The government returned; there was no military government.
         explanation:
-          de: Die Stufe ist ein Urteil mit Gründen.
-          en: The level is a judgement with reasons.
+          de: Die Stufe ist ein Urteil; du begründest sie mit dem, was die Seite zeigt.
+          en: The level is a judgement; you give reasons from what the page shows.

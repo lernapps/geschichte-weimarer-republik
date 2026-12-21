@@ -108,13 +108,13 @@ blocks:
       - type: text
         text:
           de: |
-            Im Oktober 1929 stürzten die Aktienkurse an der Börse in New York ab. Amerikanische Banken brauchten Geld und forderten ihre kurzfristigen Kredite aus Deutschland zurück. Deutsche Firmen konnten nicht weiter investieren, viele gingen pleite. Die Industrie stellte 1932 fast die Hälfte weniger her als 1929. Dazu kam 1931 eine Bankenkrise: Sparer holten ihr Geld ab, einige Banken brachen zusammen.
+            Im Oktober 1929 stürzten die Aktienkurse an der Börse in New York ab. Amerikanische Banken brauchten Geld und forderten ihre kurzfristigen Kredite aus Deutschland zurück. Deutsche Firmen konnten nicht weiter investieren, viele gingen pleite. Die Industrie stellte 1932 etwa 40 von 100 Waren weniger her als 1929. Dazu kam 1931 eine Bankenkrise: Sparer holten ihr Geld ab, einige Banken brachen zusammen.
 
             Die Zahl der **Arbeitslosen** stieg von etwa 1,9 Millionen im Jahr 1929 auf etwa 5,6 Millionen im Jahr 1932 (Jahresdurchschnitt). Das war etwa jeder dritte Arbeiter. Die Arbeitslosenversicherung zahlte nur kurz, danach gab es Fürsorge, oft nur wenig.
 
             **Paul** (Sohn, erfunden): Er verliert 1931 seine Arbeit in einer Fabrik und steht stundenlang vor dem Arbeitsamt.
           en: |
-            In October 1929 share prices collapsed on the stock exchange in New York. American banks needed money and demanded their short-term loans back from Germany. German firms could not invest any more, and many went bankrupt. In 1932 industry made almost half less than in 1929. In 1931 there was also a banking crisis: savers withdrew their money and some banks collapsed.
+            In October 1929 share prices collapsed on the stock exchange in New York. American banks needed money and demanded their short-term loans back from Germany. German firms could not invest any more, and many went bankrupt. In 1932 industry made about 40 in 100 goods less than in 1929. In 1931 there was also a banking crisis: savers withdrew their money and some banks collapsed.
 
             The number of **unemployed** rose from about 1.9 million in 1929 to about 5.6 million in 1932 (yearly average). That was about one in three workers. Unemployment insurance paid only for a short time, after that there was welfare, often very little.
 
@@ -139,10 +139,10 @@ blocks:
           en: Unemployed in Germany (yearly average, statistics)
         rowHeaders: true
         header:
-          - de: Frage
-            en: Question
-          - de: Antwort
-            en: Answer
+          - de: Jahr
+            en: Year
+          - de: Arbeitslose
+            en: Unemployed
         rows:
           - - de: "1929"
               en: "1929"
@@ -257,11 +257,20 @@ blocks:
         mistakes:
           - answer: 3.7
             message:
-              de: de
-              en: en
+              de: Das ist die Differenz in Millionen. Gefragt ist das Vielfache, also die Teilung.
+              en: That is the difference in millions. The question asks for the multiple, so divide.
         explanation:
           de: "5,6 geteilt durch 1,9 ist etwa 2,9: fast das Dreifache."
           en: "5.6 divided by 1.9 is about 2.9: almost three times."
+      - type: true-false
+        id: wwk-inflation
+        text:
+          de: Die Weltwirtschaftskrise brachte in Deutschland wie 1923 eine Inflation mit rasch steigenden Preisen.
+          en: The Great Depression brought inflation to Germany with quickly rising prices, as in 1923.
+        answer: false
+        explanation:
+          de: "Es war umgekehrt: Preise und Löhne sanken, und viele verloren die Arbeit."
+          en: "It was the other way round: prices and wages fell and many lost their jobs."
       - type: single-choice
         id: kette-wwk
         text:
@@ -274,8 +283,8 @@ blocks:
               en: American banks called in short-term loans, German firms lost money and workers were laid off.
             correct: true
             info:
-              de: Der Dawes-Plan hatte die Wirtschaft von diesen Krediten abhängig gemacht.
-              en: The Dawes Plan had made the economy depend on these loans.
+              de: Der Dawes-Plan hatte den Zufluss dieser Kredite ermöglicht.
+              en: The Dawes Plan had made the flow of these loans possible.
           - text:
               de: Die Reichsbank druckte wieder Geld, und die Inflation von 1923 kehrte zurück.
               en: The Reichsbank printed money again, and the inflation of 1923 returned.
@@ -341,37 +350,38 @@ blocks:
       - type: single-choice
         id: stufe-1929
         text:
-          de: Wie ernst war die Lage im Jahr 1929? Schätze den offenen Punkt der Fieberkurve.
-          en: How serious was the situation in 1929? Estimate the open point on the fever chart.
+          de: Die Fieberkurve hat fünf Stufen von stabil bis schwere Krise. Wie ernst war die Lage der Republik 1929?
+          en: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation
+            in 1929?
         options:
           - text:
-              de: "große Krise: Der Börsenkrach löste eine schwere Wirtschaftskrise aus, die die Republik erfasste."
-              en: "major crisis: the stock crash set off a severe economic crisis that gripped the republic."
+              de: "stabil: Die Wirtschaft wuchs weiter, und die Regierung hatte eine Mehrheit."
+              en: "stable: the economy kept growing and the government had a majority."
+            correct: false
+            info:
+              de: Der Börsenkrach löste den Abzug der Kredite aus.
+              en: The stock crash set off the withdrawal of loans.
+          - text:
+              de: "angespannt: Der Börsenkrach betraf Amerika, in Deutschland blieb es ruhig."
+              en: "tense: the crash concerned America; in Germany it stayed calm."
+            correct: false
+            info:
+              de: Die Folgen kamen über die Kredite schnell nach Deutschland.
+              en: The effects came to Germany quickly through the loans.
+          - text:
+              de: "Krise: Der Börsenkrach löste den Kreditabzug und erste Entlassungen aus."
+              en: "crisis: the stock crash set off the withdrawal of loans and first layoffs."
             correct: true
             info:
-              de: Die Lage verschlechterte sich rasch von stabil auf große Krise.
-              en: The situation worsened quickly from stable to major crisis.
+              de: Der Absturz begann; im Jahresschnitt waren es noch etwa 1,9 Millionen Arbeitslose.
+              en: The fall began; on a yearly average it was still about 1.9 million unemployed.
           - text:
-              de: "stabil: Der Börsenkrach betraf nur die Börse in New York."
-              en: "stable: the stock crash only affected the exchange in New York."
+              de: "große Krise: Millionen waren arbeitslos, und die Regierung hatte keine Mehrheit."
+              en: "major crisis: millions were unemployed and the government had no majority."
             correct: false
             info:
-              de: Die Folgen kamen über Kredite und Handel nach Deutschland.
-              en: The effects came to Germany through loans and trade.
-          - text:
-              de: "angespannt: Nur wenige Betriebe schlossen."
-              en: "tense: only a few firms closed."
-            correct: false
-            info:
-              de: Millionen verloren ihre Arbeit.
-              en: Millions lost their jobs.
-          - text:
-              de: "schwere Krise: Die Republik war 1929 am Ende."
-              en: "severe crisis: the republic was finished in 1929."
-            correct: false
-            info:
-              de: Das Ende kam erst 1933; 1929 begann der Absturz.
-              en: The end came only in 1933; the fall began in 1929.
+              de: Das trifft eher auf 1930 und danach zu, 1929 begann es erst.
+              en: That fits 1930 and later better; in 1929 it was only beginning.
         explanation:
-          de: Die Kurve steigt wieder, nach ein paar ruhigen Jahren.
-          en: The chart rises again after a few calm years.
+          de: Die Stufe ist ein Urteil; du begründest sie mit dem, was die Seite zeigt.
+          en: The level is a judgement; you give reasons from what the page shows.

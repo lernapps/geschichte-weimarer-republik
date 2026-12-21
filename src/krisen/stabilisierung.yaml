@@ -58,10 +58,10 @@ blocks:
           en: Foreign policy of the mid-twenties
         rowHeaders: true
         header:
-          - de: Frage
-            en: Question
-          - de: Antwort
-            en: Answer
+          - de: Vertrag
+            en: Treaty
+          - de: Wirkung
+            en: Effect
         rows:
           - - de: Dawes-Plan, 1924
               en: Dawes Plan, 1924
@@ -69,8 +69,9 @@ blocks:
               en: Reparations according to ability to pay; American loans for the economy
           - - de: Locarno, 1925
               en: Locarno, 1925
-            - de: Deutschland erkennt seine Westgrenzen an, Frankreich und Belgien auch
-              en: Germany accepts its western borders, as do France and Belgium
+            - de: Deutschland erkennt seine Westgrenzen an, die Ostgrenzen nicht; Frankreich und Belgien erkennen sie
+                an
+              en: Germany accepts its western borders, but not the eastern ones; France and Belgium accept them
           - - de: Völkerbund, 1926
               en: League of Nations, 1926
             - de: Deutschland wird aufgenommen und erhält einen ständigen Ratssitz
@@ -93,9 +94,9 @@ blocks:
       - type: text
         text:
           de: |
-            Die Ruhe war brüchig. Die Wirtschaft hing von kurzfristigen Krediten aus den USA ab. Die Arbeitslosigkeit blieb hoch. Und 1925 wählte das Volk nach dem Tod Friedrich Eberts Paul von Hindenburg zum Reichspräsidenten, einen Mann, der die Republik nie geliebt hatte.
+            Die Ruhe war brüchig. Die Wirtschaft hing von kurzfristigen Krediten aus den USA ab. Es gab weiterhin viele Arbeitslose. Und 1925 wählte das Volk nach dem Tod Friedrich Eberts Paul von Hindenburg zum Reichspräsidenten, einen Monarchisten, der die Republik innerlich ablehnte.
           en: |
-            The calm was fragile. The economy depended on short-term loans from the USA. Unemployment stayed high. And in 1925, after the death of Friedrich Ebert, the people elected Paul von Hindenburg as Reich President, a man who had never loved the republic.
+            The calm was fragile. The economy depended on short-term loans from the USA. There were still many unemployed. And in 1925, after the death of Friedrich Ebert, the people elected Paul von Hindenburg as Reich President, a monarchist who inwardly rejected the republic.
   - type: section
     id: kurve
     title:
@@ -196,48 +197,49 @@ blocks:
               de: Ein Platz am Tisch der Großmächte
               en: A place at the table of the great powers
         distractors:
-          - de: Das Ende des Versailler Vertrags
-            en: The end of the Treaty of Versailles
+          - de: Der Young-Plan
+            en: The Young Plan
         explanation:
           de: Alle drei Schritte machten Deutschland wieder zu einem anerkannten Partner.
           en: All three steps made Germany a recognised partner again.
       - type: single-choice
         id: stufe-1924
         text:
-          de: Wie ernst war die Lage ab 1924? Schätze den offenen Punkt der Fieberkurve.
-          en: How serious was the situation from 1924? Estimate the open point on the fever chart.
+          de: Die Fieberkurve hat fünf Stufen von stabil bis schwere Krise. Wie ernst war die Lage der Republik 1924?
+          en: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation
+            in 1924?
         options:
           - text:
-              de: "angespannt: Die Inflation war vorbei, aber die Wirtschaft hing an ausländischen Krediten."
-              en: "tense: the inflation was over, but the economy depended on foreign loans."
+              de: "stabil: Die neue Währung und der Dawes-Plan lösten alle Probleme."
+              en: "stable: the new currency and the Dawes Plan solved all problems."
+            correct: false
+            info:
+              de: Die Wirtschaft hing von fremden Krediten ab, das war unsicher.
+              en: The economy depended on foreign loans, which was unsafe.
+          - text:
+              de: "angespannt: Die Währung hielt, aber die Wirtschaft hing an fremden Krediten."
+              en: "tense: the currency held, but the economy hung on foreign loans."
             correct: true
             info:
               de: Es ging aufwärts, doch die Grundlage war unsicher.
               en: Things were looking up, but the foundation was unsafe.
           - text:
-              de: "schwere Krise: Die Inflation ging weiter, nur langsamer."
-              en: "severe crisis: the inflation went on, only more slowly."
+              de: "Krise: Die Inflation ging weiter, und die Reparationen stiegen noch."
+              en: "crisis: the inflation went on and the reparations rose even more."
             correct: false
             info:
-              de: Die Reichsmark war stabil.
-              en: The Reichsmark was stable.
+              de: Die Reichsmark war stabil, und der Dawes-Plan senkte die Raten.
+              en: The Reichsmark was stable and the Dawes Plan lowered the instalments.
           - text:
-              de: "große Krise: Die Besetzung des Ruhrgebiets begann gerade erst."
-              en: "major crisis: the occupation of the Ruhr had just begun."
+              de: "große Krise: Rechte und Linke kämpften offen auf den Straßen gegeneinander."
+              en: "major crisis: the right and the left fought openly in the streets."
             correct: false
             info:
-              de: Die Besetzung begann 1923 und endete 1925.
-              en: The occupation began in 1923 and ended in 1925.
-          - text:
-              de: "Krise: Die Reparationen mussten voll weitergezahlt werden."
-              en: "crisis: the reparations had to be paid in full."
-            correct: false
-            info:
-              de: Der Dawes-Plan senkte die Raten.
-              en: The Dawes Plan lowered the instalments.
+              de: Das war eher 1920 und 1923 so, 1924 beruhigte sich die Lage.
+              en: That was more the case in 1920 and 1923; in 1924 things calmed.
         explanation:
-          de: Die Kurve fällt, aber die Republik war nicht gesichert. Wichtig ist die Begründung.
-          en: The chart falls, but the republic was not safe. The reason matters.
+          de: Die Stufe ist ein Urteil; du begründest sie mit dem, was die Seite zeigt.
+          en: The level is a judgement; you give reasons from what the page shows.
       - type: single-choice
         id: urteil-ruhe
         text:

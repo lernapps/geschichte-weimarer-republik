@@ -83,16 +83,62 @@ blocks:
               en: Why?
             - de: Die neue Regierung wollte Frauen und Arbeiter für die Republik gewinnen.
               en: The new government wanted to win women and workers for the republic.
+      - &id002
+        type: figure
+        image: images/uspd-plakat-muetter-1920.jpg
+        alt:
+          de: "Wahlplakat der USPD 1920: Kinder tanzen im Kreis um einen Baum, Aufruf an die Mütter"
+          en: "USPD election poster of 1920: children dance in a circle around a tree, an appeal to mothers"
+        caption:
+          de:
+            „Mütter! Erkämpft Euren Kindern frohe Zukunft – Darum wählt U.S.P.D.“ Wahlplakat der USPD zur Reichstagswahl
+            1920.
+          en: “Mothers! Fight for a happy future for your children – so vote USPD.” Election poster of the USPD for
+            the Reichstag election of 1920.
+        source: http://digital.wlb-stuttgart.de/purl/kxp189907452X
+        author: "Entwurf: Gottfried Kirchbach (gest. 1942); Druck: Tiefdruck Rotophot A.-G., Berlin"
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Quellenkärtchen: Wahlplakat"
+          en: "Source card: election poster"
+        rowHeaders: true
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Wahlplakat (Überrest)
+              en: Election poster (remains)
+          - - de: Wer?
+              en: Who?
+            - de: Die USPD, eine Partei links von der SPD
+              en: The USPD, a party to the left of the SPD
+          - - de: Wann?
+              en: When?
+            - de: 1920, zur Reichstagswahl im Juni
+              en: 1920, for the Reichstag election in June
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Frauen, die zum zweiten Mal wählen durften
+              en: For women who could vote for the second time
+          - - de: Warum?
+              en: Why?
+            - de: Die Partei wollte Wählerinnen gewinnen, indem sie sie als Mütter ansprach.
+              en: The party wanted to win women voters by addressing them as mothers.
       - type: text
         text:
           de: |
             Seit dem 12. November 1918 durften Frauen wählen und gewählt werden. Bei der Wahl am 19. Januar 1919 gingen etwa 82 von 100 wahlberechtigten Frauen zur Wahl. In die Nationalversammlung zogen 37 Frauen ein, bei insgesamt 423 Abgeordneten. Am 19. Februar 1919 sprach die SPD-Abgeordnete Marie Juchacz als erste Frau im Parlament. Ihre ersten Worte waren: „Meine Herren und Damen!“
 
-            Aber nicht alles änderte sich. Verheiratete Frauen brauchten nach dem Bürgerlichen Gesetzbuch weiter die Zustimmung des Mannes für vieles, zum Beispiel für ihre Arbeit. Lehrerinnen und Beamtinnen mussten oft kündigen, wenn sie heirateten. Frauen verdienten weniger als Männer. Die Verfassung sagte nur, Männer und Frauen hätten „grundsätzlich“ dieselben Rechte (Artikel 109).
+            Aber nicht alles änderte sich. Verheiratete Frauen brauchten nach dem Bürgerlichen Gesetzbuch weiter die Zustimmung des Mannes für vieles, zum Beispiel für ihre Arbeit. Lehrerinnen und Beamtinnen mussten oft kündigen, wenn sie heirateten (Zwang zur Kündigung). Frauen verdienten weniger als Männer. Die Verfassung sagte nur, Männer und Frauen hätten „grundsätzlich“ dieselben staatsbürgerlichen Rechte und Pflichten (Artikel 109).
           en: |
             Since 12 November 1918 women could vote and be elected. In the election of 19 January 1919 about 82 out of 100 eligible women voted. 37 women entered the National Assembly, out of 423 members in all. On 19 February 1919 the SPD member Marie Juchacz became the first woman to speak in parliament. Her first words were: “Ladies and gentlemen!” (in German “Meine Herren und Damen!”, gentlemen first).
 
-            But not everything changed. Under the Civil Code married women still needed their husband's consent for many things, for example for their work. Women teachers and civil servants often had to resign when they married. Women earned less than men. The constitution only said that men and women had “in principle” the same rights (Article 109).
+            But not everything changed. Under the Civil Code married women still needed their husband's consent for many things, for example for their work. Women teachers and civil servants often had to resign when they married. Women earned less than men. The constitution only said that men and women had “in principle” the same civic rights and duties (Article 109).
       - type: definition
         term:
           de: Wahlrecht
@@ -115,8 +161,8 @@ blocks:
           - *id001
         options:
           - text:
-              de: Seit dem Aufruf der neuen Regierung nach der Revolution im November 1918.
-              en: Since the proclamation of the new government after the revolution in November 1918.
+              de: Seit einer Entscheidung der neuen Regierung nach der Revolution im November 1918.
+              en: Since a decision of the new government after the revolution in November 1918.
             correct: true
             info:
               de: Die Regierung Ebert verkündete es am 12. November. Die Verfassung von 1919 bestätigte es.
@@ -129,7 +175,7 @@ blocks:
               de: Frauen wählten schon im Januar 1919, also vor der Verfassung.
               en: Women voted already in January 1919, before the constitution.
           - text:
-              de: Seit dem Ende des Kaiserreichs 1871, aber ihre Stimmen zählten weniger.
+              de: Seit der Gründung des Kaiserreichs 1871, aber ihre Stimmen zählten weniger.
               en: Since the founding of the empire in 1871, but their votes counted less.
             correct: false
             info:
@@ -160,8 +206,8 @@ blocks:
         mistakes:
           - answer: 11.4
             message:
-              de: de
-              en: en
+              de: Du hast 423 durch 37 geteilt oder falsch gerundet. Der Anteil ist Frauen durch alle Abgeordneten.
+              en: You may have divided the wrong way. The share is women divided by all members.
         explanation:
           de: "37 geteilt durch 423 sind etwa 0,087, also 8,7 Prozent. Das ist wenig: Frauen durften wählen, aber nur
             wenige saßen im Parlament."
@@ -177,25 +223,28 @@ blocks:
               en: Married women needed their husband's consent for many things.
             correct: true
             info:
-              de: Das Bürgerliche Gesetzbuch blieb zunächst unverändert.
-              en: The Civil Code remained unchanged at first.
+              de: Das Bürgerliche Gesetzbuch blieb zunächst.
+              en: The Civil Code remained at first.
           - text:
               de: Beamtinnen mussten oft kündigen, wenn sie heirateten.
               en: Women civil servants often had to resign when they married.
             correct: true
             info:
-              de: Die Zölibatsklausel galt für Beamtinnen weiter, wurde aber im Verlauf der Republik nur zeitweise gelockert.
-              en: The celibacy clause went on applying to women civil servants.
+              de:
+                Die Verfassung hob die Sonderregeln gegen Beamtinnen 1919 zunächst auf, 1923 kehrte der Zwang zur Kündigung
+                bei Heirat zurück.
+              en: The constitution first lifted the special rules against women civil servants in 1919, in 1923 the duty
+                to resign on marriage returned.
           - text:
               de: Frauen verdienten für gleiche Arbeit meist weniger als Männer.
               en: Women usually earned less than men for equal work.
             correct: true
             info:
-              de: Tarife unterschieden zwischen Männer- und Frauenlöhnen.
-              en: Wage scales distinguished between men's and women's pay.
+              de: Es gab eigene Frauenlöhne.
+              en: There were separate women's wages.
           - text:
-              de: Frauen durften in keiner Partei Mitglied sein.
-              en: Women were not allowed to be members of any party.
+              de: Frauen durften zwar wählen, aber nicht in Parteien mitarbeiten.
+              en: Women could vote but were not allowed to work in parties.
             correct: false
             info:
               de: Die Parteien nahmen Frauen auf, und viele kandidierten.
@@ -233,6 +282,48 @@ blocks:
           en: The demand came from the women's movement, the government met it in November 1918, the election followed
             in January 1919, the speech in February and the constitution in August.
       - type: single-choice
+        id: plakat
+        text:
+          de: Eine Partei wirbt 1920 mit einem Plakat um Frauenstimmen. Was zeigt das Plakat über das Frauenbild der
+            Zeit?
+          en: A party advertises for women's votes with a poster in 1920. What does the poster show about the image
+            of women at the time?
+        material:
+          - *id002
+        options:
+          - text:
+              de: Frauen wurden als Wählerinnen umworben, aber vor allem in der Rolle als Mütter angesprochen.
+              en: Women were courted as voters, but were mainly addressed in their role as mothers.
+            correct: true
+            info:
+              de: "Das Plakat ruft „Mütter!“: Politik für Frauen hieß oft Familienpolitik."
+              en: "The poster calls “Mothers!”: politics for women often meant family policy."
+          - text:
+              de: Frauen kamen auf Plakaten nicht vor, weil sie noch nicht wählten.
+              en: Women did not appear on posters because they did not vote yet.
+            correct: false
+            info:
+              de: Das Plakat richtet sich ausdrücklich an Frauen, und sie durften wählen.
+              en: The poster addresses women explicitly, and they were allowed to vote.
+          - text:
+              de: Die Partei sprach Frauen als Arbeiterinnen an und forderte höhere Löhne.
+              en: The party addressed women as workers and demanded higher wages.
+            correct: false
+            info:
+              de: Davon steht nichts auf dem Plakat.
+              en: The poster says nothing of that.
+          - text:
+              de: Frauen wurden 1920 schon überall so bezahlt wie Männer.
+              en: Women were already paid the same as men everywhere in 1920.
+            correct: false
+            info:
+              de: Die Löhne waren ungleich.
+              en: Wages were unequal.
+        explanation:
+          de: Ein Plakat zeigt, wen eine Partei erreichen wollte und wie sie die Menschen sah. Es ist Werbung, kein
+            neutraler Bericht.
+          en: A poster shows whom a party wanted to reach and how it saw people. It is advertising, not a neutral report.
+      - type: single-choice
         id: urteil
         text:
           de: Wie ordnest du das Frauenwahlrecht von 1918 ein?
@@ -243,8 +334,8 @@ blocks:
               en: A big step for democracy that did not yet bring equality in daily life.
             correct: true
             info:
-              de: "Beides stimmt: Das Wahlrecht war neu, das Familien- und Berufsrecht blieb ungleich."
-              en: "Both are true: the vote was new, family and job law stayed unequal."
+              de: Das Wahlrecht war neu, das Familien- und Berufsrecht blieb ungleich.
+              en: The vote was new, family and job law stayed unequal.
           - text:
               de: Ein Fortschritt nur auf dem Papier, weil kaum Frauen wählen gingen.
               en: A step on paper only, because hardly any women voted.
@@ -267,5 +358,5 @@ blocks:
               de: Artikel 109 sagte nur „grundsätzlich“; viele Ungleichheiten blieben.
               en: Article 109 only said “in principle”; many inequalities remained.
         explanation:
-          de: Ein Urteil nennt, was neu war und was nicht. Das gilt auch für das Grundgesetz später.
-          en: A judgement names what was new and what was not. That applies to the Basic Law later too.
+          de: Ein Urteil nennt, was neu war und was nicht.
+          en: A judgement names what was new and what was not.

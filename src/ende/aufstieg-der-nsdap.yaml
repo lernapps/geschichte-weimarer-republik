@@ -52,8 +52,8 @@ blocks:
           en: Share of votes in per cent in the Reichstag elections 1928 to 1932. The bars give the value; other small
             parties are missing.
         source:
-          de: Statistik des Deutschen Reichs, Bd. 382 und 434; eigene Darstellung
-          en: Statistik des Deutschen Reichs, vols. 382 and 434; own chart
+          de: Statistik des Deutschen Reichs (Reichstagswahlen 1928 bis 1932); eigene Darstellung
+          en: Statistik des Deutschen Reichs (Reichstag elections 1928 to 1932); own chart
         licence: CC0-1.0
       - type: table
         caption:
@@ -121,9 +121,10 @@ blocks:
           de: NSDAP
           en: NSDAP
         explanation:
-          de: Die Nationalsozialistische Deutsche Arbeiterpartei, geführt von Adolf Hitler. Sie bekämpfte die Demokratie
-            und die Juden.
-          en: The National Socialist German Workers' Party, led by Adolf Hitler. It fought democracy and the Jews.
+          de: Die Nationalsozialistische Deutsche Arbeiterpartei, geführt von Adolf Hitler. Sie hetzte gegen Juden und
+            bekämpfte die Demokratie.
+          en: The National Socialist German Workers' Party, led by Adolf Hitler. It agitated against Jews and fought
+            democracy.
       - type: definition
         term:
           de: SA
@@ -186,7 +187,7 @@ blocks:
               name:
                 de: Börsenkrach
                 en: Stock crash
-              stufe: 4
+              stufe: 3
             - jahr: 1930
               name:
                 de: Brüning
@@ -228,8 +229,10 @@ blocks:
       - type: number
         id: wahl-1930
         text:
-          de: Wie viel Prozent der Stimmen bekam die NSDAP im September 1930? Lies den Wert im Diagramm ab.
-          en: What percentage of the votes did the NSDAP get in September 1930? Read the value from the chart.
+          de: Die NSDAP bekam 1928 nach dem Diagramm 2,6 Prozent der Stimmen und im September 1930 18,3 Prozent. Um
+            das Wievielfache stieg ihr Stimmenanteil? Runde auf eine ganze Zahl.
+          en: According to the chart the NSDAP got 2.6 per cent of the votes in 1928 and 18.3 per cent in September
+            1930. By what factor did its share rise? Round to a whole number.
         material:
           - type: figure
             image:
@@ -249,17 +252,19 @@ blocks:
                 Share of votes in per cent in the Reichstag elections 1928 to 1932. The bars give the value; other small
                 parties are missing.
             source:
-              de: Statistik des Deutschen Reichs, Bd. 382 und 434; eigene Darstellung
-              en: Statistik des Deutschen Reichs, vols. 382 and 434; own chart
+              de: Statistik des Deutschen Reichs (Reichstagswahlen 1928 bis 1932); eigene Darstellung
+              en: Statistik des Deutschen Reichs (Reichstag elections 1928 to 1932); own chart
             licence: CC0-1.0
-        answer: 18.3
-        tolerance: 0.3
-        unit:
-          de: "%"
-          en: "%"
+        answer: 7
+        tolerance: 0.5
+        mistakes:
+          - answer: 15.7
+            message:
+              de: Das ist die Differenz in Prozentpunkten. Gefragt ist das Vielfache, also die Teilung.
+              en: That is the difference in percentage points. The question asks for the multiple, so divide.
         explanation:
-          de: "Im September 1930 waren es 18,3 Prozent: von 2,6 auf 18,3 in nur zwei Jahren."
-          en: "In September 1930 it was 18.3 per cent: from 2.6 to 18.3 in only two years."
+          de: "18,3 geteilt durch 2,6 ist etwa 7: In zwei Jahren siebenmal so viele Stimmenanteile."
+          en: "18.3 divided by 2.6 is about 7: seven times the share in two years."
       - type: single-choice
         id: mehrheit
         text:
@@ -284,8 +289,8 @@ blocks:
                 Share of votes in per cent in the Reichstag elections 1928 to 1932. The bars give the value; other small
                 parties are missing.
             source:
-              de: Statistik des Deutschen Reichs, Bd. 382 und 434; eigene Darstellung
-              en: Statistik des Deutschen Reichs, vols. 382 and 434; own chart
+              de: Statistik des Deutschen Reichs (Reichstagswahlen 1928 bis 1932); eigene Darstellung
+              en: Statistik des Deutschen Reichs (Reichstag elections 1928 to 1932); own chart
             licence: CC0-1.0
         options:
           - text:
@@ -354,19 +359,19 @@ blocks:
               de: Die Protestwahl war ein Grund, kein Beweis für Zustimmung zu allen Zielen.
               en: The protest vote was a reason, not proof of agreement with all aims.
           - text:
-              de: Die Siegermächte bezahlten die NSDAP, damit sie Deutschland schwächte.
-              en: The victorious powers paid the NSDAP to weaken Germany.
+              de: Die Wähler kannten die Ziele der NSDAP nicht, weil sie nichts veröffentlichte.
+              en: Voters did not know the aims of the NSDAP because it published nothing.
             correct: false
             info:
-              de: Dafür gibt es keinen Beleg.
-              en: There is no evidence for that.
+              de: Die Partei warb mit Zeitungen, Plakaten und Reden.
+              en: The party advertised with newspapers, posters and speeches.
           - text:
-              de: Hindenburg ließ die anderen Parteien verbieten.
-              en: Hindenburg had the other parties banned.
+              de: Die Wahlen waren nicht geheim, und die NSDAP kontrollierte die Wahllokale.
+              en: The elections were not secret and the NSDAP controlled the polling stations.
             correct: false
             info:
-              de: Bis 1933 gab es freie Wahlen mit vielen Parteien.
-              en: Until 1933 there were free elections with many parties.
+              de: Bis 1933 waren die Wahlen frei und geheim.
+              en: Until 1933 elections were free and secret.
         explanation:
           de: Aufstieg hat mehrere Gründe, keiner allein erklärt ihn.
           en: The rise has several reasons, none alone explains it.
@@ -390,40 +395,38 @@ blocks:
       - type: single-choice
         id: stufe-1932
         text:
-          de: Wie ernst war die Lage im Jahr 1932? Schätze den offenen Punkt der Fieberkurve.
-          en: How serious was the situation in 1932? Estimate the open point on the fever chart.
+          de: Die Fieberkurve hat fünf Stufen von stabil bis schwere Krise. Wie ernst war die Lage der Republik 1932?
+          en: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation
+            in 1932?
         options:
           - text:
-              de: "schwere Krise: Die Republik hatte keine Mehrheit im Reichstag, sechs Millionen waren arbeitslos, und
-                die Feinde der Demokratie hatten die meisten Stimmen."
-              en:
-                "severe crisis: the republic had no majority in the Reichstag, six million were unemployed and the enemies
-                of democracy had the most votes."
-            correct: true
+              de: "stabil: Die Wahlen waren frei, deshalb war die Demokratie gesichert."
+              en: "stable: the elections were free, so democracy was secure."
+            correct: false
             info:
-              de: Das ist der Höhepunkt vor dem Ende.
-              en: That is the peak before the end.
+              de: Freie Wahlen allein sichern keine Demokratie.
+              en: Free elections alone do not secure democracy.
           - text:
-              de: "große Krise: Die Wirtschaft erholte sich, nur die Politik war schwierig."
-              en: "major crisis: the economy recovered, only politics was difficult."
+              de: "Krise: Die NSDAP war noch eine kleine Partei ohne Einfluss."
+              en: "crisis: the NSDAP was still a small party without influence."
+            correct: false
+            info:
+              de: Sie war mit 37,3 Prozent die stärkste Partei geworden.
+              en: With 37.3 per cent it had become the strongest party.
+          - text:
+              de: "große Krise: Die Wirtschaft erholte sich schon, nur die Politik blieb schwierig."
+              en: "major crisis: the economy was already recovering, only politics stayed difficult."
             correct: false
             info:
               de: Die Arbeitslosigkeit war 1932 am höchsten.
               en: Unemployment was highest in 1932.
           - text:
-              de: "Krise: Die NSDAP war 1932 noch eine kleine Partei."
-              en: "crisis: the NSDAP was still a small party in 1932."
-            correct: false
+              de: "schwere Krise: Über fünf Millionen waren arbeitslos, die Gegner der Republik gewannen viele Stimmen."
+              en: "severe crisis: over five million were unemployed and the enemies of the republic won many votes."
+            correct: true
             info:
-              de: Sie war die stärkste Partei.
-              en: It was the strongest party.
-          - text:
-              de: "stabil: Die Wahlen waren frei, also war die Demokratie sicher."
-              en: "stable: the elections were free, so democracy was safe."
-            correct: false
-            info:
-              de: Freie Wahlen allein sichern keine Demokratie.
-              en: Free elections alone do not secure democracy.
+              de: Nicht und Feinde der Republik kamen zusammen; die Regierung hatte keine Mehrheit.
+              en: Hardship and enemies of the republic came together; the government had no majority.
         explanation:
-          de: Die Kurve erreicht zum zweiten Mal die oberste Stufe.
-          en: The chart reaches the top level for the second time.
+          de: Die Stufe ist ein Urteil; du begründest sie mit dem, was die Seite zeigt.
+          en: The level is a judgement; you give reasons from what the page shows.

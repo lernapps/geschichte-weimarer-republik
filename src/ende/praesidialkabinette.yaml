@@ -17,11 +17,11 @@ blocks:
       - type: text
         text:
           de: |
-            **Leitfrage: Wie konnte die Demokratie ausgehöhlt werden, ohne dass jemand die Verfassung abschaffte?**
+            **Leitfrage: Wie wurde die Demokratie ab 1930 ausgehöhlt?**
 
             Am Ende dieser Seite kannst du erklären, wie die Demokratie ab 1930 mit Präsidialkabinetten und Notverordnungen ausgehöhlt wurde. Du kennst Artikel 48 aus der Verfassung und die Not der Weltwirtschaftskrise.
           en: |
-            **Key question: How could democracy be hollowed out without anyone abolishing the constitution?**
+            **Key question: How was democracy hollowed out from 1930?**
 
             At the end of this page you can explain how democracy was hollowed out from 1930 by presidential cabinets and emergency decrees. You know Article 48 from the constitution and the hardship of the Great Depression.
       - type: vue-component
@@ -107,6 +107,17 @@ blocks:
             In March 1930 the last government with a majority in the Reichstag broke apart. The parties argued about unemployment insurance and found no compromise. Reich President Hindenburg appointed Heinrich Brüning as chancellor. Brüning had no majority. He governed with **emergency decrees** that the Reich President issued under Article 48. Such a government is called a **presidential cabinet**.
 
             In July 1930 the Reichstag cancelled an emergency decree, as Article 48 allowed. Hindenburg then dissolved the Reichstag. In the new election in September 1930 the Nazi Party became the second-strongest party. Brüning's policy of cuts made the hardship worse. In May 1932 Hindenburg dismissed him and appointed Franz von Papen, then in December Kurt von Schleicher. The Reichstag hardly mattered any more.
+      - type: figure
+        image: images/hindenburg-perscheid-1917.jpg
+        alt:
+          de: Schwarzweiß-Porträt Paul von Hindenburgs in Uniform mit Schnurrbart, eine Hand auf einer Karte
+          en: Black and white portrait of Paul von Hindenburg in uniform with a moustache, one hand on a map
+        caption:
+          de: Paul von Hindenburg als Generalfeldmarschall, um 1917. Von 1925 bis 1934 war er Reichspräsident.
+          en: Paul von Hindenburg as field marshal, about 1917. From 1925 to 1934 he was Reich President.
+        source: https://www.mkg-hamburg.de/object/mkg-e00137437
+        author: Nicola Perscheid (1864–1930); Museum für Kunst und Gewerbe Hamburg
+        licence: gemeinfrei
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -179,10 +190,10 @@ blocks:
           en: Laws and emergency decrees (approximate figures)
         rowHeaders: true
         header:
-          - de: Frage
-            en: Question
-          - de: Antwort
-            en: Answer
+          - de: Jahr
+            en: Year
+          - de: Gesetze und Notverordnungen
+            en: Laws and emergency decrees
         rows:
           - - de: "1930"
               en: "1930"
@@ -251,7 +262,7 @@ blocks:
               name:
                 de: Börsenkrach
                 en: Stock crash
-              stufe: 4
+              stufe: 3
           offen:
             jahr: 1930
             name:
@@ -271,8 +282,8 @@ blocks:
               de: "Die Figuren:"
               en: "The figures:"
         nojs:
-          de: Fieberkurve bis 1929 große Krise. Offen ist 1930, Brüning.
-          en: Fever chart up to 1929 major crisis. Open is 1930, Brüning.
+          de: "Fieberkurve: bis 1929 Krise. Offen ist 1930, Brüning."
+          en: "Fever chart: up to 1929 crisis. Open is 1930, Brüning."
       - type: text
         text:
           de: |
@@ -297,15 +308,15 @@ blocks:
         mistakes:
           - answer: 0.08
             message:
-              de: de
-              en: en
+              de: "Du hast die Zahlen vertauscht. Gefragt ist: Notverordnungen durch Gesetze."
+              en: You swapped the numbers. The question asks for emergency decrees divided by laws.
         explanation:
           de: 66 geteilt durch 5 ist 13,2. Die Regierung entschied meist ohne den Reichstag.
           en: 66 divided by 5 is 13.2. The government mostly decided without the Reichstag.
       - type: single-choice
         id: hohl
         text:
-          de: Welcher Satz beschreibt am besten, wie die Demokratie ausgehöhlt wurde?
+          de: Welcher Satz beschreibt am besten, wie die Demokratie ab 1930 ausgehöhlt wurde?
           en: Which sentence best describes how democracy was hollowed out?
         material:
           - *id001
@@ -335,8 +346,8 @@ blocks:
               de: Der Reichstag tagte, wurde aber umgangen.
               en: The Reichstag met but was bypassed.
           - text:
-              de: Das Volk wählte Hindenburg ab, und Brüning wurde Präsident.
-              en: The people voted Hindenburg out and Brüning became president.
+              de: Hindenburg trat zurück, und Brüning wurde Reichspräsident.
+              en: Hindenburg resigned and Brüning became Reich President.
             correct: false
             info:
               de: Brüning war Kanzler und wurde vom Präsidenten ernannt.
@@ -369,45 +380,46 @@ blocks:
               de: Von Dezember 1932 bis Januar 1933
               en: From December 1932 to January 1933
         distractors:
-          - de: Von 1919 bis 1920
-            en: From 1919 to 1920
+          - de: Von 1923 bis 1925
+            en: From 1923 to 1925
         explanation:
           de: "Drei Kanzler in drei Jahren: Keiner hatte eine Mehrheit im Reichstag."
           en: "Three chancellors in three years: none had a majority in the Reichstag."
       - type: single-choice
         id: stufe-1930
         text:
-          de: Wie ernst war die Lage 1930? Schätze den offenen Punkt der Fieberkurve.
-          en: How serious was the situation in 1930? Estimate the open point on the fever chart.
+          de: Die Fieberkurve hat fünf Stufen von stabil bis schwere Krise. Wie ernst war die Lage der Republik 1930?
+          en: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation
+            in 1930?
         options:
           - text:
-              de: "große Krise: Die Wirtschaft litt, und die Regierung regierte schon ohne Mehrheit."
-              en: "major crisis: the economy suffered and the government already governed without a majority."
+              de: "angespannt: Die Parteien stritten, aber die Menschen spürten wenig davon."
+              en: "tense: the parties quarrelled but people hardly felt it."
+            correct: false
+            info:
+              de: Millionen waren arbeitslos, das spürten alle.
+              en: Millions were unemployed; everybody felt that.
+          - text:
+              de: "Krise: Die Regierung hatte eine Mehrheit, und die Wirtschaft erholte sich."
+              en: "crisis: the government had a majority and the economy recovered."
+            correct: false
+            info:
+              de: Die Regierung Brüning hatte keine Mehrheit, und die Wirtschaft sank weiter.
+              en: The Brüning government had no majority, and the economy kept falling.
+          - text:
+              de: "große Krise: Die Not wuchs, und der Kanzler regierte ohne Mehrheit mit Notverordnungen."
+              en: "major crisis: hardship grew and the chancellor governed without a majority with emergency decrees."
             correct: true
             info:
-              de: Die Krise wurde politisch. Die schwerste Stufe kam 1932.
-              en: The crisis became political. The severest level came in 1932.
+              de: Die Krise war politisch geworden; die Verfassung galt aber noch.
+              en: The crisis had become political; yet the constitution still applied.
           - text:
-              de: "stabil: Die Verfassung galt ja weiter, also war alles in Ordnung."
-              en: "stable: the constitution still applied, so everything was in order."
+              de: "schwere Krise: Die Verfassung war abgeschafft, und der Reichstag aufgelöst."
+              en: "severe crisis: the constitution was abolished and the Reichstag dissolved."
             correct: false
             info:
-              de: Die Form stimmte, die Praxis nicht.
-              en: The form was right, the practice was not.
-          - text:
-              de: "angespannt: Nur die Parteien stritten, die Menschen merkten nichts."
-              en: "tense: only the parties quarrelled, people noticed nothing."
-            correct: false
-            info:
-              de: Millionen waren arbeitslos.
-              en: Millions were unemployed.
-          - text:
-              de: "schwere Krise: Die Republik hatte 1930 keine Regierung mehr."
-              en: "severe crisis: the republic had no government any more in 1930."
-            correct: false
-            info:
-              de: Es gab eine Regierung, nur ohne Mehrheit.
-              en: There was a government, just without a majority.
+              de: Die Verfassung blieb bis 1933 in Kraft.
+              en: The constitution remained in force until 1933.
         explanation:
-          de: Die Stufe ist ein Urteil. Du begründest sie mit dem Weg über Artikel 48.
-          en: The level is a judgement. You give reasons from the route through Article 48.
+          de: Die Stufe ist ein Urteil; du begründest sie mit dem, was die Seite zeigt.
+          en: The level is a judgement; you give reasons from what the page shows.

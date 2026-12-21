@@ -19,15 +19,19 @@ blocks:
           de: |
             **Leitfrage: Warum scheiterte die erste deutsche Demokratie?**
 
+            Hinweis: Auf dieser Seite geht es um Propaganda und um den Beginn der Diktatur.
+
             Am Ende dieser Seite kannst du mehrere Ursachen für das Scheitern der Weimarer Republik nennen und gewichten, also sagen, welche am schwersten wog. Du kennst jetzt alle Stationen.
 
-            **Familie Brandt** (erfunden): Am Küchentisch streiten Karl, Martha, Paul und Anna im Januar 1933 darüber, wer schuld ist. Karl meint: die Wirtschaft. Paul meint: die Politiker. Anna meint: die Wähler. Jeder hat einen Teil der Wahrheit.
+            **Familie Brandt** (erfunden): Am Küchentisch streiten Karl, Martha, Paul und Anna im Januar 1933 darüber, wer schuld ist. Karl meint: die Wirtschaft. Paul meint: die Politiker. Anna meint: die Wähler.
           en: |
             **Key question: Why did the first German democracy fail?**
 
+            Note: This page deals with propaganda and the beginning of the dictatorship.
+
             At the end of this page you can name several causes of the failure of the Weimar Republic and weigh them, that is say which weighed most heavily. You now know all the stations.
 
-            **The Brandt family** (invented): At the kitchen table Karl, Martha, Paul and Anna argue in January 1933 about who is to blame. Karl says: the economy. Paul says: the politicians. Anna says: the voters. Each has a part of the truth.
+            **The Brandt family** (invented): At the kitchen table Karl, Martha, Paul and Anna argue in January 1933 about who is to blame. Karl says: the economy. Paul says: the politicians. Anna says: the voters.
   - type: section
     id: ende
     title:
@@ -37,13 +41,80 @@ blocks:
       - type: text
         text:
           de: |
-            Nach den Wahlen von 1932 hatte kein Kanzler eine Mehrheit. Franz von Papen und andere Männer aus der Politik und der Wirtschaft glaubten, sie könnten Hitler lenken. Sie überzeugten Hindenburg. Am 30. Januar 1933 **ernannte** der Reichspräsident Adolf Hitler zum Reichskanzler. Hitler war nicht gewählt worden. In seiner Regierung saßen nur drei Minister der NSDAP.
-
-            Wenige Wochen später begann die Diktatur: Notverordnungen, Verbote und das Ermächtigungsgesetz setzten die Demokratie außer Kraft. Das ist das Thema des nächsten Explainers.
+            Nach den Wahlen von 1932 hatte kein Kanzler eine Mehrheit. Franz von Papen und andere glaubten, sie könnten Hitler lenken, und überzeugten Hindenburg. Am 30. Januar 1933 **ernannte** der Reichspräsident Adolf Hitler zum Reichskanzler. Hitler war nicht gewählt worden. Außer Hitler saßen nur zwei weitere NSDAP-Minister im Kabinett.
           en: |
-            After the elections of 1932 no chancellor had a majority. Franz von Papen and other men from politics and business believed they could steer Hitler. They convinced Hindenburg. On 30 January 1933 the Reich President **appointed** Adolf Hitler as chancellor. Hitler had not been elected. Only three ministers of the NSDAP sat in his government.
-
-            A few weeks later the dictatorship began: emergency decrees, bans and the Enabling Act put democracy out of force. That is the subject of the next explainer.
+            After the elections of 1932 no chancellor had a majority. Franz von Papen and others believed they could steer Hitler and convinced Hindenburg. On 30 January 1933 the Reich President **appointed** Adolf Hitler as chancellor. Hitler had not been elected. Besides Hitler only two more NSDAP ministers sat in the cabinet.
+  - type: section
+    id: plakat
+    title:
+      de: Eine Quelle der Propaganda
+      en: A source of propaganda
+    blocks:
+      - type: text
+        text:
+          de: |
+            Am 27. Februar 1933, vier Wochen nach Hitlers Ernennung, brannte der Reichstag. Die NSDAP nutzte das für ihren Wahlkampf. Das Plakat ist **Propaganda**: Es will überzeugen und täuschen, nicht informieren. Wir zeigen es als Quelle, damit du erkennst, wie sie arbeitete. Achte auf die Wörter und darauf, wen sie zum Feind erklärt.
+          en: |
+            On 27 February 1933, four weeks after Hitler's appointment, the Reichstag burned. The NSDAP used this for its election campaign. The poster is **propaganda**: it wants to persuade and deceive, not inform. We show it as a source so that you can see how propaganda worked. Look at the words and at whom they declare the enemy.
+      - &id001
+        type: figure
+        image: images/nsdap-wahlplakat-hitler-liste-1-1933.jpg
+        alt:
+          de: NSDAP-Wahlplakat von 1933 in Frakturschrift mit einem Hakenkreuz und der Aufschrift „Wählt Hitler Liste
+            1“
+          en: NSDAP election poster of 1933 in Fraktur lettering with a swastika and the words “Wählt Hitler Liste 1”
+            (Vote Hitler list 1)
+        caption:
+          de: "Propaganda: Wahlplakat der NSDAP vom Frühjahr 1933 zur Reichstagswahl am 5. März 1933 („Der Reichstag
+            in Flammen! Von Kommunisten in Brand gesteckt! … Zerstampft den Kommunismus! Zerschmettert die Sozialdemokratie!
+            Wählt Hitler Liste 1“)."
+          en: "Propaganda: election poster of the NSDAP from spring 1933 for the Reichstag election of 5 March 1933
+            (“The Reichstag in flames! Set on fire by communists! … Crush communism! Smash social democracy! Vote Hitler
+            list 1”)."
+        source: http://digital.wlb-stuttgart.de/purl/kxp1899081860
+        author: NSDAP (Verlag nicht ermittelbar)
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Quellenkärtchen: NSDAP-Plakat"
+          en: "Source card: NSDAP poster"
+        rowHeaders: true
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Wahlplakat, Propaganda (Überrest)
+              en: Election poster, propaganda (remains)
+          - - de: Wer?
+              en: Who?
+            - de: Die NSDAP, die seit dem 30. Januar 1933 den Kanzler stellte
+              en: The NSDAP, whose leader had been chancellor since 30 January 1933
+          - - de: Wann?
+              en: When?
+            - de: Frühjahr 1933, vor der Reichstagswahl am 5. März 1933
+              en: Spring 1933, before the Reichstag election of 5 March 1933
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Wähler im ganzen Reich
+              en: For voters all over the Reich
+          - - de: Warum?
+              en: Why?
+            - de:
+                Die Partei wollte Angst vor Kommunisten schüren und die Macht sichern. Die Behauptung, Kommunisten hätten
+                den Reichstag angezündet, war nicht belegt.
+              en: The party wanted to stir up fear of communists and secure power. The claim that communists had set the
+                Reichstag on fire was not proven.
+      - type: definition
+        term:
+          de: Propaganda
+          en: Propaganda
+        explanation:
+          de: Werbung für eine politische Sicht, die Gefühle weckt und oft einseitig oder falsch ist.
+          en: Advertising for a political view that stirs feelings and is often one-sided or false.
   - type: section
     id: kurve
     title:
@@ -99,7 +170,7 @@ blocks:
               name:
                 de: Börsenkrach
                 en: Stock crash
-              stufe: 4
+              stufe: 3
             - jahr: 1930
               name:
                 de: Brüning
@@ -173,6 +244,47 @@ blocks:
       de: Übung
       en: Practice
     blocks:
+      - type: single-choice
+        id: plakat-frage
+        text:
+          de: Was wollte die NSDAP mit diesem Plakat im Wahlkampf 1933 erreichen?
+          en: What did the NSDAP want to achieve with this poster in the campaign of 1933?
+        material:
+          - *id001
+        options:
+          - text:
+              de: Angst vor Kommunisten und Sozialdemokraten schüren, damit mehr Menschen sie wählen.
+              en: Stir up fear of communists and social democrats so that more people vote for it.
+            correct: true
+            info:
+              de: Das Plakat nennt Feinde und fordert, sie zu „zerschmettern“. Es ist Wahlwerbung mit einer Behauptung
+                ohne Beleg.
+              en: The poster names enemies and demands that they be “smashed”. It is election advertising with a claim
+                without proof.
+          - text:
+              de: Die Wähler sachlich über die Ursache des Reichstagsbrands informieren.
+              en: Inform voters objectively about the cause of the Reichstag fire.
+            correct: false
+            info:
+              de: Die Ursache war nicht geklärt; das Plakat behauptet sie nur.
+              en: The cause was not clear; the poster merely claims it.
+          - text:
+              de: Die Demokratie verteidigen und zur Wahl aller Parteien aufrufen.
+              en: Defend democracy and call for votes for all parties.
+            correct: false
+            info:
+              de: Es ruft zur Wahl einer Partei auf und zur Vernichtung anderer.
+              en: It calls for the vote for one party and the destruction of others.
+          - text:
+              de: Die Regierung Hitler an das Ende der Notverordnungen erinnern.
+              en: Remind the Hitler government of the end of emergency decrees.
+            correct: false
+            info:
+              de: Davon steht nichts auf dem Plakat.
+              en: There is nothing about that on the poster.
+        explanation:
+          de: Propaganda ist eine Quelle für die Absicht der Urheber, nicht für die Wahrheit ihrer Behauptungen.
+          en: Propaganda is a source for the aims of its makers, not for the truth of their claims.
       - type: true-false
         id: gewaehlt
         text:
@@ -180,10 +292,10 @@ blocks:
           en: Hitler was elected chancellor in 1933 by the majority of voters.
         answer: false
         explanation:
-          de: Hitler wurde von Hindenburg ernannt. Bei der letzten freien Wahl im November 1932 hatte die NSDAP etwas
-            mehr als ein Drittel der Stimmen bekommen.
+          de: Hitler wurde von Hindenburg ernannt. Bei der letzten freien Wahl im November 1932 hatte die NSDAP knapp
+            ein Drittel der Stimmen bekommen.
           en: Hitler was appointed by Hindenburg. In the last free election in November 1932 the NSDAP got a little
-            more than a third of the votes.
+            less than a third of the votes.
       - type: matching
         id: belege
         text:
@@ -220,12 +332,12 @@ blocks:
       - type: single-choice
         id: einseitig
         text:
-          de: Welche Aussage macht es sich mit der Erklärung zu leicht?
-          en: Which statement makes the explanation too easy?
+          de: Welche Aussage ist zu einseitig?
+          en: Which statement is too one-sided?
         options:
           - text:
-              de: Die Republik scheiterte allein am Versailler Vertrag.
-              en: The republic failed solely because of the Treaty of Versailles.
+              de: Die Republik scheiterte vor allem am Versailler Vertrag, alles andere war Nebensache.
+              en: The republic failed mainly because of the Treaty of Versailles; everything else was minor.
             correct: true
             info:
               de:
@@ -260,40 +372,41 @@ blocks:
       - type: single-choice
         id: stufe-1933
         text:
-          de: Wie ernst war die Lage 1933? Schätze den letzten Punkt der Fieberkurve.
-          en: How serious was the situation in 1933? Estimate the last point on the fever chart.
+          de: Die Fieberkurve hat fünf Stufen von stabil bis schwere Krise. Wie ernst war die Lage der Republik 1933?
+          en: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation
+            in 1933?
         options:
           - text:
-              de: "schwere Krise: Die Demokratie wurde in wenigen Wochen zerstört."
-              en: "severe crisis: democracy was destroyed within a few weeks."
-            correct: true
-            info:
-              de: Die Kurve endet auf der obersten Stufe, weil die Republik endete.
-              en: The chart ends at the top level because the republic ended.
-          - text:
-              de: "große Krise: Die Lage entspannte sich, weil Hindenburg wieder regierte."
-              en: "major crisis: the situation eased because Hindenburg ruled again."
-            correct: false
-            info:
-              de: Mit Hitler als Kanzler begann das Ende der Demokratie.
-              en: With Hitler as chancellor the end of democracy began.
-          - text:
-              de: "stabil: Mit einer Regierung ohne Notverordnungen war die Krise vorbei."
-              en: "stable: with a government without emergency decrees the crisis was over."
+              de: "stabil: Eine Regierung ohne Notverordnungen beendete die Krise."
+              en: "stable: a government without emergency decrees ended the crisis."
             correct: false
             info:
               de: Die Regierung Hitler regierte bald mit Notverordnungen und Gewalt.
               en: The Hitler government soon governed with emergency decrees and violence.
           - text:
-              de: "Krise: Die Republik bestand weiter, nur mit neuem Kanzler."
-              en: "crisis: the republic went on, only with a new chancellor."
+              de: "Krise: Es gab nur einen Kanzlerwechsel wie schon oft zuvor."
+              en: "crisis: there was only a change of chancellor as so often before."
+            correct: false
+            info:
+              de: Diesmal begann die Beseitigung der Demokratie.
+              en: This time the removal of democracy began.
+          - text:
+              de: "große Krise: Hindenburgs Ernennung beruhigte die Lage, die Republik bestand weiter."
+              en: "major crisis: Hindenburg's appointment calmed the situation and the republic went on."
             correct: false
             info:
               de: Die Verfassung wurde ausgehöhlt und die Republik beseitigt.
               en: The constitution was hollowed out and the republic removed.
+          - text:
+              de: "schwere Krise: Die Regierung Hitler begann, die Demokratie in Wochen zu zerstören."
+              en: "severe crisis: the Hitler government began to destroy democracy within weeks."
+            correct: true
+            info:
+              de: Die Kurve endet oben, weil die Republik endete.
+              en: The chart ends at the top because the republic ended.
         explanation:
-          de: Zum Urteil gehört die Begründung, nicht die Stufe allein.
-          en: A judgement includes the reason, not the level alone.
+          de: Die Stufe ist ein Urteil; du begründest sie mit dem, was die Seite zeigt.
+          en: The level is a judgement; you give reasons from what the page shows.
       - type: single-choice
         id: urteil-final
         text:
@@ -314,8 +427,10 @@ blocks:
               en: The republic failed because Germans did not like democracy.
             correct: false
             info:
-              de: Die Mehrheit wählte demokratische Parteien; die Aussage ist zu pauschal.
-              en: The majority voted for democratic parties; the statement is too sweeping.
+              de: Bis 1930 wählte die Mehrheit demokratische Parteien; 1932 hatten die Gegner der Republik zusammen über
+                die Hälfte. Trotzdem ist die Aussage zu pauschal, viele wählten aus Not.
+              en: Until 1930 the majority voted for democratic parties; in 1932 the enemies of the republic together had
+                over half. Still the statement is too sweeping; many voted out of hardship.
           - text:
               de: Die Republik scheiterte, weil Hitler so geschickt war.
               en: The republic failed because Hitler was so clever.
@@ -324,8 +439,8 @@ blocks:
               de: Sie nennt eine Person und lässt Not, Verfassung und Eliten weg.
               en: It names one person and leaves out hardship, constitution and elites.
           - text:
-              de: Die Republik scheiterte, weil sie 1919 im Krieg besiegt worden war.
-              en: The republic failed because it had been born in the defeat of the war in 1919.
+              de: Die Republik scheiterte, weil sie aus der Niederlage im Krieg entstanden war.
+              en: The republic failed because it had come out of defeat in the war.
             correct: false
             info:
               de: Die Niederlage belastete sie, aber sie überlebte die ersten Jahre.
@@ -342,10 +457,6 @@ blocks:
       - type: text
         text:
           de: |
-            Das Grundgesetz von 1949 zog Lehren aus Weimar. **Artikel 1** schützt die Würde des Menschen und steht über allem. Eine Partei braucht in der Regel mindestens fünf Prozent der Stimmen, um in den Bundestag zu kommen. Ein Kanzler kann nur abgewählt werden, wenn der Bundestag zugleich einen Nachfolger wählt. Der Bundespräsident hat viel weniger Macht als der Reichspräsident.
-
-            Frage dich: Welche Regeln schützen eine Demokratie, und was kannst du selbst tun, damit sie hält? Auf der Seite zum Grundgesetz in einem späteren Explainer vergleichst du beide Verfassungen.
+            Das Grundgesetz von 1949 zog Lehren aus Weimar. **Artikel 1** schützt die Würde des Menschen und steht über allem. Nach dem Bundeswahlgesetz braucht eine Partei in der Regel mindestens fünf Prozent der Stimmen, um in den Bundestag zu kommen. Ein Kanzler kann nur abgewählt werden, wenn der Bundestag zugleich einen Nachfolger wählt. Der Bundespräsident hat viel weniger Macht als der Reichspräsident.
           en: |
-            The Basic Law of 1949 drew lessons from Weimar. **Article 1** protects human dignity and stands above everything. A party usually needs at least five per cent of the votes to enter the Bundestag. A chancellor can only be voted out if the Bundestag at the same time elects a successor. The Federal President has much less power than the Reich President.
-
-            Ask yourself: Which rules protect a democracy, and what can you do yourself to keep it? On the page about the Basic Law in a later explainer you compare both constitutions.
+            The Basic Law of 1949 drew lessons from Weimar. **Article 1** protects human dignity and stands above everything. Under the federal election law a party usually needs at least five per cent of the votes to enter the Bundestag. A chancellor can only be voted out if the Bundestag at the same time elects a successor. The Federal President has much less power than the Reich President.
