@@ -35,7 +35,7 @@ blocks:
 
             Du weißt schon: Die deutsche Wirtschaft lebte von Krediten aus den USA. Am Ende dieser Seite kannst du erklären, warum deshalb ab 1929 so viele Menschen in Deutschland ihre Arbeit verloren und in Not gerieten. Diese Weltwirtschaftskrise traf viele Länder.
 
-            Wann geschah das? Der Zeitstrahl zeigt die Jahre der Krise und das Ende der Republik.
+            Finde im Zeitstrahl: Wie viele Jahre liegen zwischen dem Börsenkrach und Hitlers Ernennung zum Reichskanzler?
           en: |
             **Key question: How did a stock market crash in New York lead to hardship and hunger in Germany?**
 
@@ -43,7 +43,7 @@ blocks:
 
             You already know: the German economy lived on loans from the USA. At the end of this page you can explain why so many people in Germany therefore lost their jobs and fell into hardship from 1929. This Great Depression hit many countries.
 
-            When did this happen? The timeline shows the years of the crisis and the end of the republic.
+            Find in the timeline: how many years lie between the stock market crash and Hitler’s appointment as Reich Chancellor?
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -65,12 +65,8 @@ blocks:
                 en: Stock crash
               jahr: 1929
             - name:
-                de: Brüning
-                en: Brüning
-              jahr: 1930
-            - name:
-                de: Hitler Kanzler
-                en: Hitler chancellor
+                de: Hitler Reichskanzler
+                en: Hitler Reich Chancellor
               jahr: 1933
           texte:
             ausschnitt:
@@ -116,8 +112,8 @@ blocks:
               de: "Zeitstrahl: die Jahre 1929 bis 1933 der Weimarer Republik."
               en: "Timeline: the years 1929 to 1933 of the Weimar Republic."
         nojs:
-          de: Zeitstrahl der Neuzeit mit dem Abschnitt 1929 bis 1933.
-          en: Timeline of modern times with the section 1929 to 1933.
+          de: "Zeitstrahl der Neuzeit mit dem Abschnitt 1929 bis 1933. Davor: 1924 Dawes-Plan. Eingetragen: 1929 Börsenkrach, 1933 Hitler Reichskanzler."
+          en: "Timeline of modern times with the section 1929 to 1933. Before: 1924 Dawes Plan. Marked: 1929 stock crash, 1933 Hitler Reich Chancellor."
   - type: section
     id: ablauf
     title:
@@ -131,7 +127,9 @@ blocks:
 
             **Die Firmen.** Ohne dieses Geld konnten deutsche Firmen nicht mehr investieren, und viele gingen pleite. 1932 stellte die Industrie etwa 40 von 100 Waren weniger her als 1929. 1931 kam eine Bankenkrise dazu: Geldgeber zogen Kredite ab, große Firmen gingen pleite, und eine große Bank brach zusammen. Dann holten viele Sparer ihr Geld ab.
 
-            **Die Menschen.** Wer weniger verkaufen konnte, entließ Arbeiter. Die Zahl der **Arbeitslosen** stieg von etwa 1,9 Millionen im Jahr 1929 auf etwa 5,6 Millionen im Jahr 1932 (Jahresdurchschnitt). Das war etwa jeder dritte Arbeiter. Die Arbeitslosenversicherung zahlte einige Monate. Danach gab es eine geringere Krisenunterstützung, am Ende oft nur die Fürsorge, eine sehr kleine Hilfe. Anders als 1923 stiegen die Preise nicht: Preise und Löhne sanken.
+            **Die Menschen.** Wer weniger verkaufen konnte, entließ Arbeiter. Die Zahl der **Arbeitslosen** stieg von etwa 1,9 Millionen im Jahr 1929 auf etwa 5,6 Millionen im Jahr 1932 (Jahresdurchschnitt). Das war etwa jeder dritte Arbeiter. Die Arbeitslosenversicherung zahlte einige Monate. Danach gab es eine geringere Krisenunterstützung, am Ende oft nur die Fürsorge, eine sehr kleine Hilfe. Anders als 1923 stiegen die Preise nicht: Preise und Löhne sanken. Die Parteien der Republik fanden keine schnelle Hilfe. Deshalb trauten ihnen viele nicht mehr und wählten Parteien, die radikale Hilfe versprachen.
+
+            **Rechnen.** Wie viel Mal so groß eine Zahl ist, findest du durch Teilen, nicht durch Abziehen.
 
             **Paul** (Sohn, erfunden) verliert 1931 seine Arbeit in einer Fabrik. Nun steht er stundenlang vor dem Arbeitsamt, weil er dringend wieder Geld verdienen will.
           en: |
@@ -139,7 +137,9 @@ blocks:
 
             **The firms.** Without this money German firms could no longer invest, and many went bankrupt. In 1932 industry made about 40 in 100 goods less than in 1929. In 1931 a banking crisis followed: lenders withdrew loans, large firms went bankrupt and a big bank collapsed. Then many savers took out their money.
 
-            **The people.** Those who could sell less dismissed workers. The number of **unemployed** rose from about 1.9 million in 1929 to about 5.6 million in 1932 (yearly average). That was about one in three workers. Unemployment insurance paid for some months. After that there was a smaller crisis benefit, in the end often only welfare, a very small support. Unlike in 1923, prices did not rise: prices and wages fell.
+            **The people.** Those who could sell less dismissed workers. The number of **unemployed** rose from about 1.9 million in 1929 to about 5.6 million in 1932 (yearly average). That was about one in three workers. Unemployment insurance paid for some months. After that there was a smaller crisis benefit, in the end often only welfare, a very small support. Unlike in 1923, prices did not rise: prices and wages fell. The parties of the republic found no quick help. So many no longer trusted them and voted for parties that promised radical help.
+
+            **Calculating.** You find how many times as large a number is by dividing, not by subtracting.
 
             **Paul** (son, invented) loses his job in a factory in 1931. Now he stands for hours in front of the employment office, because he urgently wants to earn money again.
       - type: definition
@@ -191,10 +191,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: |
-            Wie ernst war die Lage 1929 im Vergleich zu früher? Die Fieberkurve zeigt, wie es der Republik bis 1926 ging. Schätze danach selbst das Jahr 1929.
-          en: |
-            How serious was the situation in 1929 compared with earlier years? The fever chart shows how the republic was doing up to 1926. Then estimate the year 1929 yourself.
+          de: "Neu eingetragen ist 1926: Deutschland kam in den Völkerbund. Wie ernst war die Lage 1929? Schätze in der Übung das Jahr 1929 ein."
+          en: "Newly entered is 1926: Germany joined the League of Nations. How serious was the situation in 1929? Estimate the year 1929 in the practice."
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -253,14 +251,14 @@ blocks:
               de: "Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis sehr große Krise."
               en: "Chart of the situation of the Weimar Republic, five levels from stable to very major crisis."
             offen:
-              de: "Als Nächstes:"
-              en: "Next:"
+              de: "Noch offen:"
+              en: "Still open:"
             figuren:
               de: "Die Figuren:"
               en: "The figures:"
         nojs:
-          de: "Fieberkurve: 1924 angespannt, 1926 stabil. Offen ist 1929, Börsenkrach."
-          en: "Fever chart: 1924 tense, 1926 stable. Open is 1929, stock crash."
+          de: "Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise, 1923 sehr große Krise, 1924 angespannt, 1926 stabil. Offen ist 1929, Börsenkrach."
+          en: "Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis, 1923 very major crisis, 1924 tense, 1926 stable. Open is 1929, stock crash."
   - type: section
     id: uebung
     title:
@@ -301,8 +299,8 @@ blocks:
           en: Which chain explains why the crisis from the USA hit Germany so hard?
         options:
           - text:
-              de: Die Reichsbank druckte wieder Geld, und die Inflation von 1923 kehrte zurück.
-              en: The Reichsbank printed money again, and the inflation of 1923 returned.
+              de: Der Staat druckte wieder Geld, und die Inflation von 1923 kehrte zurück.
+              en: The state printed money again, and the inflation of 1923 returned.
             correct: false
             info:
               de: Die Krise 1929 brachte keine Inflation, sondern sinkende Preise und Arbeitslosigkeit.

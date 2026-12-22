@@ -41,6 +41,17 @@ Jede Seite: Abschnitt `einstieg` (Leitfrage, Ziel, Quelle oder Zeitstrahl), Absc
 - Wahlergebnisse 1928–1932: SVG `src/images/wahlen-1928-1932-de.svg` und `-en.svg` (eigene Darstellung nach der Statistik des Deutschen Reichs; Werte als Balkenbeschriftung, Alternativtext nennt alle Zahlen). Geändert wird jeder Wert in beiden Dateien.
 - Originalbilder (Plakate, Foto, Geldschein) mit Nachweis (`source`, `author`, `licence`); Plakate der NSDAP und KPD nur als eingeordnete Quelle mit Kärtchen. Keine Fotos von Toten oder Gewalt.
 
+## Components
+
+Nur Anzeige, nichts anklickbar. Die Seite der Einführung erklärt, was man sieht; spätere Seiten nennen nur die Aufgabe.
+
+| Name | Einführung | Bedienung | Begriffe | Beschriftungen |
+|---|---|---|---|---|
+| `ZeitstrahlAnzeige` | `republik/novemberrevolution` | lesen; später „Finde im Zeitstrahl …“ | „Zeitstrahl“, „Ausschnitt“ | „Maßstab: große Zeitleiste“, „Eingetragen:“, „Davor schon eingetragen:“; Marken „Verfassung“, „Börsenkrach“, „Hitler Reichskanzler“; nur Marken, die die Seite erklärt oder schon erklärt hat (Kapitelanfang: Überblick) |
+| `SchaubildAnzeige` | `republik/weimarer-verfassung` | lesen; schmal ohne Pfeile, die Sätze tragen sie; später „Suche im Schaubild …“ | „Schaubild“, „Kasten“ | „Schaubild: Weimarer Reichsverfassung 1919“, Legende „Volk“, „Amt oder Anordnung“, „Parlament“, „Staatsoberhaupt“, „Wer darf was? In Sätzen:“ |
+| `VerlaufskurveAnzeige` | `republik/novemberrevolution` | lesen; geschätzt wird in der Übung („Schätze in der Übung das Jahr … ein.“) | „Fieberkurve“, „Stufe“, fünf Stufen „stabil“ bis „sehr große Krise“ | „Fieberkurve der Republik“, „Noch offen:“; `nojs` nennt alle Punkte |
+| Balkendiagramm (SVG) | `ende/aufstieg-der-nsdap` | lesen | „Balkendiagramm“, „Stimmenanteil“ | „Stimmenanteile bei Reichstagswahlen in Prozent“; hell 1928 bis dunkel November 1932 |
+
 ## Sources
 
 Lernlandkarte; Lehrpläne HE, BY, NW; Fachliteratur: Heinrich August Winkler, „Weimar 1918–1933“; Eberhard Kolb, „Die Weimarer Republik“; Ursula Büttner, „Weimar. Die überforderte Republik“. Wortlaut der Verfassung: Reichsgesetzblatt 1919 (gemeinfrei). Wahlzahlen: Statistisches Reichsamt, „Statistik des Deutschen Reichs“. Ausgelassen, was die Forschung strittig sieht, ohne es zu nennen.
@@ -51,4 +62,4 @@ Lernlandkarte; Lehrpläne HE, BY, NW; Fachliteratur: Heinrich August Winkler, �
 
 ## Rules learned from mistakes
 
-Die Regeln zu Quellen und Bildern stehen in den Gemeinsamen Regeln des Epics (Abschnitt „Quellen und Bilder“): Originale statt Nachzeichnungen, Propaganda nur als eingeordnete Quelle, keine Fotos von Toten oder Gewalt. Übungen sind nicht ohne den Seitentext lösbar; falsche Optionen sind gleich lang.
+Die Regeln zu Quellen und Bildern stehen in den Gemeinsamen Regeln des Epics (Abschnitt „Quellen und Bilder“): Originale statt Nachzeichnungen, Propaganda nur als eingeordnete Quelle, keine Fotos von Toten oder Gewalt. Übungen sind nicht ohne den Seitentext lösbar; falsche Optionen sind gleich lang. Eine Übung (auch `mistakes` und Distraktoren) zielt nur auf einen Fehler, den die Seite vorher erklärt hat.

@@ -34,13 +34,13 @@ blocks:
 
             Am Ende dieser Seite kannst du die Krisen des Jahres 1923 beschreiben, zum Beispiel die Ruhrbesetzung und den Hitlerputsch. Du kennst die Inflation und die Feinde der Republik von den Seiten davor.
 
-            Wo liegt das Jahr 1923? Das zeigt der Zeitstrahl.
+            Finde im Zeitstrahl: Was geschah drei Jahre vor dem Krisenjahr?
           en: |
             **Key question: Why was the republic on the edge of collapse in 1923, and what saved it?**
 
             At the end of this page you can describe the crises of 1923, for example the occupation of the Ruhr and the Hitler putsch. You know the inflation and the enemies of the republic from the pages before.
 
-            Where is the year 1923? The timeline shows it.
+            Find in the timeline: what happened three years before the crisis year?
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -60,10 +60,6 @@ blocks:
                 de: Krisenjahr
                 en: Crisis year
               jahr: 1923
-            - name:
-                de: Dawes-Plan
-                en: Dawes Plan
-              jahr: 1924
           texte:
             ur:
               de: Ur­ge­schich­te
@@ -105,13 +101,11 @@ blocks:
               de: Ein Kästchen ist ein Jahrzehnt.
               en: One box is a decade.
             satz:
-              de: "Zeitstrahl: die Jahre 1920 bis 1929."
-              en: "Timeline: the years 1920 to 1929."
+              de: "Zeitstrahl: die Jahre 1920 bis 1929 der Weimarer Republik."
+              en: "Timeline: the years 1920 to 1929 of the Weimar Republic."
         nojs:
-          de: "Zeitstrahl der Neuzeit mit dem Abschnitt 1920 bis 1929. Eingetragen: 1920 Kapp-Putsch, 1923 Krisenjahr,
-            1924 Dawes-Plan."
-          en: "Timeline of modern times with the section 1920 to 1929. Marked: 1920 Kapp putsch, 1923 crisis year, 1924
-            Dawes Plan."
+          de: "Zeitstrahl der Neuzeit mit dem Abschnitt 1920 bis 1929. Eingetragen: 1920 Kapp-Putsch, 1923 Krisenjahr."
+          en: "Timeline of modern times with the section 1920 to 1929. Marked: 1920 Kapp putsch, 1923 crisis year."
   - type: section
     id: ereignisse
     title:
@@ -129,7 +123,7 @@ blocks:
 
             **Aufstände.** Die Kommunisten hofften, dass die Not ihnen Anhänger bringt. Im Oktober scheiterte ihr Aufstand in Hamburg. In Sachsen und Thüringen regierten sie mit. Die Reichsregierung fürchtete auch dort einen Aufstand und schickte die Reichswehr.
 
-            **Hitlerputsch.** Auch Adolf Hitler, der Anführer der Nationalsozialisten, wollte die Empörung nutzen. Am 8. und 9. November 1923 versuchte er, in München die Macht an sich zu reißen und die Regierung zu stürzen. Die Polizei stoppte den Zug seiner Anhänger vor der Feldherrnhalle mit Schüssen. Hitler wurde zu fünf Jahren Festungshaft verurteilt, kam aber nach etwa neun Monaten frei.
+            **Hitlerputsch.** Auch Adolf Hitler, der Anführer der Nationalsozialisten, wollte die Empörung nutzen. Am 8. und 9. November 1923 versuchte er, in München die Macht an sich zu reißen und die Regierung zu stürzen. Reichswehr und Polizei stellten sich gegen den Putsch, und die meisten Menschen machten nicht mit. Die Polizei stoppte den Zug seiner bewaffneten Anhänger vor der Feldherrnhalle mit Schüssen. Hitler wurde zu fünf Jahren Haft verurteilt, kam aber nach etwa neun Monaten frei.
 
             **Rettung.** Die Menschen brauchten wieder Geld, dem sie trauten. Deshalb führte die Regierung im November die Rentenmark ein, abgesichert durch Land und Industrie. Die Inflation endete.
           en: |
@@ -141,7 +135,7 @@ blocks:
 
             **Uprisings.** The communists hoped that hardship would win them followers. In October their uprising in Hamburg failed. In Saxony and Thuringia they were part of the governments. The Reich government feared an uprising there too and sent the Reichswehr.
 
-            **Hitler putsch.** Adolf Hitler, the leader of the National Socialists, also wanted to use the anger. On 8 and 9 November 1923 he tried to seize power in Munich and overthrow the government. The police stopped the march of his followers in front of the Feldherrnhalle with gunfire. Hitler was sentenced to five years in a fortress prison but was released after about nine months.
+            **Hitler putsch.** Adolf Hitler, the leader of the National Socialists, also wanted to use the anger. On 8 and 9 November 1923 he tried to seize power in Munich and overthrow the government. The Reichswehr and the police opposed the putsch, and most people did not join in. The police stopped the march of his armed followers in front of the Feldherrnhalle with gunfire. Hitler was sentenced to five years in prison but was released after about nine months.
 
             **Rescue.** People needed money they could trust again. So in November the government introduced the Rentenmark, secured by land and industry. The inflation ended.
       - type: definition
@@ -168,10 +162,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: |
-            Wie ernst war die Lage der Republik? Die Kurve zeigt 1918 bis 1920. Schätze danach das Jahr 1923.
-          en: |
-            How serious was the republic's situation? The chart shows 1918 to 1920. Then estimate the year 1923.
+          de: "Wie ernst war die Lage 1923? Schätze in der Übung das Jahr 1923 ein."
+          en: "How serious was the situation in 1923? Estimate the year 1923 in the practice."
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -215,8 +207,8 @@ blocks:
               de: "Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis sehr große Krise."
               en: "Chart of the situation of the Weimar Republic, five levels from stable to very major crisis."
             offen:
-              de: "Als Nächstes:"
-              en: "Next:"
+              de: "Noch offen:"
+              en: "Still open:"
             figuren:
               de: "Die Figuren:"
               en: "The figures:"
@@ -276,12 +268,12 @@ blocks:
               de: Nicht die Arbeiter beendeten den Widerstand, sondern die Regierung.
               en: It was not the workers who ended the resistance but the government.
           - text:
-              de: Die Reparationen wurden vom Völkerbund gestrichen.
-              en: The reparations were cancelled by the League of Nations.
+              de: Die Siegermächte hatten die Reparationen gestrichen.
+              en: The victorious powers had cancelled the reparations.
             correct: false
             info:
-              de: Die Reparationen blieben; erst der Dawes-Plan 1924 ordnete sie neu.
-              en: The reparations stayed; only the Dawes Plan of 1924 reorganised them.
+              de: Die Reparationen blieben; erst 1924 wurden sie neu geordnet.
+              en: The reparations stayed; they were only reorganised in 1924.
         explanation:
           de: Der Widerstand zeigt, wie Politik, Geld und Besatzung zusammenhingen.
           en: The resistance shows how politics, money and occupation were linked.

@@ -131,10 +131,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: |
-            Wie ernst war die Lage der Republik? Die Kurve zeigt 1918 bis 1923. Schätze danach 1924, das Jahr des Dawes-Plans.
-          en: |
-            How serious was the republic's situation? The chart shows 1918 to 1923. Then estimate 1924, the year of the Dawes Plan.
+          de: "Wie ernst war die Lage 1924? Schätze in der Übung das Jahr 1924 ein."
+          en: "How serious was the situation in 1924? Estimate the year 1924 in the practice."
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -183,8 +181,8 @@ blocks:
               de: "Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis sehr große Krise."
               en: "Chart of the situation of the Weimar Republic, five levels from stable to very major crisis."
             offen:
-              de: "Als Nächstes:"
-              en: "Next:"
+              de: "Noch offen:"
+              en: "Still open:"
             figuren:
               de: "Die Figuren:"
               en: "The figures:"
@@ -219,11 +217,11 @@ blocks:
               de: Die Aufnahme in den Völkerbund
               en: Admission to the League of Nations
             right:
-              de: Ein Platz am Tisch der Großmächte
-              en: A place at the table of the great powers
+              de: Ein ständiger Sitz im Rat des Völkerbunds
+              en: A permanent seat on the Council of the League
         distractors:
-          - de: Der Young-Plan
-            en: The Young Plan
+          - de: Das Ende aller Reparationen
+            en: The end of all reparations
         explanation:
           de: Alle drei Schritte machten Deutschland wieder zu einem anerkannten Partner.
           en: All three steps made Germany a recognised partner again.

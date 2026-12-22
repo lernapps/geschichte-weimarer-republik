@@ -96,13 +96,13 @@ blocks:
       - type: text
         text:
           de: |
-            **Die Räte entscheiden sich für die Wahl.** Im Dezember 1918 trafen sich die Räte aus ganz Deutschland zum Reichsrätekongress. Die meisten standen der SPD nahe und wollten, dass das ganze Volk entscheidet. Deshalb beschlossen sie mit großer Mehrheit, eine **Nationalversammlung** wählen zu lassen. Ebert wollte das auch, damit bald eine gewählte Regierung für Ordnung sorgen konnte. Die Wahl fand am 19. Januar 1919 statt.
+            **Die Räte entscheiden sich für die Wahl.** Im Dezember 1918 trafen sich die Räte aus ganz Deutschland zum Reichsrätekongress. Die meisten standen der SPD nahe und wollten, dass das ganze Volk entscheidet. Deshalb beschlossen sie mit großer Mehrheit, eine **Nationalversammlung** wählen zu lassen. Ebert wollte das auch, damit bald eine gewählte Regierung für Ordnung sorgen konnte. Die Wahl fand am 19. Januar 1919 statt. Ab Februar tagte die Nationalversammlung in der Stadt Weimar.
 
             **Ein Teil der Linken erhebt sich.** Teile der radikalen Linken, darunter der Spartakusbund, wollten die Macht bei den Räten sehen. Als die Regierung im Januar den linken Berliner Polizeipräsidenten absetzte, kam es zu Protesten und dann zu einem Aufstand.
 
             **Die Regierung greift zu Gewalt.** Die Regierung unter Ebert hatte kaum verlässliche Truppen. Deshalb ließ sie den Aufstand von **Freikorps** niederschlagen. Kurz danach ermordeten Offiziere der Freikorps Karl Liebknecht und Rosa Luxemburg, zwei führende Köpfe des Spartakusbunds.
           en: |
-            **The councils choose an election.** In December 1918 the councils from all over Germany met at the National Congress of Councils. Most of them were close to the SPD and wanted the whole people to decide. So they voted by a large majority to have a **National Assembly** elected. Ebert wanted this too, so that an elected government could soon restore order. The election was held on 19 January 1919.
+            **The councils choose an election.** In December 1918 the councils from all over Germany met at the National Congress of Councils. Most of them were close to the SPD and wanted the whole people to decide. So they voted by a large majority to have a **National Assembly** elected. Ebert wanted this too, so that an elected government could soon restore order. The election was held on 19 January 1919. From February the National Assembly met in the town of Weimar.
 
             **Part of the left rises up.** Parts of the radical left, among them the Spartacus League, wanted power to stay with the councils. When the government dismissed the left-wing police chief of Berlin in January, there were protests and then an uprising.
 
@@ -143,8 +143,8 @@ blocks:
               de: Der Spartakusbund
               en: The Spartacus League
             right:
-              de: Die Macht den Räten geben und die Wirtschaft umbauen
-              en: Give power to the councils and rebuild the economy
+              de: Die Macht bei den Räten lassen
+              en: Leave power with the councils
           - left:
               de: Die Mehrheit im Reichsrätekongress
               en: The majority in the National Congress of Councils

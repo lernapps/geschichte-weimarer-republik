@@ -34,17 +34,17 @@ blocks:
 
             Die Verfassung legt fest, wie ein Staat aufgebaut ist und wer was darf. Am Ende dieser Seite kannst du Stärken und Schwächen der Weimarer Reichsverfassung erklären.
 
-            Du weißt schon: Die Nationalversammlung trat in Weimar zusammen. Weil es in Berlin zu unsicher war, schrieb sie dort 1919 die Verfassung.
+            Du weißt schon: Die Nationalversammlung tagte in Weimar, weil Berlin zu unsicher war.
 
-            Wer wählt wen, und wer kann wem die Macht nehmen? Das zeigt das Schaubild.
+            Wer wählt wen, und wer kann wem die Macht nehmen? Das zeigt das **Schaubild**. Kästen zeigen Gruppen, Ämter und Anordnungen. Pfeile (auf breiten Bildschirmen) und Sätze darunter verbinden sie. „Art.“ heißt Artikel. Anklicken kannst du nichts.
           en: |
             **Key question: How was the first German democracy built, and where were its weaknesses?**
 
             A constitution sets out how a state is built and who may do what. At the end of this page you can explain strengths and weaknesses of the Weimar constitution.
 
-            You already know: the National Assembly met in Weimar. Because Berlin was too unsafe, it wrote the constitution there in 1919.
+            You already know: the National Assembly met in Weimar because Berlin was too unsafe.
 
-            Who elects whom, and who can take power away from whom? The diagram shows it.
+            Who elects whom, and who can take power away from whom? The **diagram** shows it. Boxes show groups, offices and orders. Arrows (on wide screens) and the sentences below connect them. “Art.” means article. There is nothing to click.
       - type: vue-component
         component: SchaubildAnzeige
         props:
@@ -56,23 +56,23 @@ blocks:
             data: verfassung-weimar-verben
           texte:
             amt:
-              de: Amt
-              en: Office
+              de: Amt oder Anordnung
+              en: Office or order
             herrscher:
               de: Staatsoberhaupt
               en: Head of state
             liste:
-              de: "Die Pfeile als Sätze:"
-              en: "The arrows as sentences:"
+              de: "Wer darf was? In Sätzen:"
+              en: "Who may do what? In sentences:"
             satz:
               de: "{von} {verb} {nach}."
               en: "{von} {verb} {nach}."
             titel:
-              de: "Schaubild: Verfassung von Weimar 1919"
-              en: "Diagram: the Weimar constitution of 1919"
+              de: "Schaubild: Weimarer Reichsverfassung 1919"
+              en: "Diagram: the Weimar Constitution of 1919"
             versammlung:
-              de: Versammlung
-              en: Assembly
+              de: Parlament
+              en: Parliament
             volk:
               de: Volk
               en: People
@@ -200,9 +200,9 @@ blocks:
       - type: text
         text:
           de: |
-            Wie ernst war die Lage 1919? Die Fieberkurve zeigt für 1918 eine große Krise. Jetzt ist die Verfassung beschlossen. Schätze unten das Jahr 1919 ein.
+            1918 steht in der Fieberkurve als große Krise. Jetzt ist die Verfassung beschlossen. Aber 1919 gab es noch Aufstände und Not, und der Versailler Vertrag wurde unterzeichnet. Schätze in der Übung das Jahr 1919 ein.
           en: |
-            How serious was the situation in 1919? The fever chart shows a major crisis for 1918. Now the constitution has been passed. Estimate the year 1919 below.
+            The fever chart shows 1918 as a major crisis. Now the constitution has been passed. But in 1919 there were still uprisings and hardship, and the Treaty of Versailles was signed. Estimate the year 1919 in the practice.
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -236,8 +236,8 @@ blocks:
               de: "Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis sehr große Krise."
               en: "Chart of the situation of the Weimar Republic, five levels from stable to very major crisis."
             offen:
-              de: "Als Nächstes:"
-              en: "Next:"
+              de: "Noch offen:"
+              en: "Still open:"
             figuren:
               de: "Die Figuren:"
               en: "The figures:"
@@ -294,12 +294,12 @@ blocks:
               de: "Artikel 53 erlaubte das. Erst der neue Reichskanzler brauchte das Vertrauen des Reichstags (Artikel 54)."
               en: "Article 53 allowed that. Only the new Reich Chancellor needed the confidence of the Reichstag (Article 54)."
           - text:
-              de: Er durfte es nur mit Zustimmung des Reichsrats, der Vertretung der Länder.
-              en: He could only do it with the agreement of the Reichsrat, the representation of the states.
+              de: Er durfte es nur, wenn das Volk vorher darüber abgestimmt hatte.
+              en: He could only do it if the people had voted on it first.
             correct: false
             info:
-              de: Der Reichsrat hatte dabei kein Mitspracherecht.
-              en: The Reichsrat had no say in this.
+              de: Eine Abstimmung des Volkes war dafür nicht nötig.
+              en: No vote of the people was needed for this.
         explanation:
           de: "Der Reichspräsident hatte also viel Macht über die Regierung. Das wurde später wichtig."
           en: "So the Reich President had a lot of power over the government. That became important later."
@@ -328,8 +328,8 @@ blocks:
               de: Reichskanzler
               en: "Reich Chancellor"
         distractors:
-          - de: Reichsgericht
-            en: Supreme court
+          - de: Wahlberechtigte
+            en: Voters
         explanation:
           de: "Das Schaubild zeigt, wer gewählt wird, wer ernennt und wer das Vertrauen braucht."
           en: "The diagram shows who is elected, who appoints and who needs confidence."

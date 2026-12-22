@@ -52,25 +52,29 @@ blocks:
           de: |
             Bei einer **Inflation** steigen die Preise, und das Geld kauft immer weniger.
 
-            **Zu viel Geld.** Im Krieg und danach brauchte der Staat mehr Geld, als er einnahm. Deshalb druckte er neues Papiergeld. Waren gab es aber nicht mehr als vorher.
+            **Zu viel Geld.** Im Krieg und danach brauchte der Staat mehr Geld, als er einnahm. Deshalb druckte er neues Papiergeld. Waren gab es aber nicht mehr als vorher. Dazu kamen die Reparationen, die den Staat zusätzlich belasteten.
 
             **Die Ruhrbesetzung.** 1923 wurde es schlimmer. Frankreich und Belgien wollten die Reparationen erzwingen und besetzten das Ruhrgebiet. Die Regierung wollte sich nicht beugen und rief dazu auf, die Arbeit für die Besatzer zu verweigern. Damit die Menschen trotzdem Lohn bekamen, ließ sie noch mehr Geld drucken.
 
-            **Der Alltag.** Die Preise stiegen von Stunde zu Stunde. Deshalb wurden Löhne täglich ausgezahlt, und die Menschen gaben das Geld sofort aus.
+            **Der Alltag.** Die Preise stiegen von Stunde zu Stunde. Deshalb wurden Löhne täglich ausgezahlt, und die Menschen gaben das Geld sofort aus. Die Löhne stiegen erst nach den Preisen.
 
             **Verlierer und Gewinner.** Sparer und Rentner verloren, weil ihre Mark nichts mehr wert war. Gewinner waren Menschen mit Schulden, denn sie konnten sie mit wertlosem Geld bezahlen. Auch wer Land oder Fabriken besaß, behielt deren Wert.
+
+            Um das Wievielfache ein Preis stieg, findest du so: Teile den neuen Preis durch den alten, ziehe nicht ab.
 
             Wie sah solches Geld aus? Das zeigt der Geldschein.
           en: |
             In an **inflation** prices rise and money buys less and less.
 
-            **Too much money.** During and after the war the state needed more money than it took in. So it printed new paper money. But there were no more goods than before.
+            **Too much money.** During and after the war the state needed more money than it took in. So it printed new paper money. But there were no more goods than before. The reparations were an additional burden on the state.
 
             **The occupation of the Ruhr.** In 1923 things got worse. France and Belgium wanted to force Germany to pay reparations and occupied the Ruhr area. The government did not want to give in and called on people to refuse to work for the occupiers. So that they still got wages, it had even more money printed.
 
-            **Daily life.** Prices rose from hour to hour. So wages were paid daily, and people spent the money at once.
+            **Daily life.** Prices rose from hour to hour. So wages were paid daily, and people spent the money at once. Wages only rose after prices.
 
             **Losers and winners.** Savers and pensioners lost because their marks were worth nothing any more. People with debts won, because they could pay them off with worthless money. Those who owned land or factories also kept their value.
+
+            To find by what factor a price rose, divide the new price by the old one; do not subtract.
 
             What did such money look like? The banknote shows it.
       - type: figure
@@ -181,8 +185,8 @@ blocks:
               en: It stayed worth more because savings books were exempt from inflation.
             correct: false
             info:
-              de: Auch Sparbücher und Kriegsanleihen verloren ihren Wert.
-              en: Savings books and war bonds lost their value too.
+              de: Auch Geld auf dem Sparbuch verlor seinen Wert.
+              en: Money in savings books lost its value too.
         explanation:
           de: Wer Geld auf der Bank hatte, verlor. Wer Sachwerte hatte, behielt sie.
           en: Whoever had money in the bank lost. Whoever held real assets kept them.
@@ -238,8 +242,8 @@ blocks:
         items:
           - de: Der Staat gibt mehr aus, als er einnimmt
             en: The state spends more than it takes in
-          - de: Die Reichsbank druckt mehr Papiergeld
-            en: The Reichsbank prints more paper money
+          - de: Der Staat lässt mehr Papiergeld drucken
+            en: The state has more paper money printed
           - de: Den Waren steht mehr Geld gegenüber
             en: More money chases the same goods
           - de: Die Preise steigen

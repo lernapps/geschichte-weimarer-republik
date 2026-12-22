@@ -35,15 +35,15 @@ blocks:
           de: |
             **Leitfrage: Wie wurde aus dem Kaiserreich in wenigen Tagen eine Republik?**
 
-            Im Kaiserreich herrschte ein Kaiser. In einer Republik gibt es keinen Kaiser oder König. Am Ende dieser Seite kannst du beschreiben, wie es 1918 zu diesem Wechsel kam. Die Ausgangslage kennst du schon: Der Krieg war fast verloren, und die Menschen hungerten.
+            Eine Republik hat keinen Kaiser. Am Ende kannst du beschreiben, wie es 1918 dazu kam. Du weißt schon: Der Krieg war fast verloren, die Menschen hungerten.
 
-            Wann in der Geschichte spielt die Weimarer Republik? Das zeigt der Zeitstrahl.
+            Der **Zeitstrahl** zeigt als dunklen Balken die Zeit, um die es geht, darunter vergrößert. Die Liste erklärt die Nummern. Anklicken kannst du nichts. Finde das Jahr der Revolution.
           en: |
             **Key question: How did the empire become a republic within a few days?**
 
-            In the empire an emperor ruled. A republic has no emperor or king. At the end of this page you can describe how this change happened in 1918. You already know the starting point: the war was almost lost, and people were starving.
+            A republic has no emperor. At the end you can describe how this happened in 1918. You already know: the war was almost lost, and people were starving.
 
-            When in history does the Weimar Republic take place? The timeline shows it.
+            The **timeline** shows the time this is about as a dark bar, enlarged below. The list explains the numbers. There is nothing to click. Find the year of the revolution.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -129,21 +129,25 @@ blocks:
       - type: text
         text:
           de: |
-            **Matrosen verweigern den Befehl.** Ende Oktober 1918 sollte die Kriegsflotte noch einmal auslaufen, obwohl der Krieg verloren war. Die Matrosen wollten nicht in einer sinnlosen Schlacht sterben. Deshalb verweigerten sie in Kiel den Befehl.
+            **Matrosen verweigern den Befehl.** Ende Oktober 1918 sollte die Flotte noch einmal auslaufen. Die Matrosen in Kiel wollten nicht sinnlos sterben und weigerten sich.
 
-            **Der Aufstand breitet sich aus.** Viele Menschen hatten genug von Krieg und Hunger. Deshalb erfasste der Aufstand in wenigen Tagen viele Städte. Arbeiter und Soldaten bildeten **Räte**, die vor Ort die Macht übernahmen.
+            **Der Aufstand breitet sich aus.** Viele hatten genug von Krieg und Hunger. Arbeiter und Soldaten bildeten **Räte**, die vor Ort die Macht übernahmen.
 
-            **Der Kaiser verliert sein Amt.** Am 9. November 1918 gab Reichskanzler Max von Baden die **Abdankung** von Kaiser Wilhelm II. bekannt. So wollte er die Menschen beruhigen. Sein Amt übergab er Friedrich Ebert von der SPD, weil diese Arbeiterpartei noch Vertrauen genoss. Der Kaiser hatte keinen Rückhalt mehr und floh in die Niederlande.
+            **Der Kaiser fällt.** Am 9. November gab Reichskanzler Max von Baden die **Abdankung** von Kaiser Wilhelm II. bekannt, um die Menschen zu beruhigen. Sein Amt übergab er Friedrich Ebert, weil dessen Arbeiterpartei SPD noch Vertrauen genoss. Der Kaiser floh in die Niederlande.
 
-            **Zwei Republiken.** Am selben Nachmittag riefen zwei Politiker zwei verschiedene Republiken aus.
+            **Zwei Republiken.** Am selben Tag riefen zwei Politiker Republiken aus. Philipp Scheidemann (SPD) wollte ein gewähltes Parlament, Karl Liebknecht eine sozialistische Republik der Arbeiter und Soldaten.
+
+            **Kriegsende.** Am 11. November schloss die neue Regierung einen Waffenstillstand.
           en: |
-            **Sailors refuse the order.** At the end of October 1918 the war fleet was to sail out once more, although the war was lost. The sailors did not want to die in a pointless battle. That is why they refused the order in Kiel.
+            **Sailors refuse the order.** At the end of October 1918 the fleet was to sail out once more. The sailors in Kiel did not want to die for nothing and refused.
 
-            **The revolt spreads.** Many people had had enough of war and hunger. So within days the revolt reached many towns. Workers and soldiers formed **councils** that took over power on the spot.
+            **The revolt spreads.** Many had had enough of war and hunger. Workers and soldiers formed **councils** that took over power on the spot.
 
-            **The emperor loses his office.** On 9 November 1918 Reich Chancellor Max von Baden announced the **abdication** of Emperor Wilhelm II. In this way he wanted to calm people down. He handed his office to Friedrich Ebert of the SPD, because people still trusted this workers' party. The emperor had no support left and fled to the Netherlands.
+            **The emperor falls.** On 9 November Reich Chancellor Max von Baden announced the **abdication** of Emperor Wilhelm II to calm people down. He handed his office to Friedrich Ebert, because people still trusted his workers’ party, the SPD. The emperor fled to the Netherlands.
 
-            **Two republics.** The same afternoon two politicians proclaimed two different republics.
+            **Two republics.** The same day two politicians proclaimed republics. Philipp Scheidemann (SPD) wanted an elected parliament, Karl Liebknecht a socialist republic of workers and soldiers.
+
+            **End of the war.** On 11 November the new government agreed an armistice.
       - type: definition
         term:
           de: Waffenstillstand
@@ -214,6 +218,10 @@ blocks:
               en: Why?
             - de: "Die Zeitung berichtete über die Revolution und wollte, dass Ruhe und Ordnung einkehren."
               en: "The paper reported on the revolution and wanted calm and order to return."
+      - type: text
+        text:
+          de: "Wer sich spät erinnert, kann sich irren oder sich gut darstellen."
+          en: "Someone who remembers late can be wrong or show themselves in a good light."
       - &id001
         type: quote
         text:
@@ -333,8 +341,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: "Wie ernst war die Lage der Republik? Das zeigt die **Fieberkurve**, die du über alle Kapitel zeichnest. Sie reicht von „stabil“ bis „sehr große Krise“. Der erste Punkt ist noch offen: das Jahr 1918. Schätze ihn unten ein."
-          en: "How serious was the republic's situation? The **fever chart** shows this, and you draw it over all chapters. It ranges from “stable” to “very major crisis”. The first point is still open: the year 1918. Estimate it below."
+          de: "Die **Fieberkurve** zeigt, wie ernst die Lage war: unten „stabil“, oben „sehr große Krise“. Punkte stehen für Jahre, die Liste erklärt sie. Das Fragezeichen ist offen, seine Höhe sagt nichts. Anklicken kannst du nichts. 1918 schätzt du in der Übung."
+          en: "The **fever chart** shows how serious things were: “stable” at the bottom, “very major crisis” at the top. Points stand for years, and the list explains them. The question mark is open, and its height means nothing. There is nothing to click. You estimate 1918 in the practice."
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -363,8 +371,8 @@ blocks:
               de: "Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis sehr große Krise."
               en: "Chart of the situation of the Weimar Republic, five levels from stable to very major crisis."
             offen:
-              de: "Als Nächstes:"
-              en: "Next:"
+              de: "Noch offen:"
+              en: "Still open:"
             figuren:
               de: "Die Figuren:"
               en: "The figures:"
@@ -490,18 +498,18 @@ blocks:
               en: "tense: the war was over and the situation calmed quickly."
             correct: false
             info:
-              de: "Hunger, Räte und bewaffnete Gruppen blieben. Die Lage beruhigte sich nicht schnell."
-              en: "Hunger, councils and armed groups remained. Things did not calm down quickly."
+              de: "Hunger und der Streit um die Macht blieben. Die Lage beruhigte sich nicht schnell."
+              en: "Hunger and the dispute about power remained. Things did not calm down quickly."
           - text:
-              de: "Krise: Die Regierung stand fest, und die Verwaltung arbeitete wie vorher."
-              en: "crisis: the government stood firm and the administration worked as before."
+              de: "Krise: Die Regierung stand fest, und niemand stritt um die Macht."
+              en: "crisis: the government stood firm and nobody disputed its power."
             correct: false
             info:
               de: "Wer regieren sollte, war umstritten. Das ist mehr als eine einfache Krise."
               en: "Who should govern was disputed. That is more than a simple crisis."
           - text:
-              de: "große Krise: Der Kaiser war weg, die Macht umstritten, viele trugen Waffen."
-              en: "major crisis: the emperor was gone, power was disputed and many carried arms."
+              de: "große Krise: Der Kaiser war weg, die Macht umstritten, viele hungerten."
+              en: "major crisis: the emperor was gone, power was disputed and many were starving."
             correct: true
             info:
               de: "Die Lage war ernst, aber es gab eine Regierung unter Ebert."
@@ -511,8 +519,8 @@ blocks:
               en: "very major crisis: the state had collapsed and nobody governed any more."
             correct: false
             info:
-              de: "Es gab eine Regierung unter Ebert, und die Verwaltung arbeitete weiter."
-              en: "There was a government under Ebert, and the administration kept working."
+              de: "Es gab eine Regierung unter Ebert."
+              en: "There was a government under Ebert."
         explanation:
           de: "Die Stufe ist dein Urteil. Begründe es mit dem, was die Seite zeigt."
           en: "The level is your judgement. Give reasons from what this page shows."

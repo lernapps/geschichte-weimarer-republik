@@ -38,15 +38,15 @@ blocks:
 
             Am Ende kannst du erklären, wie Rechte und Linke die Demokratie bekämpften.
 
-            Der Zeitstrahl zeigt, wann.
+            Finde im Zeitstrahl das Jahr des Kapp-Putschs.
           en: |
             **Key question: Who fought against the Weimar Republic, and with what?**
 
             Note: This page speaks of political murders.
 
-            At the end you can explain how the right and the left fought democracy. You know: many rejected the Treaty of Versailles, and the revolution had divided the country.
+            At the end you can explain how the right and the left fought democracy.
 
-            When did this happen? The timeline shows it.
+            Find the year of the Kapp putsch in the timeline.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -59,8 +59,8 @@ blocks:
               en: Crises
           frueher:
             - name:
-                de: Weimarer Verfassung
-                en: Weimar constitution
+                de: Verfassung
+                en: Constitution
               jahr: 1919
           ereignisse:
             - name:
@@ -71,10 +71,6 @@ blocks:
                 de: Krisenjahr
                 en: Crisis year
               jahr: 1923
-            - name:
-                de: Dawes-Plan
-                en: Dawes Plan
-              jahr: 1924
           texte:
             ur:
               de: Ur­ge­schich­te
@@ -119,10 +115,8 @@ blocks:
               de: "Zeitstrahl: die Jahre 1920 bis 1929 der Weimarer Republik."
               en: "Timeline: the years 1920 to 1929 of the Weimar Republic."
         nojs:
-          de: "Zeitstrahl der Neuzeit mit dem Abschnitt 1920 bis 1929. Eingetragen: 1920 Kapp-Putsch, 1923 Krisenjahr,
-            1924 Dawes-Plan."
-          en: "Timeline of modern times with the section 1920 to 1929. Marked: 1920 Kapp putsch, 1923 crisis year, 1924
-            Dawes Plan."
+          de: "Zeitstrahl der Neuzeit mit dem Abschnitt 1920 bis 1929. Davor: 1919 Verfassung. Eingetragen: 1920 Kapp-Putsch, 1923 Krisenjahr."
+          en: "Timeline of modern times with the section 1920 to 1929. Before: 1919 constitution. Marked: 1920 Kapp putsch, 1923 crisis year."
   - type: section
     id: rechts
     title:
@@ -300,9 +294,8 @@ blocks:
     blocks:
       - type: text
         text:
-          de: |
-            Wie ernst war die Lage 1920? Die Kurve zeigt die Jahre davor.
-          en: "How serious was the situation in 1920? The chart shows the years before."
+          de: "Wie ernst war die Lage 1920?"
+          en: "How serious was the situation in 1920?"
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -341,8 +334,8 @@ blocks:
               de: "Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis sehr große Krise."
               en: "Chart of the situation of the Weimar Republic, five levels from stable to very major crisis."
             offen:
-              de: "Als Nächstes:"
-              en: "Next:"
+              de: "Noch offen:"
+              en: "Still open:"
             figuren:
               de: "Die Figuren:"
               en: "The figures:"
