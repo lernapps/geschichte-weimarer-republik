@@ -388,16 +388,6 @@ blocks:
         options:
           - text:
               de:
-                Scheidemann wollte eine Republik mit einem gewählten Parlament, Liebknecht eine sozialistische Republik
-                der Arbeiter und Soldaten.
-              en: Scheidemann wanted a republic with an elected parliament, Liebknecht a socialist republic of workers
-                and soldiers.
-            correct: true
-            info:
-              de: "Scheidemann sprach von der „deutschen Republik“ und meinte ein gewähltes Parlament. Liebknecht wollte eine „sozialistische Republik“ ohne „Knechte“."
-              en: "Scheidemann spoke of the “German republic” and meant an elected parliament. Liebknecht wanted a “socialist republic” without “servants”."
-          - text:
-              de:
                 Scheidemann wollte den Kaiser durch einen schwächeren Kaiser ersetzen, Liebknecht wollte jede Monarchie
                 abschaffen.
               en: Scheidemann wanted to replace the emperor with a weaker emperor, Liebknecht wanted to abolish every
@@ -413,6 +403,16 @@ blocks:
             info:
               de: "Es war umgekehrt: Scheidemann gehörte zur Regierung unter Ebert. Liebknecht war ihr Gegner."
               en: "It was the other way round: Scheidemann belonged to the government under Ebert. Liebknecht was its opponent."
+          - text:
+              de:
+                Scheidemann wollte eine Republik mit einem gewählten Parlament, Liebknecht eine sozialistische Republik
+                der Arbeiter und Soldaten.
+              en: Scheidemann wanted a republic with an elected parliament, Liebknecht a socialist republic of workers
+                and soldiers.
+            correct: true
+            info:
+              de: "Scheidemann sprach von der „deutschen Republik“ und meinte ein gewähltes Parlament. Liebknecht wollte eine „sozialistische Republik“ ohne „Knechte“."
+              en: "Scheidemann spoke of the “German republic” and meant an elected parliament. Liebknecht wanted a “socialist republic” without “servants”."
           - text:
               de: Beide wollten dieselbe Republik und sprachen nur an zwei verschiedenen Orten in Berlin.
               en: Both wanted the same republic and only spoke at two different places in Berlin.

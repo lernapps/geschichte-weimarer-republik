@@ -322,15 +322,6 @@ blocks:
             licence: CC0-1.0
         options:
           - text:
-              de: Die meisten Wähler, fast zwei von drei, hatten eine andere Partei gewählt, und doch war sie die größte
-                im Reichstag.
-              en: Most voters, almost two out of three, had voted for another party, and yet it was the largest in the
-                Reichstag.
-            correct: true
-            info:
-              de: Stärkste Partei heißt nicht Mehrheit. Die anderen Parteien waren zerstritten.
-              en: Strongest party does not mean majority. The other parties were divided.
-          - text:
               de: Die Mehrheit der Deutschen wollte eine Diktatur unter Hitler.
               en: The majority of Germans wanted a dictatorship under Hitler.
             correct: false
@@ -351,6 +342,15 @@ blocks:
             info:
               de: Der Reichskanzler brauchte Hindenburgs Ernennung. Eine Regierung braucht Unterstützung.
               en: The chancellor needed Hindenburg's appointment. A government needs support.
+          - text:
+              de: Die meisten Wähler, fast zwei von drei, hatten eine andere Partei gewählt, und doch war sie die größte
+                im Reichstag.
+              en: Most voters, almost two out of three, had voted for another party, and yet it was the largest in the
+                Reichstag.
+            correct: true
+            info:
+              de: Stärkste Partei heißt nicht Mehrheit. Die anderen Parteien waren zerstritten.
+              en: Strongest party does not mean majority. The other parties were divided.
         explanation:
           de: "Zahlen sind eine Quelle, aber man muss sie genau lesen: Viele wählten die NSDAP, die Mehrheit nicht."
           en: "Numbers are a source, but you have to read them exactly: many voted for the Nazi Party, the majority did
@@ -361,6 +361,13 @@ blocks:
           de: Welche Gründe trugen zum Aufstieg der NSDAP bei? Wähle alle zutreffenden Aussagen.
           en: "Which reasons helped the rise of the Nazi Party? Choose all that apply."
         options:
+          - text:
+              de: Die Wähler kannten die Ziele der NSDAP nicht, weil sie nichts veröffentlichte.
+              en: "Voters did not know the aims of the Nazi Party because it published nothing."
+            correct: false
+            info:
+              de: Die Partei warb mit Zeitungen, Plakaten und Reden.
+              en: The party advertised with newspapers, posters and speeches.
           - text:
               de: Die Not der Weltwirtschaftskrise machte viele Menschen offen für einfache Versprechen.
               en: The hardship of the Great Depression made many people open to simple promises.
@@ -382,13 +389,6 @@ blocks:
             info:
               de: Protest war ein Grund. Er heißt nicht, dass die Wähler allen Zielen zustimmten.
               en: Protest was a reason. It does not mean that the voters agreed with all aims.
-          - text:
-              de: Die Wähler kannten die Ziele der NSDAP nicht, weil sie nichts veröffentlichte.
-              en: "Voters did not know the aims of the Nazi Party because it published nothing."
-            correct: false
-            info:
-              de: Die Partei warb mit Zeitungen, Plakaten und Reden.
-              en: The party advertised with newspapers, posters and speeches.
           - text:
               de: Die Wahlen waren nicht geheim, und die NSDAP kontrollierte die Wahllokale.
               en: "The elections were not secret and the Nazi Party controlled the polling stations."
@@ -423,6 +423,13 @@ blocks:
           en: "The fever chart has five levels from stable to very major crisis. How serious was the republic's situation in 1932?"
         options:
           - text:
+              de: "sehr große Krise: Über fünf Millionen waren arbeitslos, die Gegner der Republik gewannen viele Stimmen."
+              en: "very major crisis: over five million were unemployed and the enemies of the republic won many votes."
+            correct: true
+            info:
+              de: Not und Feinde der Republik kamen zusammen, und die Regierung hatte keine Mehrheit.
+              en: Hardship and enemies of the republic came together, and the government had no majority.
+          - text:
               de: "stabil: Die Wahlen waren frei, deshalb war die Demokratie gesichert."
               en: "stable: the elections were free, so democracy was secure."
             correct: false
@@ -443,13 +450,6 @@ blocks:
             info:
               de: Die Arbeitslosigkeit war 1932 am höchsten.
               en: Unemployment was highest in 1932.
-          - text:
-              de: "sehr große Krise: Über fünf Millionen waren arbeitslos, die Gegner der Republik gewannen viele Stimmen."
-              en: "very major crisis: over five million were unemployed and the enemies of the republic won many votes."
-            correct: true
-            info:
-              de: Not und Feinde der Republik kamen zusammen, und die Regierung hatte keine Mehrheit.
-              en: Hardship and enemies of the republic came together, and the government had no majority.
         explanation:
           de: Die Stufe ist ein Urteil. Du begründest sie mit dem, was die Seite zeigt.
           en: The level is a judgement. You give reasons from what the page shows.

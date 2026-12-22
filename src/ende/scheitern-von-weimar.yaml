@@ -279,19 +279,19 @@ blocks:
           - *id001
         options:
           - text:
-              de: Angst vor Kommunisten und Sozialdemokraten schüren, damit mehr Menschen sie wählen.
-              en: Stir up fear of communists and social democrats so that more people vote for it.
-            correct: true
-            info:
-              de: Das Plakat nennt Feinde, die man „zerschmettern“ soll, und behauptet etwas ohne Beleg.
-              en: The poster names enemies to be “smashed” and makes a claim without proof.
-          - text:
               de: Die Wähler sachlich über die Ursache des Reichstagsbrands informieren.
               en: Inform voters objectively about the cause of the Reichstag fire.
             correct: false
             info:
               de: Die Ursache war nicht geklärt; das Plakat behauptet sie nur.
               en: The cause was not clear; the poster merely claims it.
+          - text:
+              de: Angst vor Kommunisten und Sozialdemokraten schüren, damit mehr Menschen sie wählen.
+              en: Stir up fear of communists and social democrats so that more people vote for it.
+            correct: true
+            info:
+              de: Das Plakat nennt Feinde, die man „zerschmettern“ soll, und behauptet etwas ohne Beleg.
+              en: The poster names enemies to be “smashed” and makes a claim without proof.
           - text:
               de: Die Demokratie verteidigen und zur Wahl aller Parteien aufrufen.
               en: Defend democracy and call for votes for all parties.
@@ -436,13 +436,6 @@ blocks:
           en: Which answer to the key question is best argued?
         options:
           - text:
-              de: "Mehrere Ursachen wirkten zusammen: die Not der Krise, die Macht des Präsidenten und die Entscheidung mächtiger Männer."
-              en: "Several causes worked together: the hardship of the crisis, the President's power and the decision of powerful men."
-            correct: true
-            info:
-              de: Sie nennt mehrere Ursachen und verbindet sie.
-              en: It names several causes and links them.
-          - text:
               de: Die Deutschen wollten die Demokratie nicht, deshalb wählten sie die Feinde der Republik.
               en: Germans did not want democracy, which is why they voted for the enemies of the republic.
             correct: false
@@ -459,6 +452,13 @@ blocks:
             info:
               de: "Sie nennt eine Person und lässt Not, Verfassung und andere Mächtige weg."
               en: "It names one person and leaves out hardship, constitution and other powerful people."
+          - text:
+              de: "Mehrere Ursachen wirkten zusammen: die Not der Krise, die Macht des Präsidenten und die Entscheidung mächtiger Männer."
+              en: "Several causes worked together: the hardship of the crisis, the President's power and the decision of powerful men."
+            correct: true
+            info:
+              de: Sie nennt mehrere Ursachen und verbindet sie.
+              en: It names several causes and links them.
           - text:
               de: Die Niederlage im Krieg war zu schwer, deshalb konnte die Republik nie richtig überleben.
               en: The defeat in the war was too heavy, so the republic could never really survive.

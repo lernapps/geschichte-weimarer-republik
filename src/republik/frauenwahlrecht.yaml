@@ -185,19 +185,19 @@ blocks:
           - *id001
         options:
           - text:
-              de: Seit einer Entscheidung der neuen Regierung nach der Revolution im November 1918.
-              en: Since a decision of the new government after the revolution in November 1918.
-            correct: true
-            info:
-              de: "Die Regierung Ebert verkündete es am 12. November 1918."
-              en: "Ebert's government announced it on 12 November 1918."
-          - text:
               de: Seit der Verfassung vom August 1919, davor galt das Wahlrecht nur für Männer.
               en: Since the constitution of August 1919, before that only men could vote.
             correct: false
             info:
               de: "Frauen wählten schon vor der Verfassung, im Januar 1919."
               en: "Women voted before the constitution, in January 1919."
+          - text:
+              de: Seit einer Entscheidung der neuen Regierung nach der Revolution im November 1918.
+              en: Since a decision of the new government after the revolution in November 1918.
+            correct: true
+            info:
+              de: "Die Regierung Ebert verkündete es am 12. November 1918."
+              en: "Ebert's government announced it on 12 November 1918."
           - text:
               de: Seit der Gründung des Kaiserreichs 1871, aber ihre Stimmen zählten weniger.
               en: Since the founding of the empire in 1871, but their votes counted less.
@@ -240,12 +240,26 @@ blocks:
           en: What remained unequal for women even after 1919? Choose all that apply.
         options:
           - text:
+              de: Frauen durften zwar wählen, aber nicht in Parteien mitarbeiten.
+              en: Women could vote but were not allowed to work in parties.
+            correct: false
+            info:
+              de: "Viele Frauen kandidierten für Parteien."
+              en: "Many women stood for parties."
+          - text:
               de: "In der Ehe hatte oft der Ehemann das letzte Wort."
               en: "In a marriage the husband often had the last word."
             correct: true
             info:
               de: "Das Bürgerliche Gesetzbuch galt weiter."
               en: "The Civil Code stayed in force."
+          - text:
+              de: Frauen durften nicht mehr als Lehrerinnen arbeiten.
+              en: Women were no longer allowed to work as teachers.
+            correct: false
+            info:
+              de: "Benachteiligt wurden vor allem verheiratete Lehrerinnen."
+              en: "Mainly married teachers were disadvantaged."
           - text:
               de: Beamtinnen mussten oft kündigen, wenn sie heirateten.
               en: Women civil servants often had to resign when they married.
@@ -260,20 +274,6 @@ blocks:
             info:
               de: "Frauen bekamen oft eigene, niedrigere Löhne."
               en: "There were separate women's wages."
-          - text:
-              de: Frauen durften zwar wählen, aber nicht in Parteien mitarbeiten.
-              en: Women could vote but were not allowed to work in parties.
-            correct: false
-            info:
-              de: "Viele Frauen kandidierten für Parteien."
-              en: "Many women stood for parties."
-          - text:
-              de: Frauen durften nicht mehr als Lehrerinnen arbeiten.
-              en: Women were no longer allowed to work as teachers.
-            correct: false
-            info:
-              de: "Benachteiligt wurden vor allem verheiratete Lehrerinnen."
-              en: "Mainly married teachers were disadvantaged."
         explanation:
           de: "Wählen dürfen heißt noch nicht gleichberechtigt sein."
           en: "Being able to vote is not yet equality."
@@ -305,19 +305,19 @@ blocks:
           - *id002
         options:
           - text:
-              de: Frauen wurden als Wählerinnen umworben, aber vor allem in der Rolle als Mütter angesprochen.
-              en: Women were courted as voters, but were mainly addressed in their role as mothers.
-            correct: true
-            info:
-              de: "Es ruft „Mütter!“: Politik für Frauen hieß oft Familienpolitik."
-              en: "It calls “Mothers!”: politics for women often meant family policy."
-          - text:
               de: Frauen kamen auf Plakaten nicht vor, weil sie noch nicht wählten.
               en: Women did not appear on posters because they did not vote yet.
             correct: false
             info:
               de: "Das Plakat richtet sich an Wählerinnen."
               en: "The poster addresses women voters."
+          - text:
+              de: Frauen wurden als Wählerinnen umworben, aber vor allem in der Rolle als Mütter angesprochen.
+              en: Women were courted as voters, but were mainly addressed in their role as mothers.
+            correct: true
+            info:
+              de: "Es ruft „Mütter!“: Politik für Frauen hieß oft Familienpolitik."
+              en: "It calls “Mothers!”: politics for women often meant family policy."
           - text:
               de: Die Partei sprach Frauen als Arbeiterinnen an und forderte höhere Löhne.
               en: The party addressed women as workers and demanded higher wages.
@@ -342,19 +342,19 @@ blocks:
           en: How do you rate women's suffrage of 1918?
         options:
           - text:
-              de: Ein großer Fortschritt der Demokratie, der zugleich Gleichstellung im Alltag noch nicht brachte.
-              en: A big step for democracy that did not yet bring equality in daily life.
-            correct: true
-            info:
-              de: "Wählen war neu, in Familie und Beruf blieb vieles ungleich."
-              en: "The vote was new, much stayed unequal at home and work."
-          - text:
               de: Ein Fortschritt nur auf dem Papier, weil kaum Frauen wählen gingen.
               en: A step on paper only, because hardly any women voted.
             correct: false
             info:
               de: "Etwa 82 von 100 Frauen wählten."
               en: "About 82 out of 100 women voted."
+          - text:
+              de: Ein großer Fortschritt der Demokratie, der zugleich Gleichstellung im Alltag noch nicht brachte.
+              en: A big step for democracy that did not yet bring equality in daily life.
+            correct: true
+            info:
+              de: "Wählen war neu, in Familie und Beruf blieb vieles ungleich."
+              en: "The vote was new, much stayed unequal at home and work."
           - text:
               de: Kein Fortschritt, da Frauen schon im Kaiserreich wählen durften.
               en: No progress, since women could already vote in the empire.

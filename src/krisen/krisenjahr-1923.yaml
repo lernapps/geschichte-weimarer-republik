@@ -292,13 +292,6 @@ blocks:
           en: Why did Hitler's putsch in Munich fail?
         options:
           - text:
-              de: Polizei und Reichswehr stellten sich gegen die Putschisten, und die Bevölkerung schloss sich nicht an.
-              en: Police and Reichswehr turned against the putschists and the population did not join in.
-            correct: true
-            info:
-              de: Trotz der Krise hatte die Republik 1923 noch genug Schutz.
-              en: Despite the crisis the republic still had enough protection in 1923.
-          - text:
               de: Die Reichswehr half den Putschisten zuerst, wandte sich aber nach dem ersten Schuss ab.
               en: The Reichswehr first helped the putschists but turned away after the first shot.
             correct: false
@@ -312,6 +305,13 @@ blocks:
             info:
               de: Sie waren bewaffnet; mehrere Menschen starben.
               en: They were armed; several people died.
+          - text:
+              de: Polizei und Reichswehr stellten sich gegen die Putschisten, und die Bevölkerung schloss sich nicht an.
+              en: Police and Reichswehr turned against the putschists and the population did not join in.
+            correct: true
+            info:
+              de: Trotz der Krise hatte die Republik 1923 noch genug Schutz.
+              en: Despite the crisis the republic still had enough protection in 1923.
           - text:
               de: Die Siegermächte besetzten München, weil sie einen neuen Krieg fürchteten.
               en: The victors occupied Munich because they feared a new war.

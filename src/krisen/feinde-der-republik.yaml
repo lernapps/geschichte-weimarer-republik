@@ -434,13 +434,6 @@ blocks:
           en: In March 1920 Freikorps occupied Berlin and the government fled (Kapp putsch). How was the putsch ended?
         options:
           - text:
-              de: Durch einen Generalstreik von Gewerkschaften und Arbeitern.
-              en: By a general strike of trade unions and workers.
-            correct: true
-            info:
-              de: Ohne Verkehr, Strom und Verwaltung konnten die Putschisten nicht regieren.
-              en: Without transport, electricity and administration the putschists could not govern.
-          - text:
               de: Die Reichswehr schlug ihn mit Waffengewalt nieder.
               en: The Reichswehr put it down by force of arms.
             correct: false
@@ -461,6 +454,13 @@ blocks:
             info:
               de: Es gab keine Wahl, sondern einen Putsch.
               en: There was no election but a putsch.
+          - text:
+              de: Durch einen Generalstreik von Gewerkschaften und Arbeitern.
+              en: By a general strike of trade unions and workers.
+            correct: true
+            info:
+              de: Ohne Verkehr, Strom und Verwaltung konnten die Putschisten nicht regieren.
+              en: Without transport, electricity and administration the putschists could not govern.
         explanation:
           de: Ohne die Arbeiter hätte die Republik das Jahr 1920 vielleicht nicht überstanden. Die Reichswehr schützte
             sie nicht.

@@ -193,6 +193,13 @@ blocks:
           en: What caused the inflation of 1923? Choose all that apply.
         options:
           - text:
+              de: Die Arbeiter forderten und erhielten viel zu hohe Löhne und zerstörten so die Wirtschaft.
+              en: Workers demanded and received far too high wages and so destroyed the economy.
+            correct: false
+            info:
+              de: Die Löhne stiegen erst nach den Preisen.
+              en: Wages only rose after prices.
+          - text:
               de: Der Staat finanzierte den Krieg und danach seine Ausgaben mit gedrucktem Geld.
               en: The state paid for the war and later its spending with printed money.
             correct: true
@@ -213,13 +220,6 @@ blocks:
             info:
               de: Reparationen waren eine Last, aber nicht die einzige Ursache.
               en: Reparations were a burden but not the only cause.
-          - text:
-              de: Die Arbeiter forderten und erhielten viel zu hohe Löhne und zerstörten so die Wirtschaft.
-              en: Workers demanded and received far too high wages and so destroyed the economy.
-            correct: false
-            info:
-              de: Die Löhne stiegen erst nach den Preisen.
-              en: Wages only rose after prices.
           - text:
               de: Die Reparationen allein waren die Ursache, alles andere spielte keine Rolle.
               en: The reparations alone were the cause, nothing else played a role.

@@ -301,6 +301,13 @@ blocks:
           en: Which chain explains why the crisis from the USA hit Germany so hard?
         options:
           - text:
+              de: Die Reichsbank druckte wieder Geld, und die Inflation von 1923 kehrte zurück.
+              en: The Reichsbank printed money again, and the inflation of 1923 returned.
+            correct: false
+            info:
+              de: Die Krise 1929 brachte keine Inflation, sondern sinkende Preise und Arbeitslosigkeit.
+              en: The crisis of 1929 brought no inflation but falling prices and unemployment.
+          - text:
               de: Amerikanische Banken riefen kurzfristige Kredite zurück, deutsche Firmen verloren Geld, und Arbeiter
                 wurden entlassen.
               en: American banks called in short-term loans, German firms lost money and workers were laid off.
@@ -308,13 +315,6 @@ blocks:
             info:
               de: Der Dawes-Plan hatte den Zufluss dieser Kredite ermöglicht.
               en: The Dawes Plan had made the flow of these loans possible.
-          - text:
-              de: Die Reichsbank druckte wieder Geld, und die Inflation von 1923 kehrte zurück.
-              en: The Reichsbank printed money again, and the inflation of 1923 returned.
-            correct: false
-            info:
-              de: Die Krise 1929 brachte keine Inflation, sondern sinkende Preise und Arbeitslosigkeit.
-              en: The crisis of 1929 brought no inflation but falling prices and unemployment.
           - text:
               de: Die Siegermächte erhöhten die Reparationen, bis Betriebe schließen mussten.
               en: The victorious powers raised the reparations until firms had to close.
@@ -339,15 +339,6 @@ blocks:
           en: Which result of the hardship was later most important for politics?
         options:
           - text:
-              de: Viele Menschen trauten den Parteien der Republik nicht mehr und wählten Parteien, die radikale Hilfe
-                versprachen.
-              en: Many people no longer trusted the parties of the republic and voted for parties that promised radical
-                help.
-            correct: true
-            info:
-              de: Wer in Not ist und Angst hat, hört eher auf einfache Versprechen.
-              en: People in hardship and fear listen more readily to simple promises.
-          - text:
               de: Die Menschen zogen in großer Zahl auf das Land und wählten dort gar nicht mehr.
               en: People moved to the country in large numbers and did not vote there at all.
             correct: false
@@ -361,6 +352,15 @@ blocks:
             info:
               de: Gerade das gelang nicht, wie du auf der nächsten Seite siehst.
               en: That was exactly what did not work, as you see on the next page.
+          - text:
+              de: Viele Menschen trauten den Parteien der Republik nicht mehr und wählten Parteien, die radikale Hilfe
+                versprachen.
+              en: Many people no longer trusted the parties of the republic and voted for parties that promised radical
+                help.
+            correct: true
+            info:
+              de: Wer in Not ist und Angst hat, hört eher auf einfache Versprechen.
+              en: People in hardship and fear listen more readily to simple promises.
           - text:
               de: Der Kaiser wurde zurückgeholt, weil die Menschen sich die alte Zeit wünschten.
               en: The emperor was brought back because people wished for the old days.
@@ -392,19 +392,19 @@ blocks:
               de: Die Folgen kamen über die Kredite schnell nach Deutschland.
               en: The effects came to Germany quickly through the loans.
           - text:
-              de: "Krise: Der Börsenkrach löste den Kreditabzug und erste Entlassungen aus."
-              en: "crisis: the stock crash set off the withdrawal of loans and first layoffs."
-            correct: true
-            info:
-              de: Der Absturz begann; im Jahresschnitt waren es noch etwa 1,9 Millionen Arbeitslose.
-              en: The fall began; on a yearly average it was still about 1.9 million unemployed.
-          - text:
               de: "große Krise: Millionen waren arbeitslos, und die Regierung hatte keine Mehrheit."
               en: "major crisis: millions were unemployed and the government had no majority."
             correct: false
             info:
               de: Das trifft eher auf 1930 und danach zu, 1929 begann es erst.
               en: That fits 1930 and later better; in 1929 it was only beginning.
+          - text:
+              de: "Krise: Der Börsenkrach löste den Kreditabzug und erste Entlassungen aus."
+              en: "crisis: the stock crash set off the withdrawal of loans and first layoffs."
+            correct: true
+            info:
+              de: Der Absturz begann; im Jahresschnitt waren es noch etwa 1,9 Millionen Arbeitslose.
+              en: The fall began; on a yearly average it was still about 1.9 million unemployed.
         explanation:
           de: Die Stufe ist ein Urteil. Du begründest sie mit dem, was die Seite zeigt.
           en: The level is a judgement. You give reasons from what the page shows.

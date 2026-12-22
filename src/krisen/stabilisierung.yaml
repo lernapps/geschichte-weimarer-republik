@@ -234,19 +234,19 @@ blocks:
           en: "The fever chart has five levels from stable to very major crisis. How serious was the republic's situation in 1924?"
         options:
           - text:
-              de: "stabil: Die neue Währung und der Dawes-Plan lösten alle Probleme."
-              en: "stable: the new currency and the Dawes Plan solved all problems."
-            correct: false
-            info:
-              de: Die Wirtschaft hing von fremden Krediten ab, das war unsicher.
-              en: The economy depended on foreign loans, which was unsafe.
-          - text:
               de: "angespannt: Die Währung hielt, aber die Wirtschaft hing an fremden Krediten."
               en: "tense: the currency held, but the economy hung on foreign loans."
             correct: true
             info:
               de: Es ging aufwärts, doch die Grundlage war unsicher.
               en: Things were looking up, but the foundation was unsafe.
+          - text:
+              de: "stabil: Die neue Währung und der Dawes-Plan lösten alle Probleme."
+              en: "stable: the new currency and the Dawes Plan solved all problems."
+            correct: false
+            info:
+              de: Die Wirtschaft hing von fremden Krediten ab, das war unsicher.
+              en: The economy depended on foreign loans, which was unsafe.
           - text:
               de: "Krise: Die Inflation ging weiter, und die Reparationen stiegen noch."
               en: "crisis: the inflation went on and the reparations rose even more."
@@ -271,13 +271,6 @@ blocks:
           en: "A classmate says: “From 1924 on the republic was saved.” What speaks against it?"
         options:
           - text:
-              de: Die Wirtschaft lebte von kurzfristigen Krediten aus dem Ausland, und viele Gegner der Republik blieben.
-              en: The economy lived on short-term foreign loans, and many enemies of the republic remained.
-            correct: true
-            info:
-              de: Beides wurde in der Weltwirtschaftskrise gefährlich.
-              en: Both became dangerous in the Great Depression.
-          - text:
               de: Die Reparationen stiegen wieder stark an, und die Inflation kehrte 1925 zurück.
               en: Reparations rose strongly again, and inflation returned in 1925.
             correct: false
@@ -298,6 +291,13 @@ blocks:
             info:
               de: Er gewann knapp; viele Wähler anderer Parteien stützten die Republik weiter.
               en: He won narrowly; many voters of other parties still backed the republic.
+          - text:
+              de: Die Wirtschaft lebte von kurzfristigen Krediten aus dem Ausland, und viele Gegner der Republik blieben.
+              en: The economy lived on short-term foreign loans, and many enemies of the republic remained.
+            correct: true
+            info:
+              de: Beides wurde in der Weltwirtschaftskrise gefährlich.
+              en: Both became dangerous in the Great Depression.
         explanation:
           de: Ruhe kann täuschen. Warum, siehst du im nächsten Kapitel.
           en: Calm can deceive. The next chapter shows why.

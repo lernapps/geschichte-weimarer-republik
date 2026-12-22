@@ -361,16 +361,6 @@ blocks:
           - *id001
         options:
           - text:
-              de: Die Verfassung galt weiter, aber Kanzler regierten mit Notverordnungen des Präsidenten statt mit dem
-                Reichstag.
-              en:
-                The constitution still applied, but chancellors governed with the President's emergency decrees instead
-                of the Reichstag.
-            correct: true
-            info:
-              de: "Genau das heißt „ausgehöhlt“: Die Form blieb, aber das Parlament hatte kaum noch etwas zu sagen."
-              en: "That is what “hollowed out” means: the form remained, but parliament had little say any more."
-          - text:
               de: Die Verfassung wurde 1930 offiziell abgeschafft, und der Reichstag aufgelöst.
               en: The constitution was officially abolished in 1930 and the Reichstag dissolved for good.
             correct: false
@@ -384,6 +374,16 @@ blocks:
             info:
               de: Der Reichstag tagte, wurde aber umgangen.
               en: The Reichstag met but was bypassed.
+          - text:
+              de: Die Verfassung galt weiter, aber Kanzler regierten mit Notverordnungen des Präsidenten statt mit dem
+                Reichstag.
+              en:
+                The constitution still applied, but chancellors governed with the President's emergency decrees instead
+                of the Reichstag.
+            correct: true
+            info:
+              de: "Genau das heißt „ausgehöhlt“: Die Form blieb, aber das Parlament hatte kaum noch etwas zu sagen."
+              en: "That is what “hollowed out” means: the form remained, but parliament had little say any more."
           - text:
               de: Hindenburg trat zurück, und Brüning wurde Reichspräsident.
               en: Hindenburg resigned and Brüning became Reich President.
@@ -438,19 +438,19 @@ blocks:
               de: Millionen waren arbeitslos, das spürten alle.
               en: Millions were unemployed; everybody felt that.
           - text:
-              de: "Krise: Die Regierung hatte eine Mehrheit, und die Wirtschaft erholte sich."
-              en: "crisis: the government had a majority and the economy recovered."
-            correct: false
-            info:
-              de: Die Regierung Brüning hatte keine Mehrheit, und die Wirtschaft sank weiter.
-              en: The Brüning government had no majority, and the economy kept falling.
-          - text:
               de: "große Krise: Die Not wuchs, und der Kanzler regierte ohne Mehrheit mit Notverordnungen."
               en: "major crisis: hardship grew and the chancellor governed without a majority with emergency decrees."
             correct: true
             info:
               de: Die Krise erfasste nun auch die Politik. Die Verfassung galt aber noch.
               en: The crisis now reached politics too. But the constitution still applied.
+          - text:
+              de: "Krise: Die Regierung hatte eine Mehrheit, und die Wirtschaft erholte sich."
+              en: "crisis: the government had a majority and the economy recovered."
+            correct: false
+            info:
+              de: Die Regierung Brüning hatte keine Mehrheit, und die Wirtschaft sank weiter.
+              en: The Brüning government had no majority, and the economy kept falling.
           - text:
               de: "sehr große Krise: Die Verfassung war abgeschafft, und der Reichstag aufgelöst."
               en: "very major crisis: the constitution was abolished and the Reichstag dissolved."

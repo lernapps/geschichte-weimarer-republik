@@ -205,13 +205,6 @@ blocks:
             the two show?"
         options:
           - text:
-              de: Auch Menschen, die den Kaiser ablehnten, waren sich nicht einig, wie die neue Ordnung aussehen sollte.
-              en: Even people who rejected the emperor did not agree how the new order should look.
-            correct: true
-            info:
-              de: "Beim Streit ging es nicht um den Kaiser, sondern darum, wer künftig entscheidet."
-              en: "The dispute was not about the emperor, but about who would decide from now on."
-          - text:
               de: Karl und Paul stritten, weil sie unterschiedliche Parteien im Kaiserreich gewählt hatten.
               en: Karl and Paul argued because they had voted for different parties in the empire.
             correct: false
@@ -232,6 +225,13 @@ blocks:
             info:
               de: "Die Brandts sind erfunden. Sie zeigen nur zwei Sichten, die es damals gab."
               en: "The Brandts are invented. They only show two views that existed at the time."
+          - text:
+              de: Auch Menschen, die den Kaiser ablehnten, waren sich nicht einig, wie die neue Ordnung aussehen sollte.
+              en: Even people who rejected the emperor did not agree how the new order should look.
+            correct: true
+            info:
+              de: "Beim Streit ging es nicht um den Kaiser, sondern darum, wer künftig entscheidet."
+              en: "The dispute was not about the emperor, but about who would decide from now on."
         explanation:
           de: "Erfundene Figuren zeigen Sichten, beweisen aber nichts. Belege liefern nur Quellen."
           en: "Invented figures show views but prove nothing. Only sources provide evidence."
