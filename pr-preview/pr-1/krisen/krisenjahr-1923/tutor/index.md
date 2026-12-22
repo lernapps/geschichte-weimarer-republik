@@ -113,9 +113,9 @@ Interaktiv: Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise. Offen
 - Aufgabe: Warum scheiterte Hitlers Putsch in München?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Polizei und Reichswehr stellten sich gegen die Putschisten, und die Bevölkerung schloss sich nicht an. – Trotz der Krise hatte die Republik 1923 noch genug Schutz.
   - ✗ Die Reichswehr half den Putschisten zuerst, wandte sich aber nach dem ersten Schuss ab. – Die Reichswehr und die bayerische Polizei stellten sich von Anfang an gegen den Putsch.
   - ✗ Die Putschisten hatten keine Waffen, deshalb konnte die Polizei sie leicht auflösen. – Sie waren bewaffnet; mehrere Menschen starben.
+  - ✓ Polizei und Reichswehr stellten sich gegen die Putschisten, und die Bevölkerung schloss sich nicht an. – Trotz der Krise hatte die Republik 1923 noch genug Schutz.
   - ✗ Die Siegermächte besetzten München, weil sie einen neuen Krieg fürchteten. – Das war ein Konflikt unter Deutschen.
 - Lösung: Polizei und Reichswehr stellten sich gegen die Putschisten, und die Bevölkerung schloss sich nicht an.
 - Erklärung: Der Putsch scheiterte, aber das milde Urteil zeigt, wie nachsichtig viele Gerichte gegenüber rechten Tätern waren.

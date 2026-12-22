@@ -115,10 +115,10 @@ Who decides in a council system and who in a parliament?:
 - Task: Karl says: “We elect a parliament.” Paul says: “All power to the councils!” What does the argument of the two show?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Even people who rejected the emperor did not agree how the new order should look. – The dispute was not about the emperor, but about who would decide from now on.
   - ✗ Karl and Paul argued because they had voted for different parties in the empire. – The point was the order after 1918, not whom the two had voted for before.
   - ✗ The revolution was only a dispute about the emperor; everybody agreed on the order afterwards. – That was exactly the dispute: what should the order after the emperor look like?
   - ✗ The family speaks for all Germans, and Paul represents the majority of Berliners. – The Brandts are invented. They only show two views that existed at the time.
+  - ✓ Even people who rejected the emperor did not agree how the new order should look. – The dispute was not about the emperor, but about who would decide from now on.
 - Solution: Even people who rejected the emperor did not agree how the new order should look.
 - Explanation: Invented figures show views but prove nothing. Only sources provide evidence.
 - Link: [../?via=tutor#sicht](../?via=tutor#sicht)

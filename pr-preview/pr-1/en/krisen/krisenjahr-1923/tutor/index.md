@@ -113,9 +113,9 @@ Interactive: Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis. Ope
 - Task: Why did Hitler's putsch in Munich fail?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Police and Reichswehr turned against the putschists and the population did not join in. – Despite the crisis the republic still had enough protection in 1923.
   - ✗ The Reichswehr first helped the putschists but turned away after the first shot. – The Reichswehr and the Bavarian police opposed the putsch from the start.
   - ✗ The putschists had no weapons, so the police could easily break them up. – They were armed; several people died.
+  - ✓ Police and Reichswehr turned against the putschists and the population did not join in. – Despite the crisis the republic still had enough protection in 1923.
   - ✗ The victors occupied Munich because they feared a new war. – This was a conflict among Germans.
 - Solution: Police and Reichswehr turned against the putschists and the population did not join in.
 - Explanation: The putsch failed, but the mild sentence shows how lenient many courts were towards right-wing offenders.

@@ -106,9 +106,9 @@ Interactive: Fever chart: 1918 revolution at level major crisis. Open is 1919, c
 - Task: The Reich President wanted to dismiss the Reich Chancellor. What did the constitution allow him to do?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He could dismiss him and appoint another, even without asking the Reichstag. – Article 53 allowed that. Only the new Reich Chancellor needed the confidence of the Reichstag (Article 54).
   - ✗ He could only dismiss him if the Reichstag had agreed by a majority. – The constitution demanded no agreement. So the Reich President had a lot of power here.
   - ✗ He could not, because the Reich Chancellor was elected by the people. – The people elected the Reichstag and the Reich President, not the Reich Chancellor.
+  - ✓ He could dismiss him and appoint another, even without asking the Reichstag. – Article 53 allowed that. Only the new Reich Chancellor needed the confidence of the Reichstag (Article 54).
   - ✗ He could only do it with the agreement of the Reichsrat, the representation of the states. – The Reichsrat had no say in this.
 - Solution: He could dismiss him and appoint another, even without asking the Reichstag.
 - Explanation: So the Reich President had a lot of power over the government. That became important later.
@@ -127,10 +127,10 @@ Interactive: Fever chart: 1918 revolution at level major crisis. Open is 1919, c
 - Task: Which sentence describes a weakness of the constitution that later endangered the republic?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Reich President could govern with emergency decrees, even without the Reichstag's agreement. – With Article 48 the Reich President could govern past parliament.
   - ✗ Women could vote but not be elected. – Women could do both.
   - ✗ The Reichstag was only elected every ten years, so politics was slow. – The Reichstag was elected every four years.
   - ✗ The people had no right to elect the Reich President. – The people elected the Reich President directly.
+  - ✓ The Reich President could govern with emergency decrees, even without the Reichstag's agreement. – With Article 48 the Reich President could govern past parliament.
 - Solution: The Reich President could govern with emergency decrees, even without the Reichstag's agreement.
 - Explanation: The strong Reich President and many small parties weakened parliament.
 - Link: [../?via=tutor#schwaeche](../?via=tutor#schwaeche)
@@ -140,10 +140,10 @@ Interactive: Fever chart: 1918 revolution at level major crisis. Open is 1919, c
 - Task: The fever chart has five levels from stable to very major crisis. Which levels can be justified for 1919?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ stable: with the constitution the republic had solved its problems. – A constitution alone ends neither hardship nor hostility.
-  - ✗ tense: there was dispute, but no uprisings and no great burdens. – There were uprisings, and the Treaty of Versailles was signed.
   - ✓ crisis: the constitution stood, but uprisings, hardship and Versailles weighed on the republic. – This can be justified: there was a constitution and at the same time heavy burdens.
+  - ✗ stable: with the constitution the republic had solved its problems. – A constitution alone ends neither hardship nor hostility.
   - ✓ major crisis: uprisings, murders and the peace treaty shook the country. – This too can be justified: then the violence and the treaty count most for you.
+  - ✗ tense: there was dispute, but no uprisings and no great burdens. – There were uprisings, and the Treaty of Versailles was signed.
 - Solution: crisis: the constitution stood, but uprisings, hardship and Versailles weighed on the republic.; major crisis: uprisings, murders and the peace treaty shook the country.
 - Explanation: The level is your judgement. Give reasons from what this page shows.
 - Link: [../?via=tutor#stufe-1919](../?via=tutor#stufe-1919)

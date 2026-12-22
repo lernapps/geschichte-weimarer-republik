@@ -123,8 +123,8 @@ Seit 1949 ist das Grundgesetz unsere Verfassung, mit Lehren aus Weimar und der N
 - Aufgabe: Was wollte die NSDAP mit diesem Plakat im Wahlkampf 1933 erreichen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Angst vor Kommunisten und Sozialdemokraten schüren, damit mehr Menschen sie wählen. – Das Plakat nennt Feinde, die man „zerschmettern“ soll, und behauptet etwas ohne Beleg.
   - ✗ Die Wähler sachlich über die Ursache des Reichstagsbrands informieren. – Die Ursache war nicht geklärt; das Plakat behauptet sie nur.
+  - ✓ Angst vor Kommunisten und Sozialdemokraten schüren, damit mehr Menschen sie wählen. – Das Plakat nennt Feinde, die man „zerschmettern“ soll, und behauptet etwas ohne Beleg.
   - ✗ Die Demokratie verteidigen und zur Wahl aller Parteien aufrufen. – Es ruft zur Wahl einer Partei auf und zur Vernichtung anderer.
   - ✗ Die Regierung Hitler an das Ende der Notverordnungen erinnern. – Davon steht nichts auf dem Plakat.
 - Lösung: Angst vor Kommunisten und Sozialdemokraten schüren, damit mehr Menschen sie wählen.
@@ -178,9 +178,9 @@ Seit 1949 ist das Grundgesetz unsere Verfassung, mit Lehren aus Weimar und der N
 - Aufgabe: Welche Antwort auf die Leitfrage ist am besten begründet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Mehrere Ursachen wirkten zusammen: die Not der Krise, die Macht des Präsidenten und die Entscheidung mächtiger Männer. – Sie nennt mehrere Ursachen und verbindet sie.
   - ✗ Die Deutschen wollten die Demokratie nicht, deshalb wählten sie die Feinde der Republik. – Bis 1930 wählte die Mehrheit demokratische Parteien; 1932 hatten die Gegner über die Hälfte. Viele wählten aus Not.
   - ✗ Hitler war so geschickt, dass er die Republik fast allein zerstörte, ohne dass jemand helfen musste. – Sie nennt eine Person und lässt Not, Verfassung und andere Mächtige weg.
+  - ✓ Mehrere Ursachen wirkten zusammen: die Not der Krise, die Macht des Präsidenten und die Entscheidung mächtiger Männer. – Sie nennt mehrere Ursachen und verbindet sie.
   - ✗ Die Niederlage im Krieg war zu schwer, deshalb konnte die Republik nie richtig überleben. – Sie überlebte die ersten Jahre und hielt sich bis 1933.
 - Lösung: Mehrere Ursachen wirkten zusammen: die Not der Krise, die Macht des Präsidenten und die Entscheidung mächtiger Männer.
 - Erklärung: Ein gutes Urteil gewichtet mehrere Ursachen und belegt sie.

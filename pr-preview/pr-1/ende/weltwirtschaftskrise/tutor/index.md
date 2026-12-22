@@ -117,8 +117,8 @@ Interaktiv: Fieberkurve: 1924 angespannt, 1926 stabil. Offen ist 1929, Börsenkr
 - Aufgabe: Welche Kette erklärt, warum die Krise aus den USA Deutschland so hart traf?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Amerikanische Banken riefen kurzfristige Kredite zurück, deutsche Firmen verloren Geld, und Arbeiter wurden entlassen. – Der Dawes-Plan hatte den Zufluss dieser Kredite ermöglicht.
   - ✗ Die Reichsbank druckte wieder Geld, und die Inflation von 1923 kehrte zurück. – Die Krise 1929 brachte keine Inflation, sondern sinkende Preise und Arbeitslosigkeit.
+  - ✓ Amerikanische Banken riefen kurzfristige Kredite zurück, deutsche Firmen verloren Geld, und Arbeiter wurden entlassen. – Der Dawes-Plan hatte den Zufluss dieser Kredite ermöglicht.
   - ✗ Die Siegermächte erhöhten die Reparationen, bis Betriebe schließen mussten. – Die Reparationen waren neu geordnet worden und endeten 1932 faktisch.
   - ✗ Die Arbeiter streikten monatelang, und die Betriebe standen still. – Die Arbeiter wurden entlassen, sie streikten nicht.
 - Lösung: Amerikanische Banken riefen kurzfristige Kredite zurück, deutsche Firmen verloren Geld, und Arbeiter wurden entlassen.
@@ -130,9 +130,9 @@ Interaktiv: Fieberkurve: 1924 angespannt, 1926 stabil. Offen ist 1929, Börsenkr
 - Aufgabe: Welche Folge der Not war später für die Politik am wichtigsten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Viele Menschen trauten den Parteien der Republik nicht mehr und wählten Parteien, die radikale Hilfe versprachen. – Wer in Not ist und Angst hat, hört eher auf einfache Versprechen.
   - ✗ Die Menschen zogen in großer Zahl auf das Land und wählten dort gar nicht mehr. – Die Wahlbeteiligung stieg auf über 80 von 100.
   - ✗ Die Parteien der Republik einigten sich schnell auf einen gemeinsamen Plan gegen die Krise. – Gerade das gelang nicht, wie du auf der nächsten Seite siehst.
+  - ✓ Viele Menschen trauten den Parteien der Republik nicht mehr und wählten Parteien, die radikale Hilfe versprachen. – Wer in Not ist und Angst hat, hört eher auf einfache Versprechen.
   - ✗ Der Kaiser wurde zurückgeholt, weil die Menschen sich die alte Zeit wünschten. – Eine Rückkehr des Kaisers gab es nicht.
 - Lösung: Viele Menschen trauten den Parteien der Republik nicht mehr und wählten Parteien, die radikale Hilfe versprachen.
 - Erklärung: Not verändert die Politik: Sie nützt denen, die einfache Antworten anbieten.
@@ -145,8 +145,8 @@ Interaktiv: Fieberkurve: 1924 angespannt, 1926 stabil. Offen ist 1929, Börsenkr
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ stabil: Die Wirtschaft wuchs weiter, und die Regierung hatte eine Mehrheit. – Der Börsenkrach löste den Abzug der Kredite aus.
   - ✗ angespannt: Der Börsenkrach betraf Amerika, in Deutschland blieb es ruhig. – Die Folgen kamen über die Kredite schnell nach Deutschland.
-  - ✓ Krise: Der Börsenkrach löste den Kreditabzug und erste Entlassungen aus. – Der Absturz begann; im Jahresschnitt waren es noch etwa 1,9 Millionen Arbeitslose.
   - ✗ große Krise: Millionen waren arbeitslos, und die Regierung hatte keine Mehrheit. – Das trifft eher auf 1930 und danach zu, 1929 begann es erst.
+  - ✓ Krise: Der Börsenkrach löste den Kreditabzug und erste Entlassungen aus. – Der Absturz begann; im Jahresschnitt waren es noch etwa 1,9 Millionen Arbeitslose.
 - Lösung: Krise: Der Börsenkrach löste den Kreditabzug und erste Entlassungen aus.
 - Erklärung: Die Stufe ist ein Urteil. Du begründest sie mit dem, was die Seite zeigt.
 - Link: [../?via=tutor#stufe-1929](../?via=tutor#stufe-1929)

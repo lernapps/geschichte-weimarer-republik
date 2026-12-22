@@ -118,10 +118,10 @@ Interaktiv: Fieberkurve bis 1930 große Krise. Offen ist 1932, Wahlen 1932.
 - Aufgabe: Im Juli 1932 war die NSDAP mit 37,3 Prozent die stärkste Partei. Was folgt daraus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die meisten Wähler, fast zwei von drei, hatten eine andere Partei gewählt, und doch war sie die größte im Reichstag. – Stärkste Partei heißt nicht Mehrheit. Die anderen Parteien waren zerstritten.
   - ✗ Die Mehrheit der Deutschen wollte eine Diktatur unter Hitler. – Die Mehrheit wählte andere Parteien, in beiden Wahlen 1932.
   - ✗ Die Wahl war gefälscht, sonst hätte die NSDAP nie so viele Stimmen bekommen. – Die Wahlen waren frei; die Zahlen sind amtlich.
   - ✗ Die NSDAP durfte nun alleine regieren, weil sie die meisten Sitze hatte. – Der Reichskanzler brauchte Hindenburgs Ernennung. Eine Regierung braucht Unterstützung.
+  - ✓ Die meisten Wähler, fast zwei von drei, hatten eine andere Partei gewählt, und doch war sie die größte im Reichstag. – Stärkste Partei heißt nicht Mehrheit. Die anderen Parteien waren zerstritten.
 - Lösung: Die meisten Wähler, fast zwei von drei, hatten eine andere Partei gewählt, und doch war sie die größte im Reichstag.
 - Erklärung: Zahlen sind eine Quelle, aber man muss sie genau lesen: Viele wählten die NSDAP, die Mehrheit nicht.
 - Link: [../?via=tutor#mehrheit](../?via=tutor#mehrheit)
@@ -131,10 +131,10 @@ Interaktiv: Fieberkurve bis 1930 große Krise. Offen ist 1932, Wahlen 1932.
 - Aufgabe: Welche Gründe trugen zum Aufstieg der NSDAP bei? Wähle alle zutreffenden Aussagen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Wähler kannten die Ziele der NSDAP nicht, weil sie nichts veröffentlichte. – Die Partei warb mit Zeitungen, Plakaten und Reden.
   - ✓ Die Not der Weltwirtschaftskrise machte viele Menschen offen für einfache Versprechen. – Von 1928 bis 1932 verloren sehr viele ihre Arbeit.
   - ✓ Die Partei machte mit Plakaten, Märschen und Schlägertrupps auf sich aufmerksam. – Propaganda und Gewalt gehörten zusammen.
   - ✓ Viele Wähler lehnten die Republik ab und wählten aus Protest. – Protest war ein Grund. Er heißt nicht, dass die Wähler allen Zielen zustimmten.
-  - ✗ Die Wähler kannten die Ziele der NSDAP nicht, weil sie nichts veröffentlichte. – Die Partei warb mit Zeitungen, Plakaten und Reden.
   - ✗ Die Wahlen waren nicht geheim, und die NSDAP kontrollierte die Wahllokale. – Bis 1933 waren die Wahlen frei und geheim.
 - Lösung: Die Not der Weltwirtschaftskrise machte viele Menschen offen für einfache Versprechen.; Die Partei machte mit Plakaten, Märschen und Schlägertrupps auf sich aufmerksam.; Viele Wähler lehnten die Republik ab und wählten aus Protest.
 - Erklärung: Der Aufstieg hat mehrere Gründe. Keiner allein erklärt ihn.
@@ -153,10 +153,10 @@ Interaktiv: Fieberkurve bis 1930 große Krise. Offen ist 1932, Wahlen 1932.
 - Aufgabe: Die Fieberkurve hat fünf Stufen von stabil bis sehr große Krise. Wie ernst war die Lage der Republik 1932?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ sehr große Krise: Über fünf Millionen waren arbeitslos, die Gegner der Republik gewannen viele Stimmen. – Not und Feinde der Republik kamen zusammen, und die Regierung hatte keine Mehrheit.
   - ✗ stabil: Die Wahlen waren frei, deshalb war die Demokratie gesichert. – Freie Wahlen allein sichern keine Demokratie.
   - ✗ Krise: Die NSDAP war noch eine kleine Partei ohne Einfluss. – Sie war mit 37,3 Prozent die stärkste Partei geworden.
   - ✗ große Krise: Die Wirtschaft erholte sich schon, nur die Politik blieb schwierig. – Die Arbeitslosigkeit war 1932 am höchsten.
-  - ✓ sehr große Krise: Über fünf Millionen waren arbeitslos, die Gegner der Republik gewannen viele Stimmen. – Not und Feinde der Republik kamen zusammen, und die Regierung hatte keine Mehrheit.
 - Lösung: sehr große Krise: Über fünf Millionen waren arbeitslos, die Gegner der Republik gewannen viele Stimmen.
 - Erklärung: Die Stufe ist ein Urteil. Du begründest sie mit dem, was die Seite zeigt.
 - Link: [../?via=tutor#stufe-1932](../?via=tutor#stufe-1932)

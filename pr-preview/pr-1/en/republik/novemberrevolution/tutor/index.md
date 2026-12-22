@@ -130,9 +130,9 @@ Interactive: Fever chart of the republic with five levels from stable to very ma
 - Task: Scheidemann and Liebknecht proclaimed a republic on the same day. How did their aims differ?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Scheidemann wanted a republic with an elected parliament, Liebknecht a socialist republic of workers and soldiers. – Scheidemann spoke of the “German republic” and meant an elected parliament. Liebknecht wanted a “socialist republic” without “servants”.
   - ✗ Scheidemann wanted to replace the emperor with a weaker emperor, Liebknecht wanted to abolish every monarchy. – Neither of them wanted an emperor any more: Scheidemann himself proclaimed the republic.
   - ✗ Scheidemann spoke for the sailors' councils, Liebknecht for the new government under Friedrich Ebert. – It was the other way round: Scheidemann belonged to the government under Ebert. Liebknecht was its opponent.
+  - ✓ Scheidemann wanted a republic with an elected parliament, Liebknecht a socialist republic of workers and soldiers. – Scheidemann spoke of the “German republic” and meant an elected parliament. Liebknecht wanted a “socialist republic” without “servants”.
   - ✗ Both wanted the same republic and only spoke at two different places in Berlin. – They did not just speak in different places. They wanted different things: a parliament or rule by councils.
 - Solution: Scheidemann wanted a republic with an elected parliament, Liebknecht a socialist republic of workers and soldiers.
 - Explanation: So the dispute began at once: should a parliament or the councils decide? That was the question of the following weeks.

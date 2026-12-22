@@ -106,8 +106,8 @@ Source card election poster: whom did the party want to win over, and how?:
 - Task: Since when could women in Germany vote and be elected?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Since a decision of the new government after the revolution in November 1918. – Ebert's government announced it on 12 November 1918.
   - ✗ Since the constitution of August 1919, before that only men could vote. – Women voted before the constitution, in January 1919.
+  - ✓ Since a decision of the new government after the revolution in November 1918. – Ebert's government announced it on 12 November 1918.
   - ✗ Since the founding of the empire in 1871, but their votes counted less. – Women could not vote in the empire.
   - ✗ Since the Treaty of Versailles, which the victorious powers had demanded. – Germany decided this itself, and earlier.
 - Solution: Since a decision of the new government after the revolution in November 1918.
@@ -129,11 +129,11 @@ Source card election poster: whom did the party want to win over, and how?:
 - Task: What remained unequal for women even after 1919? Choose all that apply.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ Women could vote but were not allowed to work in parties. – Many women stood for parties.
   - ✓ In a marriage the husband often had the last word. – The Civil Code stayed in force.
+  - ✗ Women were no longer allowed to work as teachers. – Mainly married teachers were disadvantaged.
   - ✓ Women civil servants often had to resign when they married. – They often had to leave when they married.
   - ✓ Women usually earned less than men for equal work. – There were separate women's wages.
-  - ✗ Women could vote but were not allowed to work in parties. – Many women stood for parties.
-  - ✗ Women were no longer allowed to work as teachers. – Mainly married teachers were disadvantaged.
 - Solution: In a marriage the husband often had the last word.; Women civil servants often had to resign when they married.; Women usually earned less than men for equal work.
 - Explanation: Being able to vote is not yet equality.
 - Link: [../?via=tutor#blieb](../?via=tutor#blieb)
@@ -151,8 +151,8 @@ Source card election poster: whom did the party want to win over, and how?:
 - Task: In 1920 a party seeks women's votes. What does its poster show about the image of women then?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Women were courted as voters, but were mainly addressed in their role as mothers. – It calls “Mothers!”: politics for women often meant family policy.
   - ✗ Women did not appear on posters because they did not vote yet. – The poster addresses women voters.
+  - ✓ Women were courted as voters, but were mainly addressed in their role as mothers. – It calls “Mothers!”: politics for women often meant family policy.
   - ✗ The party addressed women as workers and demanded higher wages. – The poster says nothing of that.
   - ✗ Women were already paid the same as men everywhere in 1920. – Wages were unequal.
 - Solution: Women were courted as voters, but were mainly addressed in their role as mothers.
@@ -164,8 +164,8 @@ Source card election poster: whom did the party want to win over, and how?:
 - Task: How do you rate women's suffrage of 1918?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A big step for democracy that did not yet bring equality in daily life. – The vote was new, much stayed unequal at home and work.
   - ✗ A step on paper only, because hardly any women voted. – About 82 out of 100 women voted.
+  - ✓ A big step for democracy that did not yet bring equality in daily life. – The vote was new, much stayed unequal at home and work.
   - ✗ No progress, since women could already vote in the empire. – Before 1918 women could not vote.
   - ✗ A step that fully established equality of men and women. – Article 109 only said “in principle”.
 - Solution: A big step for democracy that did not yet bring equality in daily life.

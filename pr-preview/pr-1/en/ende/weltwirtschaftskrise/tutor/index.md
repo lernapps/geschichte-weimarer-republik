@@ -117,8 +117,8 @@ Interactive: Fever chart: 1924 tense, 1926 stable. Open is 1929, stock crash.
 - Task: Which chain explains why the crisis from the USA hit Germany so hard?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ American banks called in short-term loans, German firms lost money and workers were laid off. – The Dawes Plan had made the flow of these loans possible.
   - ✗ The Reichsbank printed money again, and the inflation of 1923 returned. – The crisis of 1929 brought no inflation but falling prices and unemployment.
+  - ✓ American banks called in short-term loans, German firms lost money and workers were laid off. – The Dawes Plan had made the flow of these loans possible.
   - ✗ The victorious powers raised the reparations until firms had to close. – Reparations had been rearranged and in effect ended in 1932.
   - ✗ The workers went on strike for months and the firms stood idle. – Workers were laid off; they did not strike.
 - Solution: American banks called in short-term loans, German firms lost money and workers were laid off.
@@ -130,9 +130,9 @@ Interactive: Fever chart: 1924 tense, 1926 stable. Open is 1929, stock crash.
 - Task: Which result of the hardship was later most important for politics?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Many people no longer trusted the parties of the republic and voted for parties that promised radical help. – People in hardship and fear listen more readily to simple promises.
   - ✗ People moved to the country in large numbers and did not vote there at all. – Turnout rose to over 80 in 100.
   - ✗ The parties of the republic quickly agreed on a joint plan against the crisis. – That was exactly what did not work, as you see on the next page.
+  - ✓ Many people no longer trusted the parties of the republic and voted for parties that promised radical help. – People in hardship and fear listen more readily to simple promises.
   - ✗ The emperor was brought back because people wished for the old days. – There was no return of the emperor.
 - Solution: Many people no longer trusted the parties of the republic and voted for parties that promised radical help.
 - Explanation: Hardship changes politics: it helps those who offer simple answers.
@@ -145,8 +145,8 @@ Interactive: Fever chart: 1924 tense, 1926 stable. Open is 1929, stock crash.
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ stable: the economy kept growing and the government had a majority. – The stock crash set off the withdrawal of loans.
   - ✗ tense: the crash concerned America; in Germany it stayed calm. – The effects came to Germany quickly through the loans.
-  - ✓ crisis: the stock crash set off the withdrawal of loans and first layoffs. – The fall began; on a yearly average it was still about 1.9 million unemployed.
   - ✗ major crisis: millions were unemployed and the government had no majority. – That fits 1930 and later better; in 1929 it was only beginning.
+  - ✓ crisis: the stock crash set off the withdrawal of loans and first layoffs. – The fall began; on a yearly average it was still about 1.9 million unemployed.
 - Solution: crisis: the stock crash set off the withdrawal of loans and first layoffs.
 - Explanation: The level is a judgement. You give reasons from what the page shows.
 - Link: [../?via=tutor#stufe-1929](../?via=tutor#stufe-1929)

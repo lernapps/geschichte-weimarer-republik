@@ -110,8 +110,8 @@ Interaktiv: Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise, 1923 
 - Aufgabe: Die Fieberkurve hat fünf Stufen von stabil bis sehr große Krise. Wie ernst war die Lage der Republik 1924?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ stabil: Die neue Währung und der Dawes-Plan lösten alle Probleme. – Die Wirtschaft hing von fremden Krediten ab, das war unsicher.
   - ✓ angespannt: Die Währung hielt, aber die Wirtschaft hing an fremden Krediten. – Es ging aufwärts, doch die Grundlage war unsicher.
+  - ✗ stabil: Die neue Währung und der Dawes-Plan lösten alle Probleme. – Die Wirtschaft hing von fremden Krediten ab, das war unsicher.
   - ✗ Krise: Die Inflation ging weiter, und die Reparationen stiegen noch. – Die Reichsmark war stabil, und der Dawes-Plan passte die Raten an die Wirtschaftskraft an.
   - ✗ große Krise: Rechte und Linke kämpften offen auf den Straßen gegeneinander. – So war es eher 1920 und 1923. 1924 beruhigte sich die Lage.
 - Lösung: angespannt: Die Währung hielt, aber die Wirtschaft hing an fremden Krediten.
@@ -123,10 +123,10 @@ Interaktiv: Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise, 1923 
 - Aufgabe: Ein Mitschüler sagt: „Ab 1924 war die Republik gerettet.“ Was spricht dagegen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Wirtschaft lebte von kurzfristigen Krediten aus dem Ausland, und viele Gegner der Republik blieben. – Beides wurde in der Weltwirtschaftskrise gefährlich.
   - ✗ Die Reparationen stiegen wieder stark an, und die Inflation kehrte 1925 zurück. – Die Reichsmark blieb stabil, und der Dawes-Plan passte die Raten an die Wirtschaftskraft an.
   - ✗ Die Verträge von Locarno wurden von Frankreich 1925 bald wieder gekündigt. – Locarno blieb in Kraft und beruhigte die Westgrenze.
   - ✗ Die Wahl von Hindenburg 1925 zeigte, dass die Mehrheit die Republik ablehnte. – Er gewann knapp; viele Wähler anderer Parteien stützten die Republik weiter.
+  - ✓ Die Wirtschaft lebte von kurzfristigen Krediten aus dem Ausland, und viele Gegner der Republik blieben. – Beides wurde in der Weltwirtschaftskrise gefährlich.
 - Lösung: Die Wirtschaft lebte von kurzfristigen Krediten aus dem Ausland, und viele Gegner der Republik blieben.
 - Erklärung: Ruhe kann täuschen. Warum, siehst du im nächsten Kapitel.
 - Link: [../?via=tutor#urteil-ruhe](../?via=tutor#urteil-ruhe)

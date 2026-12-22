@@ -106,9 +106,9 @@ Interaktiv: Fieberkurve: 1918 Revolution auf Stufe große Krise. Offen ist 1919,
 - Aufgabe: Der Reichspräsident wollte den Reichskanzler entlassen. Was durfte er nach der Verfassung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er durfte ihn entlassen und einen anderen ernennen, auch ohne den Reichstag zu fragen. – Artikel 53 erlaubte das. Erst der neue Reichskanzler brauchte das Vertrauen des Reichstags (Artikel 54).
   - ✗ Er durfte ihn nur entlassen, wenn der Reichstag mit Mehrheit zugestimmt hatte. – Die Verfassung verlangte keine Zustimmung. Deshalb hatte der Reichspräsident hier viel Macht.
   - ✗ Er durfte es nicht, denn der Reichskanzler wurde vom Volk gewählt. – Das Volk wählte den Reichstag und den Reichspräsidenten, nicht den Reichskanzler.
+  - ✓ Er durfte ihn entlassen und einen anderen ernennen, auch ohne den Reichstag zu fragen. – Artikel 53 erlaubte das. Erst der neue Reichskanzler brauchte das Vertrauen des Reichstags (Artikel 54).
   - ✗ Er durfte es nur mit Zustimmung des Reichsrats, der Vertretung der Länder. – Der Reichsrat hatte dabei kein Mitspracherecht.
 - Lösung: Er durfte ihn entlassen und einen anderen ernennen, auch ohne den Reichstag zu fragen.
 - Erklärung: Der Reichspräsident hatte also viel Macht über die Regierung. Das wurde später wichtig.
@@ -127,10 +127,10 @@ Interaktiv: Fieberkurve: 1918 Revolution auf Stufe große Krise. Offen ist 1919,
 - Aufgabe: Welcher Satz beschreibt eine Schwäche der Verfassung, die die Republik später gefährdete?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Reichspräsident konnte mit Notverordnungen regieren, auch ohne Zustimmung des Reichstags. – Mit Artikel 48 konnte der Reichspräsident am Parlament vorbei regieren.
   - ✗ Frauen durften zwar wählen, aber nicht gewählt werden. – Frauen durften beides.
   - ✗ Der Reichstag wurde nur alle zehn Jahre gewählt, daher ging die Politik langsam. – Der Reichstag wurde alle vier Jahre gewählt.
   - ✗ Das Volk hatte kein Recht, den Reichspräsidenten zu wählen. – Das Volk wählte den Reichspräsidenten direkt.
+  - ✓ Der Reichspräsident konnte mit Notverordnungen regieren, auch ohne Zustimmung des Reichstags. – Mit Artikel 48 konnte der Reichspräsident am Parlament vorbei regieren.
 - Lösung: Der Reichspräsident konnte mit Notverordnungen regieren, auch ohne Zustimmung des Reichstags.
 - Erklärung: Der starke Reichspräsident und viele kleine Parteien schwächten das Parlament.
 - Link: [../?via=tutor#schwaeche](../?via=tutor#schwaeche)
@@ -140,10 +140,10 @@ Interaktiv: Fieberkurve: 1918 Revolution auf Stufe große Krise. Offen ist 1919,
 - Aufgabe: Die Fieberkurve hat fünf Stufen von stabil bis sehr große Krise. Welche Stufen kann man für 1919 begründen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ stabil: Mit der Verfassung hatte die Republik ihre Probleme gelöst. – Eine Verfassung allein beendet weder Not noch Feindschaft.
-  - ✗ angespannt: Es gab Streit, aber keine Aufstände und keine großen Lasten. – Es gab Aufstände, und der Versailler Vertrag wurde unterzeichnet.
   - ✓ Krise: Die Verfassung stand, aber Aufstände, Not und Versailles belasteten. – Begründbar: Es gab eine Verfassung und zugleich schwere Lasten.
+  - ✗ stabil: Mit der Verfassung hatte die Republik ihre Probleme gelöst. – Eine Verfassung allein beendet weder Not noch Feindschaft.
   - ✓ große Krise: Aufstände, Morde und der Friedensvertrag erschütterten das Land. – Auch begründbar: Dann zählen für dich die Gewalt und der Vertrag besonders viel.
+  - ✗ angespannt: Es gab Streit, aber keine Aufstände und keine großen Lasten. – Es gab Aufstände, und der Versailler Vertrag wurde unterzeichnet.
 - Lösung: Krise: Die Verfassung stand, aber Aufstände, Not und Versailles belasteten.; große Krise: Aufstände, Morde und der Friedensvertrag erschütterten das Land.
 - Erklärung: Die Stufe ist dein Urteil. Begründe es mit dem, was die Seite zeigt.
 - Link: [../?via=tutor#stufe-1919](../?via=tutor#stufe-1919)

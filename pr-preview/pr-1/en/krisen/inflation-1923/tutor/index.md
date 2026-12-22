@@ -117,10 +117,10 @@ The dollar also shows how little the mark was worth: in mid-November 1923 it cos
 - Task: What caused the inflation of 1923? Choose all that apply.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ Workers demanded and received far too high wages and so destroyed the economy. – Wages only rose after prices.
   - ✓ The state paid for the war and later its spending with printed money. – More money without more goods makes prices rise.
   - ✓ The government paid for the resistance in the Ruhr with printed money. – The resistance in the Ruhr brought industry to a halt and drove up the money supply.
   - ✓ The reparations burdened the state budget. – Reparations were a burden but not the only cause.
-  - ✗ Workers demanded and received far too high wages and so destroyed the economy. – Wages only rose after prices.
   - ✗ The reparations alone were the cause, nothing else played a role. – Reparations were only one part of the causes.
 - Solution: The state paid for the war and later its spending with printed money.; The government paid for the resistance in the Ruhr with printed money.; The reparations burdened the state budget.
 - Explanation: There were several causes at once: war debts, reparations, the resistance in the Ruhr.

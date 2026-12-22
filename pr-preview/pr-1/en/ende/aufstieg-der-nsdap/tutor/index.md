@@ -118,10 +118,10 @@ Interactive: Fever chart up to 1930 major crisis. Open is 1932, elections of 193
 - Task: In July 1932 the Nazi Party was the strongest party with 37.3 per cent. What follows from that?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Most voters, almost two out of three, had voted for another party, and yet it was the largest in the Reichstag. – Strongest party does not mean majority. The other parties were divided.
   - ✗ The majority of Germans wanted a dictatorship under Hitler. – The majority voted for other parties in both elections of 1932.
   - ✗ The election was rigged, otherwise the Nazi Party would never have won so many votes. – The elections were free; the figures are official.
   - ✗ The Nazi Party could now govern alone because it had the most seats. – The chancellor needed Hindenburg's appointment. A government needs support.
+  - ✓ Most voters, almost two out of three, had voted for another party, and yet it was the largest in the Reichstag. – Strongest party does not mean majority. The other parties were divided.
 - Solution: Most voters, almost two out of three, had voted for another party, and yet it was the largest in the Reichstag.
 - Explanation: Numbers are a source, but you have to read them exactly: many voted for the Nazi Party, the majority did not.
 - Link: [../?via=tutor#mehrheit](../?via=tutor#mehrheit)
@@ -131,10 +131,10 @@ Interactive: Fever chart up to 1930 major crisis. Open is 1932, elections of 193
 - Task: Which reasons helped the rise of the Nazi Party? Choose all that apply.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ Voters did not know the aims of the Nazi Party because it published nothing. – The party advertised with newspapers, posters and speeches.
   - ✓ The hardship of the Great Depression made many people open to simple promises. – From 1928 to 1932 very many people lost their jobs.
   - ✓ The party drew attention with posters, marches and thugs. – Propaganda and violence belonged together.
   - ✓ Many voters rejected the republic and voted in protest. – Protest was a reason. It does not mean that the voters agreed with all aims.
-  - ✗ Voters did not know the aims of the Nazi Party because it published nothing. – The party advertised with newspapers, posters and speeches.
   - ✗ The elections were not secret and the Nazi Party controlled the polling stations. – Until 1933 elections were free and secret.
 - Solution: The hardship of the Great Depression made many people open to simple promises.; The party drew attention with posters, marches and thugs.; Many voters rejected the republic and voted in protest.
 - Explanation: The rise has several reasons. None alone explains it.
@@ -153,10 +153,10 @@ Interactive: Fever chart up to 1930 major crisis. Open is 1932, elections of 193
 - Task: The fever chart has five levels from stable to very major crisis. How serious was the republic's situation in 1932?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ very major crisis: over five million were unemployed and the enemies of the republic won many votes. – Hardship and enemies of the republic came together, and the government had no majority.
   - ✗ stable: the elections were free, so democracy was secure. – Free elections alone do not secure democracy.
   - ✗ crisis: the Nazi Party was still a small party without influence. – With 37.3 per cent it had become the strongest party.
   - ✗ major crisis: the economy was already recovering, only politics stayed difficult. – Unemployment was highest in 1932.
-  - ✓ very major crisis: over five million were unemployed and the enemies of the republic won many votes. – Hardship and enemies of the republic came together, and the government had no majority.
 - Solution: very major crisis: over five million were unemployed and the enemies of the republic won many votes.
 - Explanation: The level is a judgement. You give reasons from what the page shows.
 - Link: [../?via=tutor#stufe-1932](../?via=tutor#stufe-1932)

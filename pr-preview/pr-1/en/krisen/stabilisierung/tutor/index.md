@@ -110,8 +110,8 @@ Interactive: Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis, 192
 - Task: The fever chart has five levels from stable to very major crisis. How serious was the republic's situation in 1924?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ stable: the new currency and the Dawes Plan solved all problems. – The economy depended on foreign loans, which was unsafe.
   - ✓ tense: the currency held, but the economy hung on foreign loans. – Things were looking up, but the foundation was unsafe.
+  - ✗ stable: the new currency and the Dawes Plan solved all problems. – The economy depended on foreign loans, which was unsafe.
   - ✗ crisis: the inflation went on and the reparations rose even more. – The Reichsmark was stable and the Dawes Plan adjusted the instalments to the strength of the economy.
   - ✗ major crisis: the right and the left fought openly in the streets. – That was more the case in 1920 and 1923; in 1924 things calmed.
 - Solution: tense: the currency held, but the economy hung on foreign loans.
@@ -123,10 +123,10 @@ Interactive: Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis, 192
 - Task: A classmate says: “From 1924 on the republic was saved.” What speaks against it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The economy lived on short-term foreign loans, and many enemies of the republic remained. – Both became dangerous in the Great Depression.
   - ✗ Reparations rose strongly again, and inflation returned in 1925. – The Reichsmark stayed stable, and the Dawes Plan adjusted the instalments to the strength of the economy.
   - ✗ The Locarno treaties were soon cancelled by France in 1925. – Locarno stayed in force and calmed the western border.
   - ✗ Hindenburg's election in 1925 showed that the majority rejected the republic. – He won narrowly; many voters of other parties still backed the republic.
+  - ✓ The economy lived on short-term foreign loans, and many enemies of the republic remained. – Both became dangerous in the Great Depression.
 - Solution: The economy lived on short-term foreign loans, and many enemies of the republic remained.
 - Explanation: Calm can deceive. The next chapter shows why.
 - Link: [../?via=tutor#urteil-ruhe](../?via=tutor#urteil-ruhe)

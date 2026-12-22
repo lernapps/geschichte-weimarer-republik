@@ -153,10 +153,10 @@ Interaktiv: Fieberkurve: 1918 große Krise, 1919 Krise. Offen ist 1920, Kapp-Put
 - Aufgabe: Im März 1920 besetzten Freikorps Berlin, die Regierung floh (Kapp-Putsch). Wie wurde der Putsch beendet?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Durch einen Generalstreik von Gewerkschaften und Arbeitern. – Ohne Verkehr, Strom und Verwaltung konnten die Putschisten nicht regieren.
   - ✗ Die Reichswehr schlug ihn mit Waffengewalt nieder. – Die Reichswehr hielt sich zurück: „Truppe schießt nicht auf Truppe“.
   - ✗ Die Siegermächte drohten mit einem neuen Krieg. – Das war eine Krise im Inneren; die Siegermächte griffen nicht ein.
   - ✗ Kapp gab auf, weil die Wahl verloren war. – Es gab keine Wahl, sondern einen Putsch.
+  - ✓ Durch einen Generalstreik von Gewerkschaften und Arbeitern. – Ohne Verkehr, Strom und Verwaltung konnten die Putschisten nicht regieren.
 - Lösung: Durch einen Generalstreik von Gewerkschaften und Arbeitern.
 - Erklärung: Ohne die Arbeiter hätte die Republik das Jahr 1920 vielleicht nicht überstanden. Die Reichswehr schützte sie nicht.
 - Link: [../?via=tutor#kapp-ende](../?via=tutor#kapp-ende)

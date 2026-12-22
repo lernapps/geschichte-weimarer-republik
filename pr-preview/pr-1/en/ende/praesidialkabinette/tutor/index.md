@@ -112,9 +112,9 @@ Interactive: Fever chart: up to 1929 crisis. Open is 1930, Brüning.
 - Task: Which sentence best describes how democracy was hollowed out?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The constitution still applied, but chancellors governed with the President's emergency decrees instead of the Reichstag. – That is what “hollowed out” means: the form remained, but parliament had little say any more.
   - ✗ The constitution was officially abolished in 1930 and the Reichstag dissolved for good. – The constitution remained in force until 1933.
   - ✗ The Reichstag itself decided to make no more laws. – The Reichstag met but was bypassed.
+  - ✓ The constitution still applied, but chancellors governed with the President's emergency decrees instead of the Reichstag. – That is what “hollowed out” means: the form remained, but parliament had little say any more.
   - ✗ Hindenburg resigned and Brüning became Reich President. – Brüning was chancellor and was appointed by the President.
 - Solution: The constitution still applied, but chancellors governed with the President's emergency decrees instead of the Reichstag.
 - Explanation: Article 48 was meant for emergencies. Now it became the normal case.
@@ -134,8 +134,8 @@ Interactive: Fever chart: up to 1929 crisis. Open is 1930, Brüning.
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ tense: the parties quarrelled but people hardly felt it. – Millions were unemployed; everybody felt that.
-  - ✗ crisis: the government had a majority and the economy recovered. – The Brüning government had no majority, and the economy kept falling.
   - ✓ major crisis: hardship grew and the chancellor governed without a majority with emergency decrees. – The crisis now reached politics too. But the constitution still applied.
+  - ✗ crisis: the government had a majority and the economy recovered. – The Brüning government had no majority, and the economy kept falling.
   - ✗ very major crisis: the constitution was abolished and the Reichstag dissolved. – The constitution remained in force until 1933.
 - Solution: major crisis: hardship grew and the chancellor governed without a majority with emergency decrees.
 - Explanation: The level is a judgement. You give reasons from what the page shows.

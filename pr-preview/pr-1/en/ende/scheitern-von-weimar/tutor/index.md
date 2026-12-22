@@ -123,8 +123,8 @@ Since 1949 the Basic Law has been our constitution, with lessons from Weimar and
 - Task: What did the Nazi Party want to achieve with this poster in the campaign of 1933?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Stir up fear of communists and social democrats so that more people vote for it. – The poster names enemies to be “smashed” and makes a claim without proof.
   - ✗ Inform voters objectively about the cause of the Reichstag fire. – The cause was not clear; the poster merely claims it.
+  - ✓ Stir up fear of communists and social democrats so that more people vote for it. – The poster names enemies to be “smashed” and makes a claim without proof.
   - ✗ Defend democracy and call for votes for all parties. – It calls for the vote for one party and the destruction of others.
   - ✗ Remind the Hitler government of the end of emergency decrees. – There is nothing about that on the poster.
 - Solution: Stir up fear of communists and social democrats so that more people vote for it.
@@ -178,9 +178,9 @@ Since 1949 the Basic Law has been our constitution, with lessons from Weimar and
 - Task: Which answer to the key question is best argued?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Several causes worked together: the hardship of the crisis, the President's power and the decision of powerful men. – It names several causes and links them.
   - ✗ Germans did not want democracy, which is why they voted for the enemies of the republic. – Until 1930 the majority voted for democratic parties; in 1932 the enemies had over half. Many voted out of hardship.
   - ✗ Hitler was so clever that he destroyed the republic almost alone, without anyone needing to help. – It names one person and leaves out hardship, constitution and other powerful people.
+  - ✓ Several causes worked together: the hardship of the crisis, the President's power and the decision of powerful men. – It names several causes and links them.
   - ✗ The defeat in the war was too heavy, so the republic could never really survive. – It survived the first years and lasted until 1933.
 - Solution: Several causes worked together: the hardship of the crisis, the President's power and the decision of powerful men.
 - Explanation: A good judgement weighs several causes and backs them up.

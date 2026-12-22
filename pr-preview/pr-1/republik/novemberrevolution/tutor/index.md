@@ -130,9 +130,9 @@ Interaktiv: Fieberkurve der Republik mit fünf Stufen von stabil bis sehr große
 - Aufgabe: Scheidemann und Liebknecht riefen am selben Tag eine Republik aus. Worin unterschieden sich ihre Ziele?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Scheidemann wollte eine Republik mit einem gewählten Parlament, Liebknecht eine sozialistische Republik der Arbeiter und Soldaten. – Scheidemann sprach von der „deutschen Republik“ und meinte ein gewähltes Parlament. Liebknecht wollte eine „sozialistische Republik“ ohne „Knechte“.
   - ✗ Scheidemann wollte den Kaiser durch einen schwächeren Kaiser ersetzen, Liebknecht wollte jede Monarchie abschaffen. – Keiner von beiden wollte noch einen Kaiser: Scheidemann rief selbst die Republik aus.
   - ✗ Scheidemann sprach für die Räte der Matrosen, Liebknecht für die neue Regierung unter Friedrich Ebert. – Es war umgekehrt: Scheidemann gehörte zur Regierung unter Ebert. Liebknecht war ihr Gegner.
+  - ✓ Scheidemann wollte eine Republik mit einem gewählten Parlament, Liebknecht eine sozialistische Republik der Arbeiter und Soldaten. – Scheidemann sprach von der „deutschen Republik“ und meinte ein gewähltes Parlament. Liebknecht wollte eine „sozialistische Republik“ ohne „Knechte“.
   - ✗ Beide wollten dieselbe Republik und sprachen nur an zwei verschiedenen Orten in Berlin. – Sie sprachen nicht nur an verschiedenen Orten. Sie wollten Verschiedenes: ein Parlament oder die Herrschaft der Räte.
 - Lösung: Scheidemann wollte eine Republik mit einem gewählten Parlament, Liebknecht eine sozialistische Republik der Arbeiter und Soldaten.
 - Erklärung: Der Streit begann also sofort: Sollte ein Parlament oder sollten die Räte bestimmen? Das war die Frage der nächsten Wochen.

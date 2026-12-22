@@ -117,10 +117,10 @@ Wie wenig die Mark wert war, zeigt auch der Dollar: Mitte November 1923 kostete 
 - Aufgabe: Welche Ursachen hatte die Inflation von 1923? Wähle alle zutreffenden Aussagen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Die Arbeiter forderten und erhielten viel zu hohe Löhne und zerstörten so die Wirtschaft. – Die Löhne stiegen erst nach den Preisen.
   - ✓ Der Staat finanzierte den Krieg und danach seine Ausgaben mit gedrucktem Geld. – Mehr Geld ohne mehr Waren lässt Preise steigen.
   - ✓ Die Regierung bezahlte den Widerstand im Ruhrgebiet mit gedrucktem Geld. – Der Widerstand im Ruhrgebiet brachte die Industrie zum Stillstand und trieb die Geldmenge hoch.
   - ✓ Die Reparationen belasteten den Staatshaushalt. – Reparationen waren eine Last, aber nicht die einzige Ursache.
-  - ✗ Die Arbeiter forderten und erhielten viel zu hohe Löhne und zerstörten so die Wirtschaft. – Die Löhne stiegen erst nach den Preisen.
   - ✗ Die Reparationen allein waren die Ursache, alles andere spielte keine Rolle. – Die Reparationen waren nur ein Teil der Ursachen.
 - Lösung: Der Staat finanzierte den Krieg und danach seine Ausgaben mit gedrucktem Geld.; Die Regierung bezahlte den Widerstand im Ruhrgebiet mit gedrucktem Geld.; Die Reparationen belasteten den Staatshaushalt.
 - Erklärung: Es gab mehrere Ursachen zugleich: Kriegsschulden, Reparationen, Widerstand im Ruhrgebiet.

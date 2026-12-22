@@ -153,10 +153,10 @@ Interactive: Fever chart: 1918 major crisis, 1919 crisis. Open is 1920, Kapp put
 - Task: In March 1920 Freikorps occupied Berlin and the government fled (Kapp putsch). How was the putsch ended?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ By a general strike of trade unions and workers. – Without transport, electricity and administration the putschists could not govern.
   - ✗ The Reichswehr put it down by force of arms. – The Reichswehr held back: “troops do not fire on troops”.
   - ✗ The victorious powers threatened a new war. – It was a crisis inside Germany; the victorious powers did not step in.
   - ✗ Kapp gave up because the election was lost. – There was no election but a putsch.
+  - ✓ By a general strike of trade unions and workers. – Without transport, electricity and administration the putschists could not govern.
 - Solution: By a general strike of trade unions and workers.
 - Explanation: Without the workers the republic might not have survived 1920. The Reichswehr did not protect it.
 - Link: [../?via=tutor#kapp-ende](../?via=tutor#kapp-ende)

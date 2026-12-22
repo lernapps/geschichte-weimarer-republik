@@ -112,9 +112,9 @@ Interaktiv: Fieberkurve: bis 1929 Krise. Offen ist 1930, Brüning.
 - Aufgabe: Welcher Satz beschreibt am besten, wie die Demokratie ab 1930 ausgehöhlt wurde?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Verfassung galt weiter, aber Kanzler regierten mit Notverordnungen des Präsidenten statt mit dem Reichstag. – Genau das heißt „ausgehöhlt“: Die Form blieb, aber das Parlament hatte kaum noch etwas zu sagen.
   - ✗ Die Verfassung wurde 1930 offiziell abgeschafft, und der Reichstag aufgelöst. – Die Verfassung blieb bis 1933 in Kraft.
   - ✗ Der Reichstag beschloss selbst, keine Gesetze mehr zu machen. – Der Reichstag tagte, wurde aber umgangen.
+  - ✓ Die Verfassung galt weiter, aber Kanzler regierten mit Notverordnungen des Präsidenten statt mit dem Reichstag. – Genau das heißt „ausgehöhlt“: Die Form blieb, aber das Parlament hatte kaum noch etwas zu sagen.
   - ✗ Hindenburg trat zurück, und Brüning wurde Reichspräsident. – Brüning war Kanzler und wurde vom Präsidenten ernannt.
 - Lösung: Die Verfassung galt weiter, aber Kanzler regierten mit Notverordnungen des Präsidenten statt mit dem Reichstag.
 - Erklärung: Artikel 48 war für Notfälle gedacht. Nun wurde er zum Normalfall.
@@ -134,8 +134,8 @@ Interaktiv: Fieberkurve: bis 1929 Krise. Offen ist 1930, Brüning.
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ angespannt: Die Parteien stritten, aber die Menschen spürten wenig davon. – Millionen waren arbeitslos, das spürten alle.
-  - ✗ Krise: Die Regierung hatte eine Mehrheit, und die Wirtschaft erholte sich. – Die Regierung Brüning hatte keine Mehrheit, und die Wirtschaft sank weiter.
   - ✓ große Krise: Die Not wuchs, und der Kanzler regierte ohne Mehrheit mit Notverordnungen. – Die Krise erfasste nun auch die Politik. Die Verfassung galt aber noch.
+  - ✗ Krise: Die Regierung hatte eine Mehrheit, und die Wirtschaft erholte sich. – Die Regierung Brüning hatte keine Mehrheit, und die Wirtschaft sank weiter.
   - ✗ sehr große Krise: Die Verfassung war abgeschafft, und der Reichstag aufgelöst. – Die Verfassung blieb bis 1933 in Kraft.
 - Lösung: große Krise: Die Not wuchs, und der Kanzler regierte ohne Mehrheit mit Notverordnungen.
 - Erklärung: Die Stufe ist ein Urteil. Du begründest sie mit dem, was die Seite zeigt.

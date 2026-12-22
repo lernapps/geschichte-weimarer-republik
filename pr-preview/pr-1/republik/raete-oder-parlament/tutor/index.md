@@ -115,10 +115,10 @@ Wer bestimmt im Rätesystem und wer im Parlament?:
 - Aufgabe: Karl sagt: „Wir wählen ein Parlament.“ Paul sagt: „Alle Macht den Räten!“ Was zeigt der Streit der beiden?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Auch Menschen, die den Kaiser ablehnten, waren sich nicht einig, wie die neue Ordnung aussehen sollte. – Beim Streit ging es nicht um den Kaiser, sondern darum, wer künftig entscheidet.
   - ✗ Karl und Paul stritten, weil sie unterschiedliche Parteien im Kaiserreich gewählt hatten. – Es ging um die Ordnung nach 1918, nicht darum, wen die beiden früher gewählt hatten.
   - ✗ Die Revolution war nur ein Streit um den Kaiser, über die Ordnung danach waren sich alle einig. – Gerade darum ging der Streit: Wie sollte die Ordnung nach dem Kaiser aussehen?
   - ✗ Die Familie spricht für alle Deutschen, und Paul vertritt die Mehrheit der Berliner. – Die Brandts sind erfunden. Sie zeigen nur zwei Sichten, die es damals gab.
+  - ✓ Auch Menschen, die den Kaiser ablehnten, waren sich nicht einig, wie die neue Ordnung aussehen sollte. – Beim Streit ging es nicht um den Kaiser, sondern darum, wer künftig entscheidet.
 - Lösung: Auch Menschen, die den Kaiser ablehnten, waren sich nicht einig, wie die neue Ordnung aussehen sollte.
 - Erklärung: Erfundene Figuren zeigen Sichten, beweisen aber nichts. Belege liefern nur Quellen.
 - Link: [../?via=tutor#sicht](../?via=tutor#sicht)

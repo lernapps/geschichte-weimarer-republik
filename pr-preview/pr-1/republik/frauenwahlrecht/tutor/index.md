@@ -106,8 +106,8 @@ Quellenkärtchen Wahlplakat: Wen wollte die Partei gewinnen, und wie?:
 - Aufgabe: Seit wann durften Frauen in Deutschland wählen und gewählt werden?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Seit einer Entscheidung der neuen Regierung nach der Revolution im November 1918. – Die Regierung Ebert verkündete es am 12. November 1918.
   - ✗ Seit der Verfassung vom August 1919, davor galt das Wahlrecht nur für Männer. – Frauen wählten schon vor der Verfassung, im Januar 1919.
+  - ✓ Seit einer Entscheidung der neuen Regierung nach der Revolution im November 1918. – Die Regierung Ebert verkündete es am 12. November 1918.
   - ✗ Seit der Gründung des Kaiserreichs 1871, aber ihre Stimmen zählten weniger. – Im Kaiserreich durften Frauen nicht wählen.
   - ✗ Seit dem Versailler Vertrag, den die Siegermächte verlangt hatten. – Deutschland entschied das selbst und früher.
 - Lösung: Seit einer Entscheidung der neuen Regierung nach der Revolution im November 1918.
@@ -129,11 +129,11 @@ Quellenkärtchen Wahlplakat: Wen wollte die Partei gewinnen, und wie?:
 - Aufgabe: Was blieb für Frauen auch nach 1919 ungleich? Wähle alle zutreffenden Aussagen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Frauen durften zwar wählen, aber nicht in Parteien mitarbeiten. – Viele Frauen kandidierten für Parteien.
   - ✓ In der Ehe hatte oft der Ehemann das letzte Wort. – Das Bürgerliche Gesetzbuch galt weiter.
+  - ✗ Frauen durften nicht mehr als Lehrerinnen arbeiten. – Benachteiligt wurden vor allem verheiratete Lehrerinnen.
   - ✓ Beamtinnen mussten oft kündigen, wenn sie heirateten. – Oft mussten sie gehen, wenn sie heirateten.
   - ✓ Frauen verdienten für gleiche Arbeit meist weniger als Männer. – Frauen bekamen oft eigene, niedrigere Löhne.
-  - ✗ Frauen durften zwar wählen, aber nicht in Parteien mitarbeiten. – Viele Frauen kandidierten für Parteien.
-  - ✗ Frauen durften nicht mehr als Lehrerinnen arbeiten. – Benachteiligt wurden vor allem verheiratete Lehrerinnen.
 - Lösung: In der Ehe hatte oft der Ehemann das letzte Wort.; Beamtinnen mussten oft kündigen, wenn sie heirateten.; Frauen verdienten für gleiche Arbeit meist weniger als Männer.
 - Erklärung: Wählen dürfen heißt noch nicht gleichberechtigt sein.
 - Link: [../?via=tutor#blieb](../?via=tutor#blieb)
@@ -151,8 +151,8 @@ Quellenkärtchen Wahlplakat: Wen wollte die Partei gewinnen, und wie?:
 - Aufgabe: 1920 wirbt eine Partei um Frauenstimmen. Was zeigt ihr Plakat über das damalige Bild der Frau?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Frauen wurden als Wählerinnen umworben, aber vor allem in der Rolle als Mütter angesprochen. – Es ruft „Mütter!“: Politik für Frauen hieß oft Familienpolitik.
   - ✗ Frauen kamen auf Plakaten nicht vor, weil sie noch nicht wählten. – Das Plakat richtet sich an Wählerinnen.
+  - ✓ Frauen wurden als Wählerinnen umworben, aber vor allem in der Rolle als Mütter angesprochen. – Es ruft „Mütter!“: Politik für Frauen hieß oft Familienpolitik.
   - ✗ Die Partei sprach Frauen als Arbeiterinnen an und forderte höhere Löhne. – Davon steht nichts auf dem Plakat.
   - ✗ Frauen wurden 1920 schon überall so bezahlt wie Männer. – Die Löhne waren ungleich.
 - Lösung: Frauen wurden als Wählerinnen umworben, aber vor allem in der Rolle als Mütter angesprochen.
@@ -164,8 +164,8 @@ Quellenkärtchen Wahlplakat: Wen wollte die Partei gewinnen, und wie?:
 - Aufgabe: Wie ordnest du das Frauenwahlrecht von 1918 ein?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein großer Fortschritt der Demokratie, der zugleich Gleichstellung im Alltag noch nicht brachte. – Wählen war neu, in Familie und Beruf blieb vieles ungleich.
   - ✗ Ein Fortschritt nur auf dem Papier, weil kaum Frauen wählen gingen. – Etwa 82 von 100 Frauen wählten.
+  - ✓ Ein großer Fortschritt der Demokratie, der zugleich Gleichstellung im Alltag noch nicht brachte. – Wählen war neu, in Familie und Beruf blieb vieles ungleich.
   - ✗ Kein Fortschritt, da Frauen schon im Kaiserreich wählen durften. – Vor 1918 durften Frauen nicht wählen.
   - ✗ Ein Fortschritt, der die Gleichstellung von Mann und Frau vollständig herstellte. – Artikel 109 sagte nur „grundsätzlich“.
 - Lösung: Ein großer Fortschritt der Demokratie, der zugleich Gleichstellung im Alltag noch nicht brachte.
