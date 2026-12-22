@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Die Weimarer R
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -39,7 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Aufstieg der NSDAP“
 
-Warum die NSDAP ab 1930 so viele Wählerstimmen gewann: Wahlergebnisse 1928 bis 1932.
+Warum die NSDAP ab 1930 so viele Stimmen gewann: die Wahlergebnisse von 1928 bis 1932.
 
 ### Eine kleine Partei wird groß
 
@@ -47,13 +49,17 @@ Warum die NSDAP ab 1930 so viele Wählerstimmen gewann: Wahlergebnisse 1928 bis 
 
 Hinweis: Diese Seite handelt von einer Partei, die Gewalt anwandte und später Millionen Menschen verfolgte und ermordete. Wir erklären ihren Aufstieg, ohne ihre Sprache zu übernehmen.
 
-Am Ende dieser Seite kannst du erklären, warum die NSDAP, die Nationalsozialistische Deutsche Arbeiterpartei, ab 1930 so viele Wählerstimmen gewann. Du kennst die Weltwirtschaftskrise und die Präsidialkabinette.
+Am Ende dieser Seite kannst du erklären, warum die NSDAP, die Nationalsozialistische Deutsche Arbeiterpartei, ab 1930 so viele Stimmen gewann.
 
 ### Vier Wahlen im Vergleich
 
+Wie viele Menschen wählten die großen Parteien, und wie änderte sich das? Das Balkendiagramm vergleicht vier Reichstagswahlen. BVP und DNVP sind zwei weitere Parteien.
+
+- **NSDAP**: Die Nationalsozialistische Deutsche Arbeiterpartei, geführt von Adolf Hitler. Sie hetzte gegen Juden und bekämpfte die Demokratie.
+
 Bild: Balkendiagramm der Stimmenanteile bei vier Reichstagswahlen. NSDAP: 2,6 (Mai 1928), 18,3 (September 1930), 37,3 (Juli 1932), 33,1 Prozent (November 1932). SPD: 29,8, 24,5, 21,6, 20,4. KPD: 10,6, 13,1, 14,3, 16,9. Zentrum und BVP: 15,1, 14,8, 15,7, 15,0. DNVP: 14,2, 7,0, 5,9, 8,3. Bildunterschrift: Stimmenanteile in Prozent bei den Reichstagswahlen 1928 bis 1932. Die Balken nennen den Wert; weitere kleine Parteien fehlen.
 
-Quellenkärtchen: Wahlstatistik:
+Woher kommen die Zahlen, und was kann man damit beweisen? (Quellenkärtchen: Wahlstatistik):
 - Frage | Antwort
 - Was? | Amtliche Zahlen der Reichstagswahlen (Überrest)
 - Wer? | Das Statistische Reichsamt
@@ -61,27 +67,29 @@ Quellenkärtchen: Wahlstatistik:
 - Für wen? | Für Regierung, Parteien und Öffentlichkeit
 - Warum? | Sie sollte genau zählen, wie das Volk gewählt hatte.
 
-1928 war die NSDAP eine kleine Partei mit etwa 2,6 von 100 Stimmen. Im September 1930 bekam sie 18,3. Im Juli 1932 wurde sie mit 37,3 die stärkste Partei, im November 1932 verlor sie etwas und kam auf 33,1. Auch dann wählten also fast zwei Drittel eine andere Partei. Eine Mehrheit hatte die NSDAP nie in freien Wahlen.
+**Eine kleine Partei.** 1928 bekam die NSDAP nur etwa 2,6 von 100 Stimmen.
+
+**Der Aufstieg.** Im September 1930 waren es 18,3. Im Juli 1932 wurde sie mit 37,3 die stärkste Partei. Im November 1932 verlor sie etwas und kam auf 33,1.
+
+**Keine Mehrheit.** Auch 1932 wählten also fast zwei Drittel eine andere Partei. In freien Wahlen hatte die NSDAP nie eine Mehrheit.
 
 ### Warum gewannen sie Stimmen?
 
-**Not und Angst.** Millionen waren arbeitslos oder fürchteten es. Die NSDAP versprach „Arbeit und Brot“ und machte die Republik und ihre Parteien für die Not verantwortlich.
+**Not und Angst.** Millionen Menschen waren arbeitslos oder fürchteten, es zu werden. Deshalb hofften viele auf schnelle Hilfe. Die NSDAP versprach „Arbeit und Brot“, also Arbeit und genug zu essen. Für die Not machte sie die Republik und ihre Parteien verantwortlich.
 
-**Einfache Feinde.** Sie hetzte gegen den Versailler Vertrag, gegen Demokraten und gegen Juden und nannte sie Schuldige. Das war gelogen und gefährlich.
+**Erfundene Schuldige.** Wer in Not ist, sucht oft nach Schuldigen. Die NSDAP hetzte gegen den Versailler Vertrag, gegen Demokraten und gegen Juden und gab ihnen die Schuld. Das war gelogen und gefährlich.
 
-**Werbung und Gewalt.** Die Partei nutzte Plakate, Märsche, Zeitungen und Versammlungen. Ihre Kampfgruppe, die SA, schlug politische Gegner auf der Straße.
+**Werbung und Gewalt.** Die Partei wollte überall auffallen. Sie nutzte Plakate, Märsche, Zeitungen und Versammlungen. Ihre Kampfgruppe, die SA, schlug politische Gegner auf der Straße, um sie einzuschüchtern.
 
-**Wer wählte sie?** Nicht nur Arbeitslose. Viele Selbstständige, Angestellte, Bauern und Erstwähler wählten die NSDAP, oft als Protest. Gläubige Katholiken und die Anhänger von SPD und KPD wählten sie meist nicht.
-
-- **NSDAP**: Die Nationalsozialistische Deutsche Arbeiterpartei, geführt von Adolf Hitler. Sie hetzte gegen Juden und bekämpfte die Demokratie.
+**Wer wählte sie?** Nicht nur Arbeitslose. Auch viele Selbstständige, Angestellte, Bauern und Erstwähler wählten die NSDAP, oft aus Protest, weil sie den anderen Parteien nicht mehr trauten. Gläubige Katholiken und Anhänger von SPD und KPD wählten sie meist nicht, weil sie fest zu ihren eigenen Parteien hielten.
 
 - **SA**: Die „Sturmabteilung“, die Schlägertruppe der NSDAP, die politische Gegner einschüchterte und angriff.
 
 ### Die Fieberkurve: 1932
 
-Interaktiv: Fieberkurve bis 1930 große Krise. Offen ist 1932, Wahlen 1932.
+Wie ernst war die Lage zur Zeit der Wahlen 1932? Die Fieberkurve zeigt, wie es der Republik bis 1930 ging. Schätze danach selbst den Sommer 1932.
 
-Die Kurve zeigt die Jahre bis 1930. Schätze jetzt 1932: die Wahlen im Sommer.
+Interaktiv: Fieberkurve bis 1930 große Krise. Offen ist 1932, Wahlen 1932.
 
 ### Übung
 
@@ -97,12 +105,12 @@ Die Kurve zeigt die Jahre bis 1930. Schätze jetzt 1932: die Wahlen im Sommer.
 
 ### Aufgabe wahl-1930
 
-- Aufgabe: Die NSDAP bekam 1928 nach dem Diagramm 2,6 Prozent der Stimmen und im September 1930 18,3 Prozent. Um das Wievielfache stieg ihr Stimmenanteil? Runde auf eine ganze Zahl.
+- Aufgabe: Das Diagramm zeigt: 1928 bekam die NSDAP 2,6 Prozent der Stimmen, im September 1930 18,3 Prozent. Wie viel Mal so hoch war ihr Anteil 1930? Runde auf eine ganze Zahl.
 - Antwortformat: eine Zahl eintippen
 - Lösung: 7 (erlaubte Abweichung: 0,5)
-- Erklärung: 18,3 geteilt durch 2,6 ist etwa 7: In zwei Jahren siebenmal so viele Stimmenanteile.
+- Erklärung: 18,3 geteilt durch 2,6 ist etwa 7: In zwei Jahren wurde der Stimmenanteil siebenmal so groß.
 - Typische Fehler und was die App sagt:
-  - 15.7: Das ist die Differenz in Prozentpunkten. Gefragt ist das Vielfache, also die Teilung.
+  - 15.7: Das ist der Unterschied in Prozentpunkten. Gefragt ist, wie viel Mal so hoch der Anteil war: Teile.
 - Link: [../?via=tutor#wahl-1930](../?via=tutor#wahl-1930)
 
 ### Aufgabe mehrheit
@@ -110,12 +118,12 @@ Die Kurve zeigt die Jahre bis 1930. Schätze jetzt 1932: die Wahlen im Sommer.
 - Aufgabe: Im Juli 1932 war die NSDAP mit 37,3 Prozent die stärkste Partei. Was folgt daraus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die meisten Wähler, fast zwei von drei, hatten eine andere Partei gewählt, und doch war sie die größte im Reichstag. – Stärkste Partei heißt nicht Mehrheit. Das Wahlrecht zählte alle Stimmen gleich, und die anderen Parteien waren zerstritten.
+  - ✓ Die meisten Wähler, fast zwei von drei, hatten eine andere Partei gewählt, und doch war sie die größte im Reichstag. – Stärkste Partei heißt nicht Mehrheit. Die anderen Parteien waren zerstritten.
   - ✗ Die Mehrheit der Deutschen wollte eine Diktatur unter Hitler. – Die Mehrheit wählte andere Parteien, in beiden Wahlen 1932.
   - ✗ Die Wahl war gefälscht, sonst hätte die NSDAP nie so viele Stimmen bekommen. – Die Wahlen waren frei; die Zahlen sind amtlich.
   - ✗ Die NSDAP durfte nun alleine regieren, weil sie die meisten Sitze hatte. – Der Reichskanzler brauchte Hindenburgs Ernennung. Eine Regierung braucht Unterstützung.
 - Lösung: Die meisten Wähler, fast zwei von drei, hatten eine andere Partei gewählt, und doch war sie die größte im Reichstag.
-- Erklärung: Die Zahlen sind eine Quelle, aber ihre Deutung muss genau sein: Viele Wähler gaben der NSDAP die Stimme, die Mehrheit nicht.
+- Erklärung: Zahlen sind eine Quelle, aber man muss sie genau lesen: Viele wählten die NSDAP, die Mehrheit nicht.
 - Link: [../?via=tutor#mehrheit](../?via=tutor#mehrheit)
 
 ### Aufgabe gruende-ue
@@ -123,32 +131,32 @@ Die Kurve zeigt die Jahre bis 1930. Schätze jetzt 1932: die Wahlen im Sommer.
 - Aufgabe: Welche Gründe trugen zum Aufstieg der NSDAP bei? Wähle alle zutreffenden Aussagen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Not der Weltwirtschaftskrise machte viele Menschen offen für einfache Versprechen. – Zwischen 1928 und 1932 stieg die Zahl der Arbeitslosen stark.
+  - ✓ Die Not der Weltwirtschaftskrise machte viele Menschen offen für einfache Versprechen. – Von 1928 bis 1932 verloren sehr viele ihre Arbeit.
   - ✓ Die Partei machte mit Plakaten, Märschen und Schlägertrupps auf sich aufmerksam. – Propaganda und Gewalt gehörten zusammen.
-  - ✓ Viele Wähler lehnten die Republik ab und wählten aus Protest. – Die Protestwahl war ein Grund, kein Beweis für Zustimmung zu allen Zielen.
+  - ✓ Viele Wähler lehnten die Republik ab und wählten aus Protest. – Protest war ein Grund. Er heißt nicht, dass die Wähler allen Zielen zustimmten.
   - ✗ Die Wähler kannten die Ziele der NSDAP nicht, weil sie nichts veröffentlichte. – Die Partei warb mit Zeitungen, Plakaten und Reden.
   - ✗ Die Wahlen waren nicht geheim, und die NSDAP kontrollierte die Wahllokale. – Bis 1933 waren die Wahlen frei und geheim.
 - Lösung: Die Not der Weltwirtschaftskrise machte viele Menschen offen für einfache Versprechen.; Die Partei machte mit Plakaten, Märschen und Schlägertrupps auf sich aufmerksam.; Viele Wähler lehnten die Republik ab und wählten aus Protest.
-- Erklärung: Aufstieg hat mehrere Gründe, keiner allein erklärt ihn.
+- Erklärung: Der Aufstieg hat mehrere Gründe. Keiner allein erklärt ihn.
 - Link: [../?via=tutor#gruende-ue](../?via=tutor#gruende-ue)
 
 ### Aufgabe wahlfolge
 
-- Aufgabe: Bring die Reichstagswahlen nach dem Ergebnis der NSDAP in die richtige Reihenfolge der Zeit.
+- Aufgabe: Bring die Reichstagswahlen in die zeitliche Reihenfolge. Jede Zeile beschreibt das Ergebnis einer Wahl. Nutze das Balkendiagramm.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Die Wahl, bei der die NSDAP nur eine kleine Partei war, 2. Die Wahl, bei der sie zur zweitstärksten Partei wurde, 3. Die Wahl, bei der sie zur stärksten Partei wurde, 4. Die Wahl, bei der sie Stimmen verlor und doch stärkste Partei blieb
+- Lösung: 1. Die DNVP ist noch deutlich größer als die NSDAP, 2. Die NSDAP überholt die KPD, bleibt aber hinter der SPD, 3. Die NSDAP erreicht ihren höchsten Anteil, 4. Die KPD erreicht ihren höchsten Anteil
 - Erklärung: 1928, September 1930, Juli 1932, November 1932.
 - Link: [../?via=tutor#wahlfolge](../?via=tutor#wahlfolge)
 
 ### Aufgabe stufe-1932
 
-- Aufgabe: Die Fieberkurve hat fünf Stufen von stabil bis schwere Krise. Wie ernst war die Lage der Republik 1932?
+- Aufgabe: Die Fieberkurve hat fünf Stufen von stabil bis sehr große Krise. Wie ernst war die Lage der Republik 1932?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ stabil: Die Wahlen waren frei, deshalb war die Demokratie gesichert. – Freie Wahlen allein sichern keine Demokratie.
   - ✗ Krise: Die NSDAP war noch eine kleine Partei ohne Einfluss. – Sie war mit 37,3 Prozent die stärkste Partei geworden.
   - ✗ große Krise: Die Wirtschaft erholte sich schon, nur die Politik blieb schwierig. – Die Arbeitslosigkeit war 1932 am höchsten.
-  - ✓ schwere Krise: Über fünf Millionen waren arbeitslos, die Gegner der Republik gewannen viele Stimmen. – Nicht und Feinde der Republik kamen zusammen; die Regierung hatte keine Mehrheit.
-- Lösung: schwere Krise: Über fünf Millionen waren arbeitslos, die Gegner der Republik gewannen viele Stimmen.
-- Erklärung: Die Stufe ist ein Urteil; du begründest sie mit dem, was die Seite zeigt.
+  - ✓ sehr große Krise: Über fünf Millionen waren arbeitslos, die Gegner der Republik gewannen viele Stimmen. – Not und Feinde der Republik kamen zusammen, und die Regierung hatte keine Mehrheit.
+- Lösung: sehr große Krise: Über fünf Millionen waren arbeitslos, die Gegner der Republik gewannen viele Stimmen.
+- Erklärung: Die Stufe ist ein Urteil. Du begründest sie mit dem, was die Seite zeigt.
 - Link: [../?via=tutor#stufe-1932](../?via=tutor#stufe-1932)

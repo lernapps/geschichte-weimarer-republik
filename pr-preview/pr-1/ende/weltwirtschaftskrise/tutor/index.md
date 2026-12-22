@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Die Weimarer R
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -43,27 +45,31 @@ Wie der Börsenkrach von 1929 in Deutschland zu Massenarbeitslosigkeit und Not f
 
 ### Die Kredite bleiben aus
 
-**Leitfrage: Wie führte eine Krise an der Börse in New York zu Not und Hunger in Deutschland?**
+**Leitfrage: Wie führte ein Börsenkrach in New York zu Not und Hunger in Deutschland?**
 
 Hinweis: Diese Seite und die nächsten handeln von Not, politischer Gewalt und dem Ende einer Demokratie.
 
-Am Ende dieser Seite kannst du erklären, wie die Weltwirtschaftskrise ab 1929 in Deutschland zu Massenarbeitslosigkeit und Not führte. Du weißt schon: Die Wirtschaft lebte von Krediten aus den USA.
+Du weißt schon: Die deutsche Wirtschaft lebte von Krediten aus den USA. Am Ende dieser Seite kannst du erklären, warum deshalb ab 1929 so viele Menschen in Deutschland ihre Arbeit verloren und in Not gerieten. Diese Weltwirtschaftskrise traf viele Länder.
+
+Wann geschah das? Der Zeitstrahl zeigt die Jahre der Krise und das Ende der Republik.
 
 Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1929 bis 1933.
 
 ### Vom Börsenkrach zur Massenarbeitslosigkeit
 
-Im Oktober 1929 stürzten die Aktienkurse an der Börse in New York ab. Amerikanische Banken brauchten Geld und forderten ihre kurzfristigen Kredite aus Deutschland zurück. Deutsche Firmen konnten nicht weiter investieren, viele gingen pleite. Die Industrie stellte 1932 etwa 40 von 100 Waren weniger her als 1929. Dazu kam 1931 eine Bankenkrise: Sparer holten ihr Geld ab, einige Banken brachen zusammen.
+**Der Börsenkrach.** Im Oktober 1929 stürzten die Aktienkurse an der Börse in New York ab. Die amerikanischen Banken brauchten nun selbst Geld. Deshalb forderten sie ihre kurzfristigen Kredite aus Deutschland zurück.
 
-Die Zahl der **Arbeitslosen** stieg von etwa 1,9 Millionen im Jahr 1929 auf etwa 5,6 Millionen im Jahr 1932 (Jahresdurchschnitt). Das war etwa jeder dritte Arbeiter. Die Arbeitslosenversicherung zahlte nur kurz, danach gab es Fürsorge, oft nur wenig.
+**Die Firmen.** Ohne dieses Geld konnten deutsche Firmen nicht mehr investieren, und viele gingen pleite. 1932 stellte die Industrie etwa 40 von 100 Waren weniger her als 1929. 1931 kam eine Bankenkrise dazu: Geldgeber zogen Kredite ab, große Firmen gingen pleite, und eine große Bank brach zusammen. Dann holten viele Sparer ihr Geld ab.
 
-**Paul** (Sohn, erfunden): Er verliert 1931 seine Arbeit in einer Fabrik und steht stundenlang vor dem Arbeitsamt.
+**Die Menschen.** Wer weniger verkaufen konnte, entließ Arbeiter. Die Zahl der **Arbeitslosen** stieg von etwa 1,9 Millionen im Jahr 1929 auf etwa 5,6 Millionen im Jahr 1932 (Jahresdurchschnitt). Das war etwa jeder dritte Arbeiter. Die Arbeitslosenversicherung zahlte einige Monate. Danach gab es eine geringere Krisenunterstützung, am Ende oft nur die Fürsorge, eine sehr kleine Hilfe. Anders als 1923 stiegen die Preise nicht: Preise und Löhne sanken.
+
+**Paul** (Sohn, erfunden) verliert 1931 seine Arbeit in einer Fabrik. Nun steht er stundenlang vor dem Arbeitsamt, weil er dringend wieder Geld verdienen will.
 
 - **Weltwirtschaftskrise**: Die weltweite Wirtschaftskrise ab 1929, mit Massenarbeitslosigkeit und Armut.
 
 - **Arbeitslosigkeit**: Menschen, die arbeiten wollen und können, aber keine Arbeit finden.
 
-Arbeitslose in Deutschland (Jahresdurchschnitt, Statistik):
+Wie viele Menschen hatten von 1929 bis 1932 keine Arbeit? (Jahresdurchschnitt, Statistik):
 - Jahr | Arbeitslose
 - 1929 | etwa 1,9 Millionen
 - 1930 | etwa 3,1 Millionen
@@ -72,9 +78,9 @@ Arbeitslose in Deutschland (Jahresdurchschnitt, Statistik):
 
 ### Die Fieberkurve: 1929
 
-Interaktiv: Fieberkurve: 1924 angespannt, 1926 stabil. Offen ist 1929, Börsenkrach.
+Wie ernst war die Lage 1929 im Vergleich zu früher? Die Fieberkurve zeigt, wie es der Republik bis 1926 ging. Schätze danach selbst das Jahr 1929.
 
-Die Kurve zeigt die Jahre bis 1926. Schätze jetzt 1929.
+Interaktiv: Fieberkurve: 1924 angespannt, 1926 stabil. Offen ist 1929, Börsenkrach.
 
 ### Übung
 
@@ -90,12 +96,12 @@ Die Kurve zeigt die Jahre bis 1926. Schätze jetzt 1929.
 
 ### Aufgabe faktor
 
-- Aufgabe: Die Zahl der Arbeitslosen stieg von etwa 1,9 Millionen (1929) auf etwa 5,6 Millionen (1932). Um das Wievielfache stieg sie? Runde auf eine Stelle nach dem Komma.
+- Aufgabe: Die Zahl der Arbeitslosen stieg von etwa 1,9 Millionen (1929) auf etwa 5,6 Millionen (1932). Wie viel Mal so hoch war sie am Ende? Runde auf eine Stelle nach dem Komma.
 - Antwortformat: eine Zahl eintippen
 - Lösung: 2,9 (erlaubte Abweichung: 0,2)
 - Erklärung: 5,6 geteilt durch 1,9 ist etwa 2,9: fast das Dreifache.
 - Typische Fehler und was die App sagt:
-  - 3.7: Das ist die Differenz in Millionen. Gefragt ist das Vielfache, also die Teilung.
+  - 3.7: Das ist der Unterschied in Millionen. Gefragt ist, wie viel Mal so hoch die Zahl war: Teile.
 - Link: [../?via=tutor#faktor](../?via=tutor#faktor)
 
 ### Aufgabe wwk-inflation
@@ -103,38 +109,38 @@ Die Kurve zeigt die Jahre bis 1926. Schätze jetzt 1929.
 - Aufgabe: Die Weltwirtschaftskrise brachte in Deutschland wie 1923 eine Inflation mit rasch steigenden Preisen.
 - Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
 - Lösung: Die Aussage stimmt nicht.
-- Erklärung: Es war umgekehrt: Preise und Löhne sanken, und viele verloren die Arbeit.
+- Erklärung: Es war umgekehrt: Preise und Löhne sanken, und viele verloren ihre Arbeit.
 - Link: [../?via=tutor#wwk-inflation](../?via=tutor#wwk-inflation)
 
 ### Aufgabe kette-wwk
 
-- Aufgabe: Welche Kette erklärt, warum die Krise aus den USA in Deutschland so hart ankam?
+- Aufgabe: Welche Kette erklärt, warum die Krise aus den USA Deutschland so hart traf?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Amerikanische Banken riefen kurzfristige Kredite zurück, deutsche Firmen verloren Geld, und Arbeiter wurden entlassen. – Der Dawes-Plan hatte den Zufluss dieser Kredite ermöglicht.
   - ✗ Die Reichsbank druckte wieder Geld, und die Inflation von 1923 kehrte zurück. – Die Krise 1929 brachte keine Inflation, sondern sinkende Preise und Arbeitslosigkeit.
-  - ✗ Die Siegermächte erhöhten die Reparationen, bis Betriebe schließen mussten. – Die Reparationen waren gesenkt worden und endeten 1932 faktisch.
+  - ✗ Die Siegermächte erhöhten die Reparationen, bis Betriebe schließen mussten. – Die Reparationen waren neu geordnet worden und endeten 1932 faktisch.
   - ✗ Die Arbeiter streikten monatelang, und die Betriebe standen still. – Die Arbeiter wurden entlassen, sie streikten nicht.
 - Lösung: Amerikanische Banken riefen kurzfristige Kredite zurück, deutsche Firmen verloren Geld, und Arbeiter wurden entlassen.
-- Erklärung: Die Verbindung zur Weltwirtschaft machte Deutschland verwundbar.
+- Erklärung: Deutschland war mit der Weltwirtschaft verbunden. Deshalb traf die Krise es so leicht.
 - Link: [../?via=tutor#kette-wwk](../?via=tutor#kette-wwk)
 
 ### Aufgabe folge
 
-- Aufgabe: Welche Folge der Not hatte später politisch das größte Gewicht?
+- Aufgabe: Welche Folge der Not war später für die Politik am wichtigsten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Viele Menschen verloren das Vertrauen in die Parteien der Republik und wählten Parteien, die radikal Hilfe versprachen. – Not und Angst machten die Wähler offen für einfache Versprechen.
+  - ✓ Viele Menschen trauten den Parteien der Republik nicht mehr und wählten Parteien, die radikale Hilfe versprachen. – Wer in Not ist und Angst hat, hört eher auf einfache Versprechen.
   - ✗ Die Menschen zogen in großer Zahl auf das Land und wählten dort gar nicht mehr. – Die Wahlbeteiligung stieg auf über 80 von 100.
   - ✗ Die Parteien der Republik einigten sich schnell auf einen gemeinsamen Plan gegen die Krise. – Gerade das gelang nicht, wie du auf der nächsten Seite siehst.
   - ✗ Der Kaiser wurde zurückgeholt, weil die Menschen sich die alte Zeit wünschten. – Eine Rückkehr des Kaisers gab es nicht.
-- Lösung: Viele Menschen verloren das Vertrauen in die Parteien der Republik und wählten Parteien, die radikal Hilfe versprachen.
-- Erklärung: Wirtschaftsnot wird politisch: Sie nützt denen, die einfache Antworten bieten.
+- Lösung: Viele Menschen trauten den Parteien der Republik nicht mehr und wählten Parteien, die radikale Hilfe versprachen.
+- Erklärung: Not verändert die Politik: Sie nützt denen, die einfache Antworten anbieten.
 - Link: [../?via=tutor#folge](../?via=tutor#folge)
 
 ### Aufgabe stufe-1929
 
-- Aufgabe: Die Fieberkurve hat fünf Stufen von stabil bis schwere Krise. Wie ernst war die Lage der Republik 1929?
+- Aufgabe: Die Fieberkurve hat fünf Stufen von stabil bis sehr große Krise. Wie ernst war die Lage der Republik 1929?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ stabil: Die Wirtschaft wuchs weiter, und die Regierung hatte eine Mehrheit. – Der Börsenkrach löste den Abzug der Kredite aus.
@@ -142,5 +148,5 @@ Die Kurve zeigt die Jahre bis 1926. Schätze jetzt 1929.
   - ✓ Krise: Der Börsenkrach löste den Kreditabzug und erste Entlassungen aus. – Der Absturz begann; im Jahresschnitt waren es noch etwa 1,9 Millionen Arbeitslose.
   - ✗ große Krise: Millionen waren arbeitslos, und die Regierung hatte keine Mehrheit. – Das trifft eher auf 1930 und danach zu, 1929 begann es erst.
 - Lösung: Krise: Der Börsenkrach löste den Kreditabzug und erste Entlassungen aus.
-- Erklärung: Die Stufe ist ein Urteil; du begründest sie mit dem, was die Seite zeigt.
+- Erklärung: Die Stufe ist ein Urteil. Du begründest sie mit dem, was die Seite zeigt.
 - Link: [../?via=tutor#stufe-1929](../?via=tutor#stufe-1929)

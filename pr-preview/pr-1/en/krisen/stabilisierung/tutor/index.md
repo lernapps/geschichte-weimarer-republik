@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Weimar Republic�
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -45,37 +47,43 @@ Why the republic calmed in the mid-twenties and how safe this calm was.
 
 **Key question: Why did things get better for the republic from 1924, and how safe was this calm?**
 
-At the end of this page you can explain why the republic stabilised in the mid-1920s, also through Stresemann's foreign policy. You know the crisis year 1923.
+At the end of this page you can explain why the republic stabilised in the mid-1920s, also through Stresemann's foreign policy. The calmer years from 1924 are called the “Golden Twenties”. You know the crisis year 1923.
 
-**Anna** (daughter, invented): She works as a typist in a Berlin office, listens to the radio and goes to the cinema in the evening. She does not want to save any more: “Who knows what money will be worth tomorrow?”
+**Anna** (daughter, invented): She works as a typist in a Berlin office, listens to the radio and goes to the cinema in the evening. She does not want to save any more, because she saw savings become worthless: “Who knows what money will be worth tomorrow?”
 
 ### What calmed the situation
 
 **New money.** In 1923 the Rentenmark came, in 1924 the Reichsmark. The inflation was over.
 
-**A new way abroad.** Gustav Stresemann was foreign minister from 1923 to 1929. He wanted to make Germany strong again through treaties, not through threats. The Dawes Plan lowered the burden of reparations, and American loans came into the country. The Ruhr was evacuated in 1925.
+**Talking instead of threatening.** Gustav Stresemann was foreign minister from 1923 to 1929. He wanted to make Germany strong again. Threats would not work, so he sought treaties with the victorious powers.
 
-**More security.** With the Locarno treaties and admission to the League of Nations, Germany was recognised again. In 1926 Stresemann received the Nobel Peace Prize together with the Frenchman Aristide Briand.
+**Money from the USA.** France and Great Britain also wanted Germany to be able to pay, because they had war debts to the USA themselves. So the Dawes Plan adjusted the yearly reparations, the payments to the victors, to the strength of the economy. Americans lent Germany money. In 1925 the foreign troops left the Ruhr.
 
-**Culture and daily life.** Berlin was a world city: cinema, radio, Bauhaus, theatre, magazines.
+**More security.** France wanted protection against a new German attack. Stresemann wanted others to trust Germany again. The Locarno treaties brought both, and Germany joined the League of Nations. In 1926 Stresemann received the Nobel Peace Prize together with the Frenchman Aristide Briand.
 
-Foreign policy of the mid-twenties:
+**Culture and daily life.** Berlin was a world city with cinema, radio, Bauhaus, theatre and magazines.
+
+Which treaties helped, and how? The table shows it.
+
+Which treaties helped Germany, and how?:
 - Treaty | Effect
 - Dawes Plan, 1924 | Reparations according to ability to pay; American loans for the economy
-- Locarno, 1925 | Germany accepts its western borders, but not the eastern ones; France and Belgium accept them
+- Locarno, 1925 | Germany, France and Belgium accept the borders in the west. Germany does not accept the borders in the east
 - League of Nations, 1926 | Germany is admitted and gets a permanent seat on the Council
 
 - **Dawes Plan**: Plan of 1924: Germany pays reparations according to its economic strength and gets loans from the USA.
 
 - **League of Nations**: International organisation since 1920 meant to keep peace. Germany joined in 1926.
 
-The calm was fragile. The economy depended on short-term loans from the USA. There were still many unemployed. And in 1925, after the death of Friedrich Ebert, the people elected Paul von Hindenburg as Reich President, a monarchist who inwardly rejected the republic.
+**The calm was fragile.** The economy depended on loans from the USA that could be called back quickly. Many people remained without work.
+
+**A new Reich President.** In 1925 Friedrich Ebert died. Many voters wished for a well-known, strong man and elected the former army commander Paul von Hindenburg as Reich President. He was a monarchist, so he wanted an emperor, and inwardly rejected the republic.
 
 ### The fever chart: 1924
 
-Interactive: Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis, 1923 severe crisis. Open is 1924, Dawes Plan.
+How serious was the republic's situation? The chart shows 1918 to 1923. Then estimate 1924, the year of the Dawes Plan.
 
-The chart shows 1918 to 1923. Now estimate 1924: Dawes Plan and new currency.
+Interactive: Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis, 1923 very major crisis. Open is 1924, Dawes Plan.
 
 ### Practice
 
@@ -87,22 +95,24 @@ The chart shows 1918 to 1923. Now estimate 1924: Dawes Plan and new currency.
 
 - Exercise `stationen` (below)
 
+- Exercise `ruhr-handeln` (below)
+
 ### Exercise vertraege
 
 - Task: Match each treaty to its effect.
 - Answer format: match each item on the left with one on the right
-- Solution: The Dawes Plan – Less burden from reparations, plus loans from the USA; The Locarno treaties – Recognition of the western borders by Germany, France and Belgium; Admission to the League of Nations – A place at the table of the great powers
+- Solution: The Dawes Plan – Reparations according to economic strength, plus loans from the USA; The Locarno treaties – Recognition of the western borders by Germany, France and Belgium; Admission to the League of Nations – A place at the table of the great powers
 - Explanation: All three steps made Germany a recognised partner again.
 - Link: [../?via=tutor#vertraege](../?via=tutor#vertraege)
 
 ### Exercise stufe-1924
 
-- Task: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation in 1924?
+- Task: The fever chart has five levels from stable to very major crisis. How serious was the republic's situation in 1924?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ stable: the new currency and the Dawes Plan solved all problems. – The economy depended on foreign loans, which was unsafe.
   - ✓ tense: the currency held, but the economy hung on foreign loans. – Things were looking up, but the foundation was unsafe.
-  - ✗ crisis: the inflation went on and the reparations rose even more. – The Reichsmark was stable and the Dawes Plan lowered the instalments.
+  - ✗ crisis: the inflation went on and the reparations rose even more. – The Reichsmark was stable and the Dawes Plan adjusted the instalments to the strength of the economy.
   - ✗ major crisis: the right and the left fought openly in the streets. – That was more the case in 1920 and 1923; in 1924 things calmed.
 - Solution: tense: the currency held, but the economy hung on foreign loans.
 - Explanation: The level is a judgement; you give reasons from what the page shows.
@@ -113,12 +123,12 @@ The chart shows 1918 to 1923. Now estimate 1924: Dawes Plan and new currency.
 - Task: A classmate says: “From 1924 on the republic was saved.” What speaks against it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The economy lived on short-term foreign loans, and many enemies of the republic remained. – Both would become dangerous in the Great Depression.
-  - ✗ Reparations rose strongly again, and inflation returned in 1925. – The Reichsmark stayed stable, and the Dawes Plan lowered the instalments.
+  - ✓ The economy lived on short-term foreign loans, and many enemies of the republic remained. – Both became dangerous in the Great Depression.
+  - ✗ Reparations rose strongly again, and inflation returned in 1925. – The Reichsmark stayed stable, and the Dawes Plan adjusted the instalments to the strength of the economy.
   - ✗ The Locarno treaties were soon cancelled by France in 1925. – Locarno stayed in force and calmed the western border.
   - ✗ Hindenburg's election in 1925 showed that the majority rejected the republic. – He won narrowly; many voters of other parties still backed the republic.
 - Solution: The economy lived on short-term foreign loans, and many enemies of the republic remained.
-- Explanation: A calm time can deceive. You learn that in the next chapter.
+- Explanation: Calm can deceive. The next chapter shows why.
 - Link: [../?via=tutor#urteil-ruhe](../?via=tutor#urteil-ruhe)
 
 ### Exercise stationen
@@ -128,3 +138,16 @@ The chart shows 1918 to 1923. Now estimate 1924: Dawes Plan and new currency.
 - Solution: 1. The Rentenmark ends the inflation, 2. The Dawes Plan reorganises the reparations, 3. The Locarno treaties are concluded, 4. Germany joins the League of Nations
 - Explanation: First money, then reparations, then security, then the League (1923, 1924, 1925, 1926).
 - Link: [../?via=tutor#stationen](../?via=tutor#stationen)
+
+### Exercise ruhr-handeln
+
+- Task: Describe in your own words what the situation in the Ruhr was like in 1923 and what led people not to work for the occupiers. What would have had to change from outside (through something these people could not decide themselves) for them to act differently?
+- Answer format: type it in their own words, or write it on paper and take a photo of the sheet
+- A good answer has (P1, P2 … as the app names them):
+  - P1 (content) France and Belgium occupied the Ruhr because reparations had not been paid. Source: [/krisen/krisenjahr-1923/#ereignisse](../../../krisen/krisenjahr-1923/#ereignisse)
+  - P2 (content) The government called for passive resistance and paid the wages. Source: [/krisen/krisenjahr-1923/#ereignisse](../../../krisen/krisenjahr-1923/#ereignisse)
+  - P3 (content) Printed money drove up inflation. Source: [/krisen/inflation-1923/#erklaerung](../../../krisen/inflation-1923/#erklaerung)
+  - P4 (content) From outside: without the occupation there would have been no resistance. Source: [/krisen/krisenjahr-1923/#ereignisse](../../../krisen/krisenjahr-1923/#ereignisse)
+- Model answer: French and Belgian troops had occupied the Ruhr because Germany had not paid reparations. Many people did not want to work for foreign troops. The government did not want to give in, called for resistance and went on paying wages. People would have acted differently if the victorious powers had negotiated and adjusted the payments to the strength of the economy earlier, as the Dawes Plan later did. Then the Ruhr would probably not have been occupied.
+- How to help: the app shows the points only after the answer; the child ticks which ones the answer has, and “missing P2, P4” names the others. If you lack the answer, ask the child to paste it or to attach the photo of the sheet. Check point by point, the ticked ones too, and say first what went well. For a missing point, ask a question that leads to it and name its source. Do not give away the model answer before the child has tried again. For a point of form, show with one of the child's sentences how it gets better.
+- Link: [../?via=tutor#ruhr-handeln](../?via=tutor#ruhr-handeln)

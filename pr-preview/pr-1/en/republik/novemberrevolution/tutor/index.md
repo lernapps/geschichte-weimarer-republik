@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Weimar Republic�
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -39,73 +41,79 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The November Revolution 1918”
 
-How the empire ended in 1918 and two republics were proclaimed: with two sources and the first mark of the fever chart.
+How the empire ended in 1918 and two politicians proclaimed two republics. With two speeches as sources and the first point of the fever chart.
 
 ### A question and a timeline
 
 **Key question: How did the empire become a republic within a few days?**
 
-At the end of this page you can describe how the empire ended in 1918 and how the republic was proclaimed. You already know: the war was almost lost, and people were starving.
+In the empire an emperor ruled. A republic has no emperor or king. At the end of this page you can describe how this change happened in 1918. You already know the starting point: the war was almost lost, and people were starving.
 
-Interactive: Timeline of modern times with the section 1918 to 1933. Marked: 1918 revolution, 1919 constitution, 1933 Hitler becomes chancellor. Before: 1914 First World War.
+When in history does the Weimar Republic take place? The timeline shows it.
+
+Interactive: Timeline of modern times with the section 1918 to 1933. Marked: 1918 revolution, 1919 constitution, 1933 Hitler becomes Reich Chancellor. Before: 1914 First World War.
 
 ### From the sailors' revolt to the republic
 
-At the end of October 1918 the war fleet was to sail out once more, although the war was lost. Sailors in Kiel refused the order. Within days the revolt spread to many towns. Everywhere workers and soldiers formed **councils** that took over power on the spot.
+**Sailors refuse the order.** At the end of October 1918 the war fleet was to sail out once more, although the war was lost. The sailors did not want to die in a pointless battle. That is why they refused the order in Kiel.
 
-On 9 November 1918 Chancellor Max von Baden announced the **abdication** of Emperor Wilhelm II. He handed his office to Friedrich Ebert of the SPD. The same afternoon two politicians proclaimed two different republics. Nobody asked the emperor any more: he fled to the Netherlands.
+**The revolt spreads.** Many people had had enough of war and hunger. So within days the revolt reached many towns. Workers and soldiers formed **councils** that took over power on the spot.
 
-- **Armistice**: The agreement to stop fighting before the peace treaty follows.
+**The emperor loses his office.** On 9 November 1918 Reich Chancellor Max von Baden announced the **abdication** of Emperor Wilhelm II. In this way he wanted to calm people down. He handed his office to Friedrich Ebert of the SPD, because people still trusted this workers' party. The emperor had no support left and fled to the Netherlands.
 
-- **Abdication**: When a ruler gives up office or is pushed to do so.
+**Two republics.** The same afternoon two politicians proclaimed two different republics.
 
-- **Councils**: Elected representatives of workers and soldiers who took over tasks of government on the spot in 1918.
+- **Armistice**: The agreement to stop fighting. The peace treaty only follows later.
+
+- **Abdication**: A ruler gives up office, by choice or under pressure.
+
+- **Councils**: Elected representatives of workers and soldiers. In 1918 they took over tasks of government on the spot.
 
 ### Two proclamations, two aims
 
-Picture: Front page of the Berliner Tageblatt of 10 November 1918 with the headline “Der Erfolg der Revolution” (The success of the revolution). Caption: Front page of the Berliner Tageblatt, morning edition of 10 November 1918, with Ebert's proclamation as chancellor.
+Picture: Front page of the Berliner Tageblatt of 10 November 1918 with the headline “Der Erfolg der Revolution” (The success of the revolution). Caption: The front page of the Berliner Tageblatt of 10 November 1918 shows Ebert's appeal as Reich Chancellor.
 
-Source card: newspaper page:
+Source card newspaper page: who made it, when and why?:
 - Question | Answer
 - What? | Front page of a daily newspaper (remains)
 - Who? | Berliner Tageblatt, a liberal newspaper
 - When? | 10 November 1918, a day after the proclamation
 - For whom? | For readers in Berlin and all over Germany
-- Why? | The paper reported the revolution and wanted calm and order.
+- Why? | The paper reported on the revolution and wanted calm and order to return.
 
 > The old and rotten thing, the monarchy, has collapsed. Long live the new. Long live the German republic!
 >
 > – Philipp Scheidemann, Memoirs of a Social Democrat, 1928 (recalling the speech of 9 November 1918), 1928
 
-Source card: Scheidemann:
+Source card Scheidemann: who spoke, to whom and why?:
 - Question | Answer
 - What? | Speech, written down later (tradition)
 - Who? | Philipp Scheidemann, SPD, member of the government
 - When? | 9 November 1918, afternoon; written down 1928
 - For whom? | Crowd in front of the Reichstag, later readers of the memoirs
-- Why? | He wanted to get ahead of the crowd that demanded a socialist republic.
+- Why? | Liebknecht wanted to proclaim a socialist republic in which workers and soldiers decide. Scheidemann wanted to get in ahead of him.
 
 > I proclaim the free socialist republic of Germany, which is to include all tribes and in which there will be no more servants.
 >
 > – Karl Liebknecht, Speech at the Berlin palace, 9 November 1918 (as handed down), 1918
 
-Source card: Liebknecht:
+Source card Liebknecht: who spoke, to whom and why?:
 - Question | Answer
 - What? | Speech, wording handed down (tradition)
-- Who? | Karl Liebknecht, Spartacus League, opponent of the war
+- Who? | Karl Liebknecht, opponent of the war, Spartacus League (a radical left-wing group)
 - When? | 9 November 1918, late afternoon
 - For whom? | Supporters at the Berlin palace
-- Why? | He wanted a republic of workers and soldiers.
+- Why? | He wanted workers and soldiers to govern themselves.
 
 - **Remains**: A source that comes directly from the time and was not made for later readers, for example a law.
 
-- **Tradition**: A source that tells or remembers and was made for later readers, for example memoirs.
+- **Tradition**: A source that tells or remembers for posterity, for example memoirs (a person's own memories of their life).
 
 ### The fever chart begins
 
-Interactive: Fever chart of the republic with five levels from stable to severe crisis. No point entered yet; open is 1918, revolution.
+How serious was the republic's situation? The **fever chart** shows this, and you draw it over all chapters. It ranges from “stable” to “very major crisis”. The first point is still open: the year 1918. Estimate it below.
 
-Over all chapters you draw a **fever chart** of the republic. It shows how serious the situation was: from stable to severe crisis. The open point is 1918. Estimate it below.
+Interactive: Fever chart of the republic with five levels from stable to very major crisis. No point entered yet; open is 1918, revolution.
 
 ### Practice
 
@@ -122,44 +130,44 @@ Over all chapters you draw a **fever chart** of the republic. It shows how serio
 - Task: Scheidemann and Liebknecht proclaimed a republic on the same day. How did their aims differ?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Scheidemann wanted a republic with an elected parliament, Liebknecht a socialist republic of workers and soldiers. – Scheidemann spoke of the “German republic” and meant a parliament. Liebknecht wanted a “socialist republic” without “servants”.
-  - ✗ Scheidemann wanted to replace the emperor with a weaker emperor, Liebknecht wanted to abolish every monarchy. – Neither wanted an emperor any more: Scheidemann himself proclaimed the republic.
-  - ✗ Scheidemann spoke for the sailors' councils, Liebknecht for the new government under Friedrich Ebert. – It was the other way round: Scheidemann belonged to the government under Ebert, Liebknecht opposed it.
-  - ✗ Both wanted the same republic and only spoke at two different places in Berlin. – The place says something about the listeners, but their aims differed: parliament or rule by councils.
+  - ✓ Scheidemann wanted a republic with an elected parliament, Liebknecht a socialist republic of workers and soldiers. – Scheidemann spoke of the “German republic” and meant an elected parliament. Liebknecht wanted a “socialist republic” without “servants”.
+  - ✗ Scheidemann wanted to replace the emperor with a weaker emperor, Liebknecht wanted to abolish every monarchy. – Neither of them wanted an emperor any more: Scheidemann himself proclaimed the republic.
+  - ✗ Scheidemann spoke for the sailors' councils, Liebknecht for the new government under Friedrich Ebert. – It was the other way round: Scheidemann belonged to the government under Ebert. Liebknecht was its opponent.
+  - ✗ Both wanted the same republic and only spoke at two different places in Berlin. – They did not just speak in different places. They wanted different things: a parliament or rule by councils.
 - Solution: Scheidemann wanted a republic with an elected parliament, Liebknecht a socialist republic of workers and soldiers.
-- Explanation: The sources show that the dispute began at once. Parliament or councils was the question of the following weeks.
+- Explanation: So the dispute began at once: should a parliament or the councils decide? That was the question of the following weeks.
 - Link: [../?via=tutor#zwei-republiken](../?via=tutor#zwei-republiken)
 
 ### Exercise wer-spricht
 
-- Task: Scheidemann's speech is only known through his memory of 1928. What does that mean for the source?
+- Task: The version of Scheidemann's speech that you have read comes from his memory of 1928. What does that mean for the source?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It is useful, but the wording may have changed in memory, and he presents himself. – A memory after ten years is a tradition: it can be coloured.
-  - ✗ It is worthless, because politicians always lie. – A later source also tells a lot, for example how Scheidemann wanted the speech to be seen. You only read it carefully.
-  - ✗ It is more exact than a newspaper report of 1918, because Scheidemann was there. – Being there helps, but memory is less sure after years than a note taken on the same day.
-  - ✗ It is an account, because it was written after 1918. – Scheidemann was an eyewitness. His memoirs are a source, but a tradition, not a remnant.
-- Solution: It is useful, but the wording may have changed in memory, and he presents himself.
-- Explanation: Sources are not equally good: who writes when and for whom decides how far you can trust them.
+  - ✓ It is useful, but his memory may have changed the wording, and he presents himself. – Someone who remembers after ten years may colour the story. The source is a tradition.
+  - ✗ It is worthless, because politicians always lie. – A later source also tells a lot, for example how Scheidemann wanted the speech to be seen. You just read it carefully.
+  - ✗ It is more exact than a newspaper report of 1918, because Scheidemann was there. – Being there helps. But after years memory is less reliable than a note taken on the same day.
+  - ✗ It is not a source, because it was written only after 1918. – Scheidemann was an eyewitness. So his memoirs are a source, namely a tradition, not remains.
+- Solution: It is useful, but his memory may have changed the wording, and he presents himself.
+- Explanation: You cannot trust every source equally. What matters is who wrote it, when and for whom.
 - Link: [../?via=tutor#wer-spricht](../?via=tutor#wer-spricht)
 
 ### Exercise reihenfolge
 
 - Task: Put the events of autumn 1918 in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Sailors in Kiel refuse the order, 2. Workers' and soldiers' councils appear in many towns, 3. The chancellor announces the emperor's abdication, 4. Scheidemann proclaims the republic, 5. The new government ends the war with an armistice
-- Explanation: The revolt in Kiel set off the councils. On 9 November the emperor fell, on 11 November 1918 Matthias Erzberger signed the armistice.
+- Solution: 1. Sailors in Kiel refuse the order, 2. Workers' and soldiers' councils appear in many towns, 3. The Reich Chancellor announces the emperor's abdication, 4. Scheidemann proclaims the republic, 5. The new government ends the war with an armistice
+- Explanation: The revolt in Kiel led to the councils. On 9 November the emperor fell. On 11 November 1918 Matthias Erzberger signed the armistice.
 - Link: [../?via=tutor#reihenfolge](../?via=tutor#reihenfolge)
 
 ### Exercise stufe-1918
 
-- Task: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation in Ende 1918?
+- Task: The fever chart has five levels from stable to very major crisis. How serious was the republic's situation at the end of 1918?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ tense: the war was over and the situation calmed quickly. – Hunger, councils and armed men remained; things did not calm quickly.
-  - ✗ crisis: the government stood firm and the administration worked as before. – Power was disputed, which is more than a simple crisis.
-  - ✓ major crisis: the emperor was gone, power was disputed and many carried arms. – The situation was serious, and yet there was a government under Ebert.
-  - ✗ severe crisis: the state had collapsed and nobody governed any more. – There was a government under Ebert and a working administration.
+  - ✗ tense: the war was over and the situation calmed quickly. – Hunger, councils and armed groups remained. Things did not calm down quickly.
+  - ✗ crisis: the government stood firm and the administration worked as before. – Who should govern was disputed. That is more than a simple crisis.
+  - ✓ major crisis: the emperor was gone, power was disputed and many carried arms. – The situation was serious, but there was a government under Ebert.
+  - ✗ very major crisis: the state had collapsed and nobody governed any more. – There was a government under Ebert, and the administration kept working.
 - Solution: major crisis: the emperor was gone, power was disputed and many carried arms.
-- Explanation: The level is a judgement; you give reasons from what the page shows.
+- Explanation: The level is your judgement. Give reasons from what this page shows.
 - Link: [../?via=tutor#stufe-1918](../?via=tutor#stufe-1918)

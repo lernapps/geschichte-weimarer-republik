@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Weimar Republic�
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -47,19 +49,23 @@ Who fought the republic from the right and the left: stab-in-the-back myth, Kapp
 
 Note: This page speaks of political murders.
 
-At the end of this page you can explain how enemies from the right and the left fought against democracy, for example with the stab-in-the-back myth. You already know: many Germans rejected the Treaty of Versailles, and the revolution had split society.
+At the end you can explain how the right and the left fought democracy. You know: many rejected the Treaty of Versailles, and the revolution had divided the country.
+
+When did this happen? The timeline shows it.
 
 Interactive: Timeline of modern times with the section 1920 to 1929. Marked: 1920 Kapp putsch, 1923 crisis year, 1924 Dawes Plan.
 
 ### Enemies on the right
 
-Enemies on the right wanted to fight the republic and its politicians. They spread the **stab-in-the-back myth**: the army had not been beaten in the war but “stabbed in the back” by revolutionaries and politicians. That is not true. The army command itself had demanded the armistice in autumn 1918 because it could no longer win.
+**On the right** many wanted a strong state like the Empire. They blamed the politicians for defeat and the Treaty of Versailles and spread the **stab-in-the-back myth**. Yet the army command, the leadership of the army, had demanded the armistice in 1918 because it could no longer win.
 
-In March 1920 Freikorps under General von Lüttwitz occupied Berlin and proclaimed Wolfgang Kapp chancellor. The government fled. Trade unions and workers called a general strike, and the **Kapp putsch** collapsed after a few days.  Right-wing assassins murdered politicians of the republic, Matthias Erzberger in 1921 and Walther Rathenau in 1922.
+**Putsch.** Because of the Treaty of Versailles the army had to become smaller. So Freikorps, armed bands of former soldiers, were to be disbanded too. In protest, in March 1920 some occupied Berlin under General von Lüttwitz and proclaimed Wolfgang Kapp, one of their allies, Reich Chancellor. The government fled because its army, the Reichswehr, did not protect it. Workers and trade unions went on strike. Without transport, power and administration the putschists could not govern: the **Kapp putsch** failed.
 
-- **Stab-in-the-back myth**: The false claim that the German army was undefeated in 1918 and betrayed by politicians and revolutionaries.
+**Murders.** Right-wing assassins saw politicians as traitors. In 1921 they murdered Matthias Erzberger, who had signed the armistice, in 1922 Foreign Minister Walther Rathenau. They also hated him because he was Jewish.
 
-- **General strike**: A strike in which almost all workers of a country take part and all life stands still.
+- **Stab-in-the-back myth**: The false claim that the army was not beaten in 1918 but “stabbed in the back” by politicians and revolutionaries.
+
+- **General strike**: A strike of almost all workers of a country that brings life to a halt.
 
 - Exercise `heer-waffenstillstand` (below)
 
@@ -69,7 +75,7 @@ In March 1920 Freikorps under General von Lüttwitz occupied Berlin and proclaim
 >
 > – Paul von Hindenburg, Statement before the inquiry committee of the National Assembly, 18 November 1919, 1919
 
-Source card: Hindenburg's statement:
+Source card: who said this about the stab in the back, and why?:
 - Question | Answer
 - What? | Statement before a committee (remains)
 - Who? | Paul von Hindenburg, until 1919 head of the army command
@@ -81,27 +87,27 @@ Source card: Hindenburg's statement:
 >
 > – Joseph Wirth, Reichstag speech after the murder of Walther Rathenau, 25 June 1922, 1922
 
-Source card: Wirth's speech:
+Source card: who gave a warning after Rathenau’s murder, and against what?:
 - Question | Answer
 - What? | Speech in parliament (remains)
-- Who? | Joseph Wirth, chancellor, Centre Party
+- Who? | Joseph Wirth, Reich Chancellor, Centre Party
 - When? | 25 June 1922, a day after the murder of Rathenau
 - For whom? | For the members and the public
 - Why? | He wanted to warn of the danger from the right and to defend the republic.
 
 ### Enemies on the left
 
-There were enemies on the left too. The **KPD** wanted a council republic on the model of Soviet Russia instead of the republic. It called several times for uprisings, for example in central Germany in 1921 and in Hamburg in 1923. The uprisings failed. The republic answered with police and the Reichswehr. Against the right it often acted more mildly.
+**On the left** the **KPD** wanted a council republic like Soviet Russia, where workers' councils govern. Many poor workers were disappointed with the revolution. Uprisings in central Germany (1921) and Hamburg (1923) were crushed by police and Reichswehr. Against offenders on the right the republic often acted more mildly than against those on the left, because many judges and officers were loyal to the Empire.
 
-A KPD election poster of 1924 promised higher wages, the eight-hour day and bread for hungry children. You can find it at the [Stuttgart State Library](http://digital.wlb-stuttgart.de/purl/kxp192836103X). We do not show it: it is probably still protected by copyright.
+In 1924 the KPD promised higher wages, the eight-hour day and bread for children ([poster](http://digital.wlb-stuttgart.de/purl/kxp192836103X)). We do not show it for copyright reasons.
 
-- **KPD**: The Communist Party of Germany, founded 1918/19; it wanted a council republic on the Soviet model.
+- **KPD**: The Communist Party of Germany, founded 1918/19.
 
 ### The fever chart: 1920
 
-Interactive: Fever chart: 1918 major crisis, 1919 crisis. Open is 1920, Kapp putsch.
+How serious was the situation in 1920? The chart shows the years before.
 
-The chart shows 1918 and 1919. Now estimate 1920: the Kapp putsch.
+Interactive: Fever chart: 1918 major crisis, 1919 crisis. Open is 1920, Kapp putsch.
 
 ### Practice
 
@@ -127,8 +133,8 @@ The chart shows 1918 and 1919. Now estimate 1920: the Kapp putsch.
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ He wanted to shift the blame for defeat from the army onto others. – The army had lost the war. The myth made the republic the scapegoat.
-  - ✗ He wanted to report exactly how the front collapsed in autumn 1918. – He himself had demanded the armistice, which the myth ignores.
-  - ✗ He wanted to convince the Allies to soften the Treaty of Versailles. – He spoke before a German committee, not the Allies, and the treaty was already signed.
+  - ✗ He wanted to report exactly how the front collapsed in autumn 1918. – He himself had demanded the armistice. The myth hides this.
+  - ✗ He wanted to win over the victors to soften the Treaty of Versailles. – He spoke before a German committee, not the victors, and the treaty was already signed.
   - ✗ He wanted to thank an English general for help in the war. – The “English general” is only a quotation he used for his claim.
 - Solution: He wanted to shift the blame for defeat from the army onto others.
 - Explanation: A source shows its author's view and aim: Hindenburg defended the army.
@@ -149,7 +155,7 @@ The chart shows 1918 and 1919. Now estimate 1920: the Kapp putsch.
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ By a general strike of trade unions and workers. – Without transport, electricity and administration the putschists could not govern.
   - ✗ The Reichswehr put it down by force of arms. – The Reichswehr held back: “troops do not fire on troops”.
-  - ✗ The Allies threatened a new war. – It was an internal crisis; the Allies did not step in.
+  - ✗ The victorious powers threatened a new war. – It was a crisis inside Germany; the victorious powers did not step in.
   - ✗ Kapp gave up because the election was lost. – There was no election but a putsch.
 - Solution: By a general strike of trade unions and workers.
 - Explanation: Without the workers the republic might not have survived 1920. The Reichswehr did not protect it.
@@ -157,13 +163,13 @@ The chart shows 1918 and 1919. Now estimate 1920: the Kapp putsch.
 
 ### Exercise stufe-1920
 
-- Task: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation in 1920?
+- Task: The fever chart has five levels from stable to very major crisis. How serious was the republic's situation in 1920?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ tense: the putsch was soon over and changed hardly anything. – The government had to leave Berlin: that changed a lot.
-  - ✗ crisis: the putsch only affected Berlin and the army put it down quickly. – The Reichswehr did not put it down; a general strike did.
-  - ✓ major crisis: the government had to leave Berlin and a strike ended the putsch. – The republic was driven out and saved, but not by its army.
-  - ✗ severe crisis: the republic had fallen and a military government ruled. – The government returned; there was no military government.
+  - ✗ crisis: the putsch only affected Berlin and the Reichswehr put it down quickly. – The Reichswehr did not put it down; a general strike did.
+  - ✓ major crisis: the government had to leave Berlin and a strike ended the putsch. – The government had to flee. The republic was saved, but not by its army.
+  - ✗ very major crisis: the republic had fallen and a military government ruled. – The government returned; there was no military government.
 - Solution: major crisis: the government had to leave Berlin and a strike ended the putsch.
 - Explanation: The level is a judgement; you give reasons from what the page shows.
 - Link: [../?via=tutor#stufe-1920](../?via=tutor#stufe-1920)

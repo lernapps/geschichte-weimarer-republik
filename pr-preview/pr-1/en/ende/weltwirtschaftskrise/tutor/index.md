@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Weimar Republic�
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -39,31 +41,35 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The Great Depression”
 
-How the stock crash of 1929 led to mass unemployment and hardship in Germany.
+How the stock market crash of 1929 led to mass unemployment and hardship in Germany.
 
 ### The loans stop
 
-**Key question: How did a crash on the stock exchange in New York lead to hardship and hunger in Germany?**
+**Key question: How did a stock market crash in New York lead to hardship and hunger in Germany?**
 
 Note: This page and the next ones deal with hardship, political violence and the end of a democracy.
 
-At the end of this page you can explain how the Great Depression from 1929 led to mass unemployment and hardship in Germany. You already know: the economy lived on loans from the USA.
+You already know: the German economy lived on loans from the USA. At the end of this page you can explain why so many people in Germany therefore lost their jobs and fell into hardship from 1929. This Great Depression hit many countries.
+
+When did this happen? The timeline shows the years of the crisis and the end of the republic.
 
 Interactive: Timeline of modern times with the section 1929 to 1933.
 
 ### From the stock crash to mass unemployment
 
-In October 1929 share prices collapsed on the stock exchange in New York. American banks needed money and demanded their short-term loans back from Germany. German firms could not invest any more, and many went bankrupt. In 1932 industry made about 40 in 100 goods less than in 1929. In 1931 there was also a banking crisis: savers withdrew their money and some banks collapsed.
+**The stock market crash.** In October 1929 share prices collapsed on the stock exchange in New York. The American banks now needed money themselves. So they demanded their short-term loans back from Germany.
 
-The number of **unemployed** rose from about 1.9 million in 1929 to about 5.6 million in 1932 (yearly average). That was about one in three workers. Unemployment insurance paid only for a short time, after that there was welfare, often very little.
+**The firms.** Without this money German firms could no longer invest, and many went bankrupt. In 1932 industry made about 40 in 100 goods less than in 1929. In 1931 a banking crisis followed: lenders withdrew loans, large firms went bankrupt and a big bank collapsed. Then many savers took out their money.
 
-**Paul** (son, invented): He loses his job in a factory in 1931 and stands for hours in front of the employment office.
+**The people.** Those who could sell less dismissed workers. The number of **unemployed** rose from about 1.9 million in 1929 to about 5.6 million in 1932 (yearly average). That was about one in three workers. Unemployment insurance paid for some months. After that there was a smaller crisis benefit, in the end often only welfare, a very small support. Unlike in 1923, prices did not rise: prices and wages fell.
+
+**Paul** (son, invented) loses his job in a factory in 1931. Now he stands for hours in front of the employment office, because he urgently wants to earn money again.
 
 - **Great Depression**: The worldwide economic crisis from 1929, with mass unemployment and poverty.
 
 - **Unemployment**: People who want and are able to work but cannot find a job.
 
-Unemployed in Germany (yearly average, statistics):
+How many people had no job from 1929 to 1932? (yearly average, statistics):
 - Year | Unemployed
 - 1929 | about 1.9 million
 - 1930 | about 3.1 million
@@ -72,9 +78,9 @@ Unemployed in Germany (yearly average, statistics):
 
 ### The fever chart: 1929
 
-Interactive: Fever chart: 1924 tense, 1926 stable. Open is 1929, stock crash.
+How serious was the situation in 1929 compared with earlier years? The fever chart shows how the republic was doing up to 1926. Then estimate the year 1929 yourself.
 
-The chart shows the years up to 1926. Now estimate 1929.
+Interactive: Fever chart: 1924 tense, 1926 stable. Open is 1929, stock crash.
 
 ### Practice
 
@@ -90,12 +96,12 @@ The chart shows the years up to 1926. Now estimate 1929.
 
 ### Exercise faktor
 
-- Task: The number of unemployed rose from about 1.9 million (1929) to about 5.6 million (1932). By what factor did it rise? Round to one decimal place.
+- Task: The number of unemployed rose from about 1.9 million (1929) to about 5.6 million (1932). How many times as high was it at the end? Round to one decimal place.
 - Answer format: type a number
 - Solution: 2.9 (allowed difference: 0.2)
 - Explanation: 5.6 divided by 1.9 is about 2.9: almost three times.
 - Typical mistakes and what the app says:
-  - 3.7: That is the difference in millions. The question asks for the multiple, so divide.
+  - 3.7: That is the difference in millions. The question asks how many times as high the number was: divide.
 - Link: [../?via=tutor#faktor](../?via=tutor#faktor)
 
 ### Exercise wwk-inflation
@@ -103,7 +109,7 @@ The chart shows the years up to 1926. Now estimate 1929.
 - Task: The Great Depression brought inflation to Germany with quickly rising prices, as in 1923.
 - Answer format: choose “true” or “false”
 - Solution: The statement is false.
-- Explanation: It was the other way round: prices and wages fell and many lost their jobs.
+- Explanation: It was the other way round: prices and wages fell, and many lost their jobs.
 - Link: [../?via=tutor#wwk-inflation](../?via=tutor#wwk-inflation)
 
 ### Exercise kette-wwk
@@ -113,28 +119,28 @@ The chart shows the years up to 1926. Now estimate 1929.
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ American banks called in short-term loans, German firms lost money and workers were laid off. – The Dawes Plan had made the flow of these loans possible.
   - ✗ The Reichsbank printed money again, and the inflation of 1923 returned. – The crisis of 1929 brought no inflation but falling prices and unemployment.
-  - ✗ The victorious powers raised the reparations until firms had to close. – Reparations had been lowered and in effect ended in 1932.
+  - ✗ The victorious powers raised the reparations until firms had to close. – Reparations had been rearranged and in effect ended in 1932.
   - ✗ The workers went on strike for months and the firms stood idle. – Workers were laid off; they did not strike.
 - Solution: American banks called in short-term loans, German firms lost money and workers were laid off.
-- Explanation: The link to the world economy made Germany vulnerable.
+- Explanation: Germany was linked to the world economy. That is why the crisis could hit it so easily.
 - Link: [../?via=tutor#kette-wwk](../?via=tutor#kette-wwk)
 
 ### Exercise folge
 
-- Task: Which result of the hardship later had the greatest political weight?
+- Task: Which result of the hardship was later most important for politics?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Many people lost trust in the parties of the republic and voted for parties that promised help radically. – Hardship and fear made voters open to simple promises.
+  - ✓ Many people no longer trusted the parties of the republic and voted for parties that promised radical help. – People in hardship and fear listen more readily to simple promises.
   - ✗ People moved to the country in large numbers and did not vote there at all. – Turnout rose to over 80 in 100.
   - ✗ The parties of the republic quickly agreed on a joint plan against the crisis. – That was exactly what did not work, as you see on the next page.
   - ✗ The emperor was brought back because people wished for the old days. – There was no return of the emperor.
-- Solution: Many people lost trust in the parties of the republic and voted for parties that promised help radically.
-- Explanation: Economic hardship becomes political: it helps those who offer simple answers.
+- Solution: Many people no longer trusted the parties of the republic and voted for parties that promised radical help.
+- Explanation: Hardship changes politics: it helps those who offer simple answers.
 - Link: [../?via=tutor#folge](../?via=tutor#folge)
 
 ### Exercise stufe-1929
 
-- Task: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation in 1929?
+- Task: The fever chart has five levels from stable to very major crisis. How serious was the republic's situation in 1929?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ stable: the economy kept growing and the government had a majority. – The stock crash set off the withdrawal of loans.
@@ -142,5 +148,5 @@ The chart shows the years up to 1926. Now estimate 1929.
   - ✓ crisis: the stock crash set off the withdrawal of loans and first layoffs. – The fall began; on a yearly average it was still about 1.9 million unemployed.
   - ✗ major crisis: millions were unemployed and the government had no majority. – That fits 1930 and later better; in 1929 it was only beginning.
 - Solution: crisis: the stock crash set off the withdrawal of loans and first layoffs.
-- Explanation: The level is a judgement; you give reasons from what the page shows.
+- Explanation: The level is a judgement. You give reasons from what the page shows.
 - Link: [../?via=tutor#stufe-1929](../?via=tutor#stufe-1929)

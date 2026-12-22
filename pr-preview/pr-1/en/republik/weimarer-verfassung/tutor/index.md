@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Weimar Republic�
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -39,21 +41,29 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “The Weimar Constitution”
 
-Who decided in Weimar and where the constitution had weaknesses: with a diagram and Article 48.
+Who decided in the Weimar Republic and where the constitution had weaknesses. With a diagram and Article 48.
 
-### Who decides in Weimar?
+### Who decides in the Weimar Republic?
 
 **Key question: How was the first German democracy built, and where were its weaknesses?**
 
-At the end of this page you can explain strengths and weaknesses of the Weimar constitution. You already know: the National Assembly met in Weimar in 1919 because Berlin was not safe.
+A constitution sets out how a state is built and who may do what. At the end of this page you can explain strengths and weaknesses of the Weimar constitution.
 
-Interactive: Diagram of the Weimar constitution: The voters elect the Reichstag and the Reich President. The Reich President appoints and dismisses the Chancellor and dissolves the Reichstag. The Reichstag can topple the Chancellor. The Reich President issues emergency decrees under Article 48; the Reichstag can cancel them.
+You already know: the National Assembly met in Weimar. Because Berlin was too unsafe, it wrote the constitution there in 1919.
+
+Who elects whom, and who can take power away from whom? The diagram shows it.
+
+Interactive: Diagram of the Weimar constitution: The voters elect the Reichstag and the Reich President. The Reich President appoints and dismisses the Reich Chancellor and dissolves the Reichstag. The Reichstag can topple the Reich Chancellor. The Reich President issues emergency decrees under Article 48; the Reichstag can cancel them.
 
 ### Reading the diagram
 
-The constitution of 11 August 1919 made the people the source of power (Article 1). Men and women from age 20 elected the **Reichstag**, the parliament. They also elected the **Reich President** for seven years. The Reich President appointed the chancellor, but the chancellor needed the confidence of the Reichstag.
+**Power comes from the people.** This is what Article 1 of the constitution of 11 August 1919 says. Men and women from age 20 elected the **Reichstag**, the parliament. They also elected the **Reich President**, the head of state, for seven years.
 
-Two rules were risky. With **Article 48** the Reich President could issue emergency decrees, that is laws without the Reichstag. And the Reichstag could topple a chancellor without a new chancellor being ready. The Reichstag often held many small parties because there was no minimum share of votes.
+**Who governs?** The Reich President appointed the Reich Chancellor, the head of the government. But the Reich Chancellor needed the confidence of the Reichstag.
+
+**First danger: Article 48.** In a crisis the state was to be able to act quickly. So the Reich President was allowed to issue emergency decrees. They worked like laws although the Reichstag had not voted on them.
+
+**Second danger: quarrels in the Reichstag.** Every vote was to count. So a party got seats according to its share of the votes (proportional representation). Very small parties got in too, because there was no minimum share. But many parties often found it hard to agree. The Reichstag could also topple a Reich Chancellor without agreeing on a successor.
 
 > The German Reich is a republic. State power comes from the people.
 >
@@ -63,23 +73,23 @@ Two rules were risky. With **Article 48** the Reich President could issue emerge
 >
 > – Weimarer Reichsverfassung, Article 48, paragraphs 2 and 3 (shortened), 1919
 
-Source card: Article 48:
+Source card Article 48: who passed it, when and why?:
 - Question | Answer
 - What? | Article of the constitution, a legal text (remains)
 - Who? | The National Assembly, 1919
 - When? | Passed in July, signed on 11 August 1919
 - For whom? | For all authorities, the Reich President and the people
-- Why? | The state was to be able to act in uprisings.
+- Why? | The state was to be able to act during uprisings as well.
 
-- **Reichstag**: The parliament of the German Reich, elected every four years.
+- **Reichstag**: The parliament of the German Reich, elected for four years.
 
-- **Emergency decree**: An order of the Reich President under Article 48 that works like a law without the Reichstag agreeing.
+- **Emergency decree**: An order of the Reich President under Article 48. It works like a law, even without the Reichstag's agreement.
 
 ### The fever chart: 1919
 
-Interactive: Fever chart: 1918 revolution at level major crisis. Open is 1919, constitution.
+How serious was the situation in 1919? The fever chart shows a major crisis for 1918. Now the constitution has been passed. Estimate the year 1919 below.
 
-The chart shows 1918 as a major crisis. Now estimate 1919: the constitution has been passed.
+Interactive: Fever chart: 1918 revolution at level major crisis. Open is 1919, constitution.
 
 ### Practice
 
@@ -93,23 +103,23 @@ The chart shows 1918 as a major crisis. Now estimate 1919: the constitution has 
 
 ### Exercise kanzler
 
-- Task: Under the constitution the Reich President wanted to dismiss the chancellor. What was he allowed to do?
+- Task: The Reich President wanted to dismiss the Reich Chancellor. What did the constitution allow him to do?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ He could dismiss him and appoint another, even without asking the Reichstag. – Article 53 allowed that. Only the new chancellor needed the confidence of the Reichstag (Article 54).
-  - ✗ He could only dismiss him if the Reichstag had agreed by a majority. – The constitution did not demand such agreement. That was an excess of power for the President.
-  - ✗ He could not, because the chancellor was elected by the people. – The people elected the Reichstag and the President, not the chancellor.
+  - ✓ He could dismiss him and appoint another, even without asking the Reichstag. – Article 53 allowed that. Only the new Reich Chancellor needed the confidence of the Reichstag (Article 54).
+  - ✗ He could only dismiss him if the Reichstag had agreed by a majority. – The constitution demanded no agreement. So the Reich President had a lot of power here.
+  - ✗ He could not, because the Reich Chancellor was elected by the people. – The people elected the Reichstag and the Reich President, not the Reich Chancellor.
   - ✗ He could only do it with the agreement of the Reichsrat, the representation of the states. – The Reichsrat had no say in this.
 - Solution: He could dismiss him and appoint another, even without asking the Reichstag.
-- Explanation: The President had a lot of power over the government. That mattered later.
+- Explanation: So the Reich President had a lot of power over the government. That became important later.
 - Link: [../?via=tutor#kanzler](../?via=tutor#kanzler)
 
 ### Exercise artikel
 
-- Task: Match each rule to the organ that uses it.
+- Task: Match each rule to the office or body it applies to.
 - Answer format: match each item on the left with one on the right
-- Solution: Election every four years, proportional – Reichstag; Election every seven years, can dissolve the Reichstag – Reich President; Needs the confidence of the Reichstag – Chancellor
-- Explanation: The tasks are in the diagram: who is elected, who appoints and who needs confidence.
+- Solution: Election every four years, proportional – Reichstag; Election every seven years, can dissolve the Reichstag – Reich President; Needs the confidence of the Reichstag – Reich Chancellor
+- Explanation: The diagram shows who is elected, who appoints and who needs confidence.
 - Link: [../?via=tutor#artikel](../?via=tutor#artikel)
 
 ### Exercise schwaeche
@@ -117,23 +127,23 @@ The chart shows 1918 as a major crisis. Now estimate 1919: the constitution has 
 - Task: Which sentence describes a weakness of the constitution that later endangered the republic?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The Reich President could govern with emergency decrees even if the Reichstag did not agree. – Article 48 gave the President a means to bypass parliament.
+  - ✓ The Reich President could govern with emergency decrees, even without the Reichstag's agreement. – With Article 48 the Reich President could govern past parliament.
   - ✗ Women could vote but not be elected. – Women could do both.
-  - ✗ The Reichstag was only elected every ten years, so politics was slow. – It was four years.
-  - ✗ The people had no right to elect the President. – The people elected the President directly.
-- Solution: The Reich President could govern with emergency decrees even if the Reichstag did not agree.
-- Explanation: Strong powers of the President and many small parties weakened parliament.
+  - ✗ The Reichstag was only elected every ten years, so politics was slow. – The Reichstag was elected every four years.
+  - ✗ The people had no right to elect the Reich President. – The people elected the Reich President directly.
+- Solution: The Reich President could govern with emergency decrees, even without the Reichstag's agreement.
+- Explanation: The strong Reich President and many small parties weakened parliament.
 - Link: [../?via=tutor#schwaeche](../?via=tutor#schwaeche)
 
 ### Exercise stufe-1919
 
-- Task: The fever chart has five levels from stable to severe crisis. Which levels are defensible for 1919?
+- Task: The fever chart has five levels from stable to very major crisis. Which levels can be justified for 1919?
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ stable: with the constitution the republic had solved its problems. – A constitution alone solves neither hardship nor hostility.
+  - ✗ stable: with the constitution the republic had solved its problems. – A constitution alone ends neither hardship nor hostility.
   - ✗ tense: there was dispute, but no uprisings and no great burdens. – There were uprisings, and the Treaty of Versailles was signed.
-  - ✓ crisis: the constitution stood, but uprisings, hardship and Versailles weighed on the republic. – Defensible: there was a constitution and at the same time heavy burdens.
-  - ✓ major crisis: uprisings, murders and the peace treaty shook the country. – Also defensible: whoever weighs the violence and the treaty heavily gets here.
+  - ✓ crisis: the constitution stood, but uprisings, hardship and Versailles weighed on the republic. – This can be justified: there was a constitution and at the same time heavy burdens.
+  - ✓ major crisis: uprisings, murders and the peace treaty shook the country. – This too can be justified: then the violence and the treaty count most for you.
 - Solution: crisis: the constitution stood, but uprisings, hardship and Versailles weighed on the republic.; major crisis: uprisings, murders and the peace treaty shook the country.
-- Explanation: The level is a judgement; you give reasons from what the page shows.
+- Explanation: The level is your judgement. Give reasons from what this page shows.
 - Link: [../?via=tutor#stufe-1919](../?via=tutor#stufe-1919)

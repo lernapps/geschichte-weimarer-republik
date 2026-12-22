@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Die Weimarer R
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -45,21 +47,25 @@ Wer die Republik von rechts und links bekämpfte: Dolchstoßlegende, Kapp-Putsch
 
 **Leitfrage: Wer kämpfte gegen die Weimarer Republik, und womit?**
 
-Hinweis: Diese Seite spricht von politischen Morden.
+Hinweis: Es geht um politische Morde.
 
-Am Ende dieser Seite kannst du erklären, wie Gegner von rechts und links gegen die Demokratie kämpften, zum Beispiel mit der Dolchstoßlegende. Du weißt schon: Viele Deutsche lehnten den Versailler Vertrag ab, und die Revolution hatte die Gesellschaft gespalten.
+Am Ende kannst du erklären, wie Rechte und Linke die Demokratie bekämpften.
+
+Der Zeitstrahl zeigt, wann.
 
 Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1920 bis 1929. Eingetragen: 1920 Kapp-Putsch, 1923 Krisenjahr, 1924 Dawes-Plan.
 
 ### Feinde von rechts
 
-Rechte Gegner wollten die Republik und ihre Politiker bekämpfen. Sie verbreiteten die **Dolchstoßlegende**: Das Heer sei im Krieg nicht besiegt worden, sondern von Revolutionären und Politikern „von hinten erdolcht“ worden. Das stimmt nicht. Die Oberste Heeresleitung selbst hatte im Herbst 1918 den Waffenstillstand verlangt, weil sie nicht mehr siegen konnte.
+**Rechts** wollten viele einen starken Staat wie das Kaiserreich. Sie gaben den Politikern die Schuld an Niederlage und Versailler Vertrag und verbreiteten die **Dolchstoßlegende**. Dabei hatte die Oberste Heeresleitung, die Führung des Heeres, 1918 selbst den Waffenstillstand verlangt, weil sie nicht mehr siegen konnte.
 
-Im März 1920 besetzten Freikorps unter General von Lüttwitz Berlin und riefen Wolfgang Kapp zum Kanzler aus. Die Regierung floh. Gewerkschaften und Arbeiter riefen den Generalstreik aus, und der **Kapp-Putsch** brach nach wenigen Tagen zusammen.  Rechte Attentäter ermordeten Politiker der Republik, 1921 Matthias Erzberger und 1922 Walther Rathenau.
+**Putsch.** Wegen des Versailler Vertrags musste das Heer kleiner werden. Deshalb sollten auch Freikorps, bewaffnete Trupps früherer Soldaten, aufgelöst werden. Aus Protest besetzten einige im März 1920 unter General von Lüttwitz Berlin und riefen ihren Verbündeten Wolfgang Kapp zum Reichskanzler aus. Die Regierung floh, weil ihr Heer, die Reichswehr, sie nicht schützte. Arbeiter und Gewerkschaften streikten. Ohne Verkehr, Strom und Verwaltung konnten die Putschisten nicht regieren: Der **Kapp-Putsch** scheiterte.
 
-- **Dolchstoßlegende**: Die falsche Behauptung, das deutsche Heer sei 1918 unbesiegt gewesen und von Politikern und Revolutionären verraten worden.
+**Morde.** Rechte Attentäter hielten Politiker für Verräter. 1921 ermordeten sie Matthias Erzberger, der den Waffenstillstand unterschrieben hatte, 1922 Außenminister Walther Rathenau. Rathenau hassten sie auch, weil er Jude war.
 
-- **Generalstreik**: Ein Streik, an dem fast alle Arbeiter eines Landes teilnehmen und das ganze Leben still steht.
+- **Dolchstoßlegende**: Die falsche Behauptung, das Heer sei 1918 nicht besiegt, sondern von Politikern und Revolutionären „von hinten erdolcht“ worden.
+
+- **Generalstreik**: Ein Streik fast aller Arbeiter eines Landes, der das Leben lahmlegt.
 
 - Aufgabe `heer-waffenstillstand` (unten)
 
@@ -69,19 +75,19 @@ Im März 1920 besetzten Freikorps unter General von Lüttwitz Berlin und riefen 
 >
 > – Paul von Hindenburg, Aussage vor dem Untersuchungsausschuss der Nationalversammlung, 18. November 1919, 1919
 
-Quellenkärtchen: Hindenburgs Aussage:
+Quellenkärtchen: Wer sagte das über den Dolchstoß, und wozu?:
 - Frage | Antwort
 - Was? | Aussage vor einem Ausschuss (Überrest)
 - Wer? | Paul von Hindenburg, bis 1919 Chef der Obersten Heeresleitung
 - Wann? | 18. November 1919, ein Jahr nach der Revolution
 - Für wen? | Für den Ausschuss und die Zeitungen
-- Warum? | Die Aussage lenkte die Schuld an der Niederlage von der Armee auf die Politiker.
+- Warum? | Die Aussage schob die Schuld an der Niederlage vom Heer auf die Politiker.
 
 > Da steht der Feind, der sein Gift in die Wunden eines Volkes träufelt. – Da steht der Feind – und darüber ist kein Zweifel: Dieser Feind steht rechts!
 >
 > – Joseph Wirth, Reichstagsrede nach dem Mord an Walther Rathenau, 25. Juni 1922, 1922
 
-Quellenkärtchen: Wirths Rede:
+Quellenkärtchen: Wer warnte nach dem Mord an Rathenau, und wovor?:
 - Frage | Antwort
 - Was? | Rede im Parlament (Überrest)
 - Wer? | Joseph Wirth, Reichskanzler, Zentrum
@@ -91,17 +97,17 @@ Quellenkärtchen: Wirths Rede:
 
 ### Feinde von links
 
-Auch links gab es Gegner. Die **KPD** wollte statt der Republik eine Räterepublik nach dem Vorbild Sowjetrusslands. Sie rief mehrfach zu Aufständen auf, zum Beispiel 1921 in Mitteldeutschland und 1923 in Hamburg. Die Aufstände scheiterten. Die Republik antwortete mit Polizei und Reichswehr. Gegen rechts ging sie dagegen oft milder vor.
+**Links** wollte die **KPD** eine Räterepublik wie in Sowjetrussland: Arbeiterräte sollten regieren. Viele arme Arbeiter waren enttäuscht von der Revolution. Aufstände in Mitteldeutschland (1921) und Hamburg (1923) scheiterten an Polizei und Reichswehr. Gegen rechte Täter ging die Republik oft milder vor als gegen linke, weil viele Richter und Offiziere am Kaiserreich hingen.
 
-Ein KPD-Wahlplakat von 1924 versprach höhere Löhne, den Achtstundentag und Brot für hungernde Kinder. Du findest es bei der [Landesbibliothek Stuttgart](http://digital.wlb-stuttgart.de/purl/kxp192836103X). Wir zeigen es nicht: Es ist vermutlich noch urheberrechtlich geschützt.
+Die KPD versprach 1924 höhere Löhne, den Achtstundentag und Brot für Kinder ([Plakat](http://digital.wlb-stuttgart.de/purl/kxp192836103X)). Wir zeigen es aus Urheberrechtsgründen nicht.
 
-- **KPD**: Die Kommunistische Partei Deutschlands, gegründet 1918/19; sie wollte eine Räterepublik nach sowjetischem Vorbild.
+- **KPD**: Die Kommunistische Partei Deutschlands, gegründet 1918/19.
 
 ### Die Fieberkurve: 1920
 
-Interaktiv: Fieberkurve: 1918 große Krise, 1919 Krise. Offen ist 1920, Kapp-Putsch.
+Wie ernst war die Lage 1920? Die Kurve zeigt die Jahre davor.
 
-Die Kurve zeigt 1918 und 1919. Schätze jetzt 1920: den Kapp-Putsch.
+Interaktiv: Fieberkurve: 1918 große Krise, 1919 Krise. Offen ist 1920, Kapp-Putsch.
 
 ### Übung
 
@@ -126,11 +132,11 @@ Die Kurve zeigt 1918 und 1919. Schätze jetzt 1920: den Kapp-Putsch.
 - Aufgabe: Was wollte Hindenburg mit seiner Aussage über den „Dolchstoß“ erreichen?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er wollte die Armee entlasten und die Schuld an der Niederlage anderen geben. – Die Armee hatte den Krieg verloren. Die Legende machte die Republik zum Sündenbock.
-  - ✗ Er wollte genau berichten, wie die Front im Herbst 1918 zusammengebrochen war. – Er selbst hatte den Waffenstillstand verlangt, was die Legende ausblendet.
-  - ✗ Er wollte die Alliierten überzeugen, den Versailler Vertrag zu mildern. – Er sprach vor einem deutschen Ausschuss, nicht vor den Alliierten, und der Vertrag war schon unterzeichnet.
+  - ✓ Er wollte das Heer entlasten und die Schuld an der Niederlage anderen geben. – Das Heer hatte den Krieg verloren. Die Legende machte die Republik zum Sündenbock.
+  - ✗ Er wollte genau berichten, wie die Front im Herbst 1918 zusammengebrochen war. – Er selbst hatte den Waffenstillstand verlangt. Das verschweigt die Legende.
+  - ✗ Er wollte die Siegermächte überzeugen, den Versailler Vertrag zu mildern. – Er sprach vor einem deutschen Ausschuss, nicht vor den Siegern, und der Vertrag war schon unterschrieben.
   - ✗ Er wollte einem englischen General für seine Hilfe im Krieg danken. – Der „englische General“ ist nur ein Zitat, das er für seine Behauptung benutzte.
-- Lösung: Er wollte die Armee entlasten und die Schuld an der Niederlage anderen geben.
+- Lösung: Er wollte das Heer entlasten und die Schuld an der Niederlage anderen geben.
 - Erklärung: Eine Quelle zeigt die Sicht und die Absicht ihres Verfassers: Hindenburg verteidigte das Heer.
 - Link: [../?via=tutor#dolchstoss](../?via=tutor#dolchstoss)
 
@@ -149,7 +155,7 @@ Die Kurve zeigt 1918 und 1919. Schätze jetzt 1920: den Kapp-Putsch.
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Durch einen Generalstreik von Gewerkschaften und Arbeitern. – Ohne Verkehr, Strom und Verwaltung konnten die Putschisten nicht regieren.
   - ✗ Die Reichswehr schlug ihn mit Waffengewalt nieder. – Die Reichswehr hielt sich zurück: „Truppe schießt nicht auf Truppe“.
-  - ✗ Die Alliierten drohten mit einem neuen Krieg. – Das war eine innere Krise; die Alliierten griffen nicht ein.
+  - ✗ Die Siegermächte drohten mit einem neuen Krieg. – Das war eine Krise im Inneren; die Siegermächte griffen nicht ein.
   - ✗ Kapp gab auf, weil die Wahl verloren war. – Es gab keine Wahl, sondern einen Putsch.
 - Lösung: Durch einen Generalstreik von Gewerkschaften und Arbeitern.
 - Erklärung: Ohne die Arbeiter hätte die Republik das Jahr 1920 vielleicht nicht überstanden. Die Reichswehr schützte sie nicht.
@@ -157,13 +163,13 @@ Die Kurve zeigt 1918 und 1919. Schätze jetzt 1920: den Kapp-Putsch.
 
 ### Aufgabe stufe-1920
 
-- Aufgabe: Die Fieberkurve hat fünf Stufen von stabil bis schwere Krise. Wie ernst war die Lage der Republik 1920?
+- Aufgabe: Die Fieberkurve hat fünf Stufen von stabil bis sehr große Krise. Wie ernst war die Lage der Republik 1920?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ angespannt: Der Putsch war schnell vorbei und änderte kaum etwas. – Die Regierung musste Berlin verlassen: Das änderte viel.
-  - ✗ Krise: Der Putsch betraf nur Berlin, und die Armee schlug ihn schnell nieder. – Die Reichswehr schlug ihn nicht nieder, ein Generalstreik tat es.
-  - ✓ große Krise: Die Regierung musste Berlin verlassen, und ein Streik beendete den Putsch. – Die Republik wurde vertrieben und gerettet, aber nicht von ihrer Armee.
-  - ✗ schwere Krise: Die Republik war gestürzt, und eine Militärregierung herrschte. – Die Regierung kehrte zurück; eine Militärregierung gab es nicht.
+  - ✗ Krise: Der Putsch betraf nur Berlin, und die Reichswehr schlug ihn schnell nieder. – Die Reichswehr schlug ihn nicht nieder, ein Generalstreik tat es.
+  - ✓ große Krise: Die Regierung musste Berlin verlassen, und ein Streik beendete den Putsch. – Die Regierung musste fliehen. Gerettet wurde die Republik, aber nicht von ihrem Heer.
+  - ✗ sehr große Krise: Die Republik war gestürzt, und eine Militärregierung herrschte. – Die Regierung kehrte zurück; eine Militärregierung gab es nicht.
 - Lösung: große Krise: Die Regierung musste Berlin verlassen, und ein Streik beendete den Putsch.
 - Erklärung: Die Stufe ist ein Urteil; du begründest sie mit dem, was die Seite zeigt.
 - Link: [../?via=tutor#stufe-1920](../?via=tutor#stufe-1920)

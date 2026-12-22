@@ -52,7 +52,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - self-assessment of the chapter
 - “What you need here”
 - “Enemies of the Weimar Republic”
-- “Hyperinflation of 1923”
+- “Inflation of 1923”
 - “The crisis year 1923”
 - “Stabilisation of the Weimar Republic”
 

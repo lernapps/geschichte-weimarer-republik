@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Die Weimarer R
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -39,21 +41,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Weimarer Reichsverfassung“
 
-Wer in Weimar bestimmte, und wo die Verfassung Schwächen hatte: mit Schaubild und Artikel 48.
+Wer in der Weimarer Republik bestimmte und wo die Verfassung Schwächen hatte. Mit Schaubild und Artikel 48.
 
-### Wer bestimmt in Weimar?
+### Wer bestimmt in der Weimarer Republik?
 
 **Leitfrage: Wie war die erste deutsche Demokratie aufgebaut, und wo lagen ihre Schwächen?**
 
-Am Ende dieser Seite kannst du Stärken und Schwächen der Weimarer Reichsverfassung erklären. Du weißt schon: Die Nationalversammlung tagte 1919 in Weimar, weil Berlin unsicher war.
+Die Verfassung legt fest, wie ein Staat aufgebaut ist und wer was darf. Am Ende dieser Seite kannst du Stärken und Schwächen der Weimarer Reichsverfassung erklären.
 
-Interaktiv: Schaubild der Weimarer Verfassung: Die Wahlberechtigten wählen den Reichstag und den Reichspräsidenten. Der Reichspräsident ernennt und entlässt den Reichskanzler und löst den Reichstag auf. Der Reichstag kann den Kanzler stürzen. Der Reichspräsident erlässt Notverordnungen nach Artikel 48; der Reichstag kann sie aufheben.
+Du weißt schon: Die Nationalversammlung trat in Weimar zusammen. Weil es in Berlin zu unsicher war, schrieb sie dort 1919 die Verfassung.
+
+Wer wählt wen, und wer kann wem die Macht nehmen? Das zeigt das Schaubild.
+
+Interaktiv: Schaubild der Weimarer Verfassung: Die Wahlberechtigten wählen den Reichstag und den Reichspräsidenten. Der Reichspräsident ernennt und entlässt den Reichskanzler und löst den Reichstag auf. Der Reichstag kann den Reichskanzler stürzen. Der Reichspräsident erlässt Notverordnungen nach Artikel 48; der Reichstag kann sie aufheben.
 
 ### Das Schaubild lesen
 
-Die Verfassung vom 11. August 1919 machte das Volk zum Ausgangspunkt der Macht (Artikel 1). Männer und Frauen ab 20 Jahren wählten den **Reichstag**, das Parlament. Sie wählten auch den **Reichspräsidenten** für sieben Jahre. Der Reichspräsident ernannte den Kanzler, doch der Kanzler brauchte das Vertrauen des Reichstags.
+**Die Macht kommt vom Volk.** So steht es in Artikel 1 der Verfassung vom 11. August 1919. Männer und Frauen ab 20 Jahren wählten den **Reichstag**, das Parlament. Sie wählten auch den **Reichspräsidenten**, das Staatsoberhaupt, für sieben Jahre.
 
-Zwei Regeln waren riskant. Der Reichspräsident konnte mit **Artikel 48** Notverordnungen erlassen, also Gesetze ohne den Reichstag. Und der Reichstag konnte einen Kanzler stürzen, ohne dass ein neuer Kanzler feststand. Im Reichstag saßen oft viele kleine Parteien, weil es keine Mindestgrenze für Stimmen gab.
+**Wer regiert?** Der Reichspräsident ernannte den Reichskanzler, den Chef der Regierung. Der Reichskanzler brauchte aber das Vertrauen des Reichstags.
+
+**Erste Gefahr: Artikel 48.** In einer Krise sollte der Staat schnell handeln können. Deshalb durfte der Reichspräsident Notverordnungen erlassen. Sie wirkten wie Gesetze, obwohl der Reichstag nicht darüber abgestimmt hatte.
+
+**Zweite Gefahr: Streit im Reichstag.** Jede Stimme sollte zählen. Deshalb bekam eine Partei so viele Sitze, wie es ihrem Anteil an den Stimmen entsprach (Verhältniswahl). Auch sehr kleine Parteien kamen hinein, denn es gab keinen Mindestanteil. Viele Parteien konnten sich aber oft schwer einigen. Außerdem konnte der Reichstag einen Reichskanzler stürzen, ohne sich auf einen Nachfolger zu einigen.
 
 > Das Deutsche Reich ist eine Republik. Die Staatsgewalt geht vom Volke aus.
 >
@@ -63,23 +73,23 @@ Zwei Regeln waren riskant. Der Reichspräsident konnte mit **Artikel 48** Notver
 >
 > – Weimarer Reichsverfassung, Artikel 48, Absätze 2 und 3 (gekürzt), 1919
 
-Quellenkärtchen: Artikel 48:
+Quellenkärtchen Artikel 48: Wer beschloss ihn, wann und wozu?:
 - Frage | Antwort
 - Was? | Artikel der Verfassung, ein Gesetzestext (Überrest)
 - Wer? | Die Nationalversammlung, 1919
 - Wann? | Beschlossen im Juli, unterzeichnet am 11. August 1919
 - Für wen? | Für alle Behörden, den Reichspräsidenten und das Volk
-- Warum? | Der Staat sollte in Aufständen handeln können.
+- Warum? | Der Staat sollte auch bei Aufständen handeln können.
 
-- **Reichstag**: Das Parlament des Deutschen Reichs, gewählt alle vier Jahre.
+- **Reichstag**: Das Parlament des Deutschen Reichs, gewählt für vier Jahre.
 
-- **Notverordnung**: Eine Anordnung des Reichspräsidenten nach Artikel 48, die wie ein Gesetz wirkt, ohne dass der Reichstag zustimmt.
+- **Notverordnung**: Eine Anordnung des Reichspräsidenten nach Artikel 48. Sie wirkt wie ein Gesetz, auch ohne Zustimmung des Reichstags.
 
 ### Die Fieberkurve: 1919
 
-Interaktiv: Fieberkurve: 1918 Revolution auf Stufe große Krise. Offen ist 1919, Verfassung.
+Wie ernst war die Lage 1919? Die Fieberkurve zeigt für 1918 eine große Krise. Jetzt ist die Verfassung beschlossen. Schätze unten das Jahr 1919 ein.
 
-Die Kurve zeigt 1918 als große Krise. Schätze jetzt 1919: Die Verfassung ist beschlossen.
+Interaktiv: Fieberkurve: 1918 Revolution auf Stufe große Krise. Offen ist 1919, Verfassung.
 
 ### Übung
 
@@ -93,23 +103,23 @@ Die Kurve zeigt 1918 als große Krise. Schätze jetzt 1919: Die Verfassung ist b
 
 ### Aufgabe kanzler
 
-- Aufgabe: Nach der Verfassung wollte der Reichspräsident den Kanzler entlassen. Was durfte er?
+- Aufgabe: Der Reichspräsident wollte den Reichskanzler entlassen. Was durfte er nach der Verfassung?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Er durfte ihn entlassen und einen anderen ernennen, auch ohne den Reichstag zu fragen. – Artikel 53 erlaubte das. Erst der neue Kanzler brauchte das Vertrauen des Reichstags (Artikel 54).
-  - ✗ Er durfte ihn nur entlassen, wenn der Reichstag mit Mehrheit zugestimmt hatte. – Eine solche Zustimmung verlangte die Verfassung nicht. Das war ein Machtüberschuss des Präsidenten.
-  - ✗ Er durfte es nicht, denn der Kanzler wurde vom Volk gewählt. – Das Volk wählte den Reichstag und den Präsidenten, nicht den Kanzler.
+  - ✓ Er durfte ihn entlassen und einen anderen ernennen, auch ohne den Reichstag zu fragen. – Artikel 53 erlaubte das. Erst der neue Reichskanzler brauchte das Vertrauen des Reichstags (Artikel 54).
+  - ✗ Er durfte ihn nur entlassen, wenn der Reichstag mit Mehrheit zugestimmt hatte. – Die Verfassung verlangte keine Zustimmung. Deshalb hatte der Reichspräsident hier viel Macht.
+  - ✗ Er durfte es nicht, denn der Reichskanzler wurde vom Volk gewählt. – Das Volk wählte den Reichstag und den Reichspräsidenten, nicht den Reichskanzler.
   - ✗ Er durfte es nur mit Zustimmung des Reichsrats, der Vertretung der Länder. – Der Reichsrat hatte dabei kein Mitspracherecht.
 - Lösung: Er durfte ihn entlassen und einen anderen ernennen, auch ohne den Reichstag zu fragen.
-- Erklärung: Der Präsident hatte viel Macht über die Regierung. Das war später wichtig.
+- Erklärung: Der Reichspräsident hatte also viel Macht über die Regierung. Das wurde später wichtig.
 - Link: [../?via=tutor#kanzler](../?via=tutor#kanzler)
 
 ### Aufgabe artikel
 
-- Aufgabe: Ordne jede Regel dem Organ zu, das sie ausübt.
+- Aufgabe: Ordne jede Regel dem Amt oder Organ zu, für das sie gilt.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Wahl alle vier Jahre, Verhältniswahl – Reichstag; Wahl alle sieben Jahre, Auflösung des Reichstags möglich – Reichspräsident; Braucht das Vertrauen des Reichstags – Reichskanzler
-- Erklärung: Die Aufgaben stehen im Schaubild: Wer gewählt wird, wer ernennt und wer das Vertrauen braucht.
+- Erklärung: Das Schaubild zeigt, wer gewählt wird, wer ernennt und wer das Vertrauen braucht.
 - Link: [../?via=tutor#artikel](../?via=tutor#artikel)
 
 ### Aufgabe schwaeche
@@ -117,23 +127,23 @@ Die Kurve zeigt 1918 als große Krise. Schätze jetzt 1919: Die Verfassung ist b
 - Aufgabe: Welcher Satz beschreibt eine Schwäche der Verfassung, die die Republik später gefährdete?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Reichspräsident konnte mit Notverordnungen regieren, auch wenn der Reichstag nicht zustimmte. – Artikel 48 gab dem Präsidenten ein Mittel, das Parlament zu umgehen.
+  - ✓ Der Reichspräsident konnte mit Notverordnungen regieren, auch ohne Zustimmung des Reichstags. – Mit Artikel 48 konnte der Reichspräsident am Parlament vorbei regieren.
   - ✗ Frauen durften zwar wählen, aber nicht gewählt werden. – Frauen durften beides.
-  - ✗ Der Reichstag wurde nur alle zehn Jahre gewählt, daher ging die Politik langsam. – Es waren vier Jahre.
-  - ✗ Das Volk hatte kein Recht, den Präsidenten zu wählen. – Das Volk wählte den Präsidenten direkt.
-- Lösung: Der Reichspräsident konnte mit Notverordnungen regieren, auch wenn der Reichstag nicht zustimmte.
-- Erklärung: Starke Rechte des Präsidenten und viele kleine Parteien schwächten das Parlament.
+  - ✗ Der Reichstag wurde nur alle zehn Jahre gewählt, daher ging die Politik langsam. – Der Reichstag wurde alle vier Jahre gewählt.
+  - ✗ Das Volk hatte kein Recht, den Reichspräsidenten zu wählen. – Das Volk wählte den Reichspräsidenten direkt.
+- Lösung: Der Reichspräsident konnte mit Notverordnungen regieren, auch ohne Zustimmung des Reichstags.
+- Erklärung: Der starke Reichspräsident und viele kleine Parteien schwächten das Parlament.
 - Link: [../?via=tutor#schwaeche](../?via=tutor#schwaeche)
 
 ### Aufgabe stufe-1919
 
-- Aufgabe: Die Fieberkurve hat fünf Stufen von stabil bis schwere Krise. Welche Stufen sind für 1919 vertretbar?
+- Aufgabe: Die Fieberkurve hat fünf Stufen von stabil bis sehr große Krise. Welche Stufen kann man für 1919 begründen?
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ stabil: Mit der Verfassung hatte die Republik ihre Probleme gelöst. – Eine Verfassung allein löst weder Not noch Feindschaft.
+  - ✗ stabil: Mit der Verfassung hatte die Republik ihre Probleme gelöst. – Eine Verfassung allein beendet weder Not noch Feindschaft.
   - ✗ angespannt: Es gab Streit, aber keine Aufstände und keine großen Lasten. – Es gab Aufstände, und der Versailler Vertrag wurde unterzeichnet.
-  - ✓ Krise: Die Verfassung stand, aber Aufstände, Not und Versailles belasteten. – Vertretbar: Es gab eine Verfassung und zugleich schwere Lasten.
-  - ✓ große Krise: Aufstände, Morde und der Friedensvertrag erschütterten das Land. – Auch vertretbar: Wer die Gewalt und den Vertrag stark gewichtet, kommt hierher.
+  - ✓ Krise: Die Verfassung stand, aber Aufstände, Not und Versailles belasteten. – Begründbar: Es gab eine Verfassung und zugleich schwere Lasten.
+  - ✓ große Krise: Aufstände, Morde und der Friedensvertrag erschütterten das Land. – Auch begründbar: Dann zählen für dich die Gewalt und der Vertrag besonders viel.
 - Lösung: Krise: Die Verfassung stand, aber Aufstände, Not und Versailles belasteten.; große Krise: Aufstände, Morde und der Friedensvertrag erschütterten das Land.
-- Erklärung: Die Stufe ist ein Urteil; du begründest sie mit dem, was die Seite zeigt.
+- Erklärung: Die Stufe ist dein Urteil. Begründe es mit dem, was die Seite zeigt.
 - Link: [../?via=tutor#stufe-1919](../?via=tutor#stufe-1919)

@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Weimar Republic�
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -47,19 +49,23 @@ Occupation of the Ruhr, inflation, uprisings and the Hitler putsch in one year, 
 
 At the end of this page you can describe the crises of 1923, for example the occupation of the Ruhr and the Hitler putsch. You know the inflation and the enemies of the republic from the pages before.
 
+Where is the year 1923? The timeline shows it.
+
 Interactive: Timeline of modern times with the section 1920 to 1929. Marked: 1920 Kapp putsch, 1923 crisis year, 1924 Dawes Plan.
 
-### Five crises in one year
+### Many crises in one year
 
-**Occupation of the Ruhr.** In January 1923 French and Belgian troops occupied the Ruhr area because Germany had not paid reparations. The government called for **passive resistance**: workers and officials did not work with the occupiers. The state paid their wages with printed money. That drove inflation to its peak.
+**Occupation of the Ruhr.** Germany had fallen behind with reparations, the payments to the victorious powers. France wanted the money for its war damage. So French and Belgian troops occupied the Ruhr area in January 1923.
 
-**End of the resistance.** In September Chancellor Gustav Stresemann ended the resistance because the state could no longer pay for it. The right accused him of betrayal.
+**Resistance.** The government did not want to give in and called for **passive resistance**. Many workers and officials joined in because they did not want to work for foreign troops. The state paid their wages with printed money. That drove inflation to its peak.
 
-**Uprisings.** In October a communist uprising failed in Hamburg. The government sent Reich troops to Saxony and Thuringia because communists were part of the governments there.
+**End of the resistance.** In September Reich Chancellor Gustav Stresemann ended the resistance because the state could no longer pay for it. The right accused him of betrayal.
 
-**Hitler putsch.** On 8 and 9 November 1923 Adolf Hitler tried to overthrow the government in Munich. The police stopped the march of his followers in front of the Feldherrnhalle with gunfire. Hitler was sentenced to five years in a fortress prison but was released after about nine months.
+**Uprisings.** The communists hoped that hardship would win them followers. In October their uprising in Hamburg failed. In Saxony and Thuringia they were part of the governments. The Reich government feared an uprising there too and sent the Reichswehr.
 
-**Rescue.** In November the government introduced the Rentenmark. It was backed by land and industry, and the inflation ended.
+**Hitler putsch.** Adolf Hitler, the leader of the National Socialists, also wanted to use the anger. On 8 and 9 November 1923 he tried to seize power in Munich and overthrow the government. The police stopped the march of his followers in front of the Feldherrnhalle with gunfire. Hitler was sentenced to five years in a fortress prison but was released after about nine months.
+
+**Rescue.** People needed money they could trust again. So in November the government introduced the Rentenmark, secured by land and industry. The inflation ended.
 
 - **Passive resistance**: Resistance without weapons, for example by not working or not following orders.
 
@@ -67,9 +73,9 @@ Interactive: Timeline of modern times with the section 1920 to 1929. Marked: 192
 
 ### The fever chart: 1923
 
-Interactive: Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis. Open is 1923, crisis year.
+How serious was the republic's situation? The chart shows 1918 to 1920. Then estimate the year 1923.
 
-The chart shows 1918 to 1920. Now estimate 1923.
+Interactive: Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis. Open is 1923, crisis year.
 
 ### Practice
 
@@ -96,7 +102,7 @@ The chart shows 1918 to 1920. Now estimate 1923.
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ The state could no longer pay the wages without driving inflation further. – Printed money paid for the resistance and destroyed the currency.
   - ✗ France and Belgium withdrew their troops of their own accord. – The occupation went on until 1925.
-  - ✗ The workers in the Ruhr wanted to work for the occupiers again. – The resistance was ended by the government, not by the workers.
+  - ✗ The workers in the Ruhr wanted to work for the occupiers again. – It was not the workers who ended the resistance but the government.
   - ✗ The reparations were cancelled by the League of Nations. – The reparations stayed; only the Dawes Plan of 1924 reorganised them.
 - Solution: The state could no longer pay the wages without driving inflation further.
 - Explanation: The resistance shows how politics, money and occupation were linked.
@@ -107,23 +113,23 @@ The chart shows 1918 to 1920. Now estimate 1923.
 - Task: Why did Hitler's putsch in Munich fail?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Police and Reichswehr turned against the putschists and the population did not join in. – In 1923 the republic still had enough protection, although in crisis.
+  - ✓ Police and Reichswehr turned against the putschists and the population did not join in. – Despite the crisis the republic still had enough protection in 1923.
   - ✗ The Reichswehr first helped the putschists but turned away after the first shot. – The Reichswehr and the Bavarian police opposed the putsch from the start.
   - ✗ The putschists had no weapons, so the police could easily break them up. – They were armed; several people died.
-  - ✗ The Allies occupied Munich because they feared a new war. – It was an internal German matter.
+  - ✗ The victors occupied Munich because they feared a new war. – This was a conflict among Germans.
 - Solution: Police and Reichswehr turned against the putschists and the population did not join in.
 - Explanation: The putsch failed, but the mild sentence shows how lenient many courts were towards right-wing offenders.
 - Link: [../?via=tutor#putsch-scheitert](../?via=tutor#putsch-scheitert)
 
 ### Exercise stufe-1923
 
-- Task: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation in 1923?
+- Task: The fever chart has five levels from stable to very major crisis. How serious was the republic's situation in 1923?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ tense: the occupation caused dispute but hardly any economic hardship. – The inflation destroyed the savings of many people.
   - ✗ crisis: only the inflation was a problem, otherwise it stayed calm. – Occupation, uprisings and an attempted putsch came on top.
-  - ✗ major crisis: occupation and inflation weighed, but the state had everything under control. – States and currency ran out of control.
-  - ✓ severe crisis: occupation, inflation, uprisings and an attempted putsch came together. – Many crises at once: the republic stood on the edge but survived.
-- Solution: severe crisis: occupation, inflation, uprisings and an attempted putsch came together.
+  - ✗ major crisis: occupation and inflation weighed, but the state had everything under control. – The government lost control of the currency and of parts of the country.
+  - ✓ very major crisis: occupation, inflation, uprisings and an attempted putsch came together. – Many crises at once: the republic stood on the edge but survived.
+- Solution: very major crisis: occupation, inflation, uprisings and an attempted putsch came together.
 - Explanation: The level is a judgement; you give reasons from what the page shows.
 - Link: [../?via=tutor#stufe-1923](../?via=tutor#stufe-1923)

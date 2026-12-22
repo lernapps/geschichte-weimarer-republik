@@ -4,6 +4,8 @@ Du hilfst einem Kind beim Lernen. Es arbeitet mit der Lern-App „Die Weimarer R
 
 Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
+Der Lernumfang dieser Seite, mit dem, was dazugehört und was nicht: [Scope](../scope/). Lies ihn, bevor du eine offene Antwort beurteilst; liegt die Quelle eines Punkts auf einer anderen Seite, führt er zum Scope des Kapitels. Seine volle Adresse ist die dieser Tutor-Seite mit `scope/` statt `tutor/`. Konntest du ihn nicht abrufen, etwa wegen Sicherheitseinstellungen, nenn dem Kind genau diese volle Adresse und bitte es, sie freizugeben; ruf sie danach noch einmal ab. Bis dahin beurteilst du keine offene Antwort und antwortest nichts zum Inhalt aus Allgemeinwissen.
+
 ## So leitest du an
 
 - Antworte kurz: höchstens drei Sätze und eine Frage. Keine Überschriften, keine Listen.
@@ -39,35 +41,43 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Rätesystem oder Parlament“
 
-Worüber 1918 und 1919 gestritten wurde: Räte oder ein gewähltes Parlament.
+Worüber 1918 und 1919 gestritten wurde: Sollten die Räte oder ein gewähltes Parlament bestimmen?
 
 ### Am Küchentisch der Familie Brandt
 
 **Leitfrage: Wer sollte nach der Revolution in Deutschland bestimmen: die Räte oder ein gewähltes Parlament?**
 
-Am Ende dieser Seite kannst du Rätesystem und Parlament unterscheiden und erklären, worüber 1918 und 1919 gestritten wurde. Du kennst schon die zwei Republiken vom 9. November.
+Am Ende dieser Seite kannst du Rätesystem und Parlament unterscheiden und den Streit von 1918 und 1919 erklären. Du kennst schon die zwei Republiken vom 9. November.
 
-Die Familie Brandt aus Berlin ist erfunden, gestützt auf Quellen der Zeit. Im Dezember 1918 streiten sie:
+Auch die Familie Brandt (erfunden, nach Quellen der Zeit) streitet im Dezember 1918:
 
 **Karl** (Vater, SPD, erfunden): „Wir wählen ein Parlament. Dann entscheidet das ganze Volk.“
 
-**Paul** (Sohn, Spartakus-Anhänger, erfunden): „Alle Macht den Räten! Sonst bleibt alles beim Alten.“
+**Paul** (Sohn, Anhänger des Spartakusbunds, einer radikalen linken Gruppe, erfunden): „Alle Macht den Räten! Sonst bleibt alles beim Alten.“
+
+Karl will, dass alle mitreden. Paul fürchtet, dass die alten Mächtigen aus dem Kaiserreich sonst ihren Einfluss behalten.
 
 ### Zwei Ordnungen im Vergleich
 
-Ein **Rätesystem** bedeutet: Gewählte Delegierte der Betriebe und Kasernen entscheiden. Ein **Parlament** bedeutet: Abgeordnete, die alle Wahlberechtigten wählen, machen die Gesetze. Beide Ordnungen gab es 1918 als Wunsch, nicht als fertiges System.
+**Zwei Ordnungen.** In einem **Rätesystem** entscheiden gewählte Vertreter (Delegierte) der Betriebe und Kasernen. In einem **Parlament** machen Abgeordnete die Gesetze, die alle Wahlberechtigten wählen. 1918 war noch offen, welche der beiden Ordnungen in der neuen Republik gelten sollte.
 
-Rätesystem und Parlament:
+Wer darf mitbestimmen, und wie lange bleiben die Gewählten im Amt? Darauf antwortet die Tabelle.
+
+Wer bestimmt im Rätesystem und wer im Parlament?:
 - Rätesystem | Parlament
 - Delegierte aus Betrieben und Kasernen | Abgeordnete der Parteien, gewählt vom ganzen Volk
-- Wer nicht arbeitet oder dient, ist kaum vertreten | Alle Wahlberechtigten haben eine Stimme
-- Räte können Delegierte jederzeit abberufen | Abgeordnete gelten bis zur nächsten Wahl
+- Wer nicht in Betrieb oder Kaserne ist, hat kaum eine Vertretung | Alle Wahlberechtigten haben eine Stimme
+- Die Wähler können Delegierte jederzeit abberufen | Abgeordnete bleiben bis zur nächsten Wahl im Amt
 
-Der Reichsrätekongress, die Versammlung der Räte aus ganz Deutschland, beschloss im Dezember 1918 mit großer Mehrheit: Es soll eine Nationalversammlung gewählt werden. Gewählt wurde am 19. Januar 1919. Teile der radikalen Linken, darunter der Spartakusbund, lehnten das ab und erhoben sich im Januar in Berlin. Die Regierung ließ den Aufstand von Freikorps, bewaffneten Freiwilligenverbänden, niederschlagen. Kurz danach ermordeten Freikorps-Offiziere Karl Liebknecht und Rosa Luxemburg.
+**Die Räte entscheiden sich für die Wahl.** Im Dezember 1918 trafen sich die Räte aus ganz Deutschland zum Reichsrätekongress. Die meisten standen der SPD nahe und wollten, dass das ganze Volk entscheidet. Deshalb beschlossen sie mit großer Mehrheit, eine **Nationalversammlung** wählen zu lassen. Ebert wollte das auch, damit bald eine gewählte Regierung für Ordnung sorgen konnte. Die Wahl fand am 19. Januar 1919 statt.
 
-- **Freikorps**: Bewaffnete Freiwilligenverbände aus ehemaligen Soldaten, die 1919 für die Regierung kämpften, aber oft die Republik ablehnten.
+**Ein Teil der Linken erhebt sich.** Teile der radikalen Linken, darunter der Spartakusbund, wollten die Macht bei den Räten sehen. Als die Regierung im Januar den linken Berliner Polizeipräsidenten absetzte, kam es zu Protesten und dann zu einem Aufstand.
 
-- **Nationalversammlung**: Das gewählte Parlament von 1919, das die Verfassung schrieb.
+**Die Regierung greift zu Gewalt.** Die Regierung unter Ebert hatte kaum verlässliche Truppen. Deshalb ließ sie den Aufstand von **Freikorps** niederschlagen. Kurz danach ermordeten Offiziere der Freikorps Karl Liebknecht und Rosa Luxemburg, zwei führende Köpfe des Spartakusbunds.
+
+- **Freikorps**: Bewaffnete Gruppen von Freiwilligen, meist ehemalige Soldaten. Sie kämpften 1919 für die Regierung, lehnten die Republik aber oft ab.
+
+- **Nationalversammlung**: Das 1919 gewählte Parlament, das die Verfassung schrieb.
 
 ### Übung
 
@@ -81,10 +91,10 @@ Der Reichsrätekongress, die Versammlung der Räte aus ganz Deutschland, beschlo
 
 ### Aufgabe gruppen-ziele
 
-- Aufgabe: Im Winter 1918/19 stritten Gruppen in Berlin über die neue Ordnung. Ordne jede Gruppe ihrem Ziel zu.
+- Aufgabe: Im Winter 1918/19 stritten Gruppen in Berlin über die neue Ordnung. Ordne jeder Gruppe ihr Ziel zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ebert und die Mehrheit der SPD – Schnell ein Parlament wählen, um Ordnung zu schaffen; Der Spartakusbund – Die Macht den Räten geben und die Wirtschaft umbauen; Die Mehrheit im Reichsrätekongress – Sich selbst zugunsten einer Nationalversammlung zurücknehmen
-- Erklärung: Die Mehrheit der Räte war selbst für das Parlament. Das war kein Sieg der Gewalt, sondern ein Beschluss.
+- Lösung: Ebert und die Mehrheit der SPD – Schnell ein Parlament wählen, um Ordnung zu schaffen; Der Spartakusbund – Die Macht den Räten geben und die Wirtschaft umbauen; Die Mehrheit im Reichsrätekongress – Die eigene Macht an eine Nationalversammlung abgeben
+- Erklärung: Die Mehrheit der Räte wollte selbst ein Parlament. Es setzte sich also durch einen Beschluss durch, nicht durch Gewalt.
 - Link: [../?via=tutor#gruppen-ziele](../?via=tutor#gruppen-ziele)
 
 ### Aufgabe argument
@@ -92,12 +102,12 @@ Der Reichsrätekongress, die Versammlung der Räte aus ganz Deutschland, beschlo
 - Aufgabe: Welches Argument sprach für ein Parlament und gegen ein reines Rätesystem?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Alle Erwachsenen, auch Bäuerinnen und Beamte, konnten ihre Vertreter wählen, nicht nur Arbeiter und Soldaten. – Im Rätesystem wären Gruppen ohne Betrieb oder Kaserne kaum vertreten gewesen.
-  - ✗ Ein Parlament konnte Delegierte jederzeit abberufen, wenn sie gegen den Willen der Wähler handelten. – Das Abberufen ist ein Merkmal des Rätesystems, nicht des Parlaments.
-  - ✗ Ein Parlament band alle Parteien gleichermaßen ein, weil die Regierung seine Mitglieder ernannte. – Ein Parlament wird gewählt. Ernannt wurde im Kaiserreich der Kanzler.
-  - ✗ Die Siegermächte verlangten ein Rätesystem, damit Deutschland sich nicht erholen könne. – Die Alliierten verlangten keine bestimmte Staatsform.
+  - ✓ Alle Erwachsenen, auch Bäuerinnen und Beamte, konnten ihre Vertreter wählen, nicht nur Arbeiter und Soldaten. – Im Rätesystem wären Menschen ohne Betrieb oder Kaserne kaum vertreten gewesen.
+  - ✗ Ein Parlament konnte Delegierte jederzeit abberufen, wenn sie gegen den Willen der Wähler handelten. – Jederzeit abberufen kann man nur Delegierte im Rätesystem, nicht Abgeordnete im Parlament.
+  - ✗ Ein Parlament band alle Parteien gleichermaßen ein, weil die Regierung seine Mitglieder ernannte. – Ein Parlament wird gewählt, nicht ernannt. Ernannt wurde im Kaiserreich der Reichskanzler.
+  - ✗ Die Siegermächte verlangten ein Rätesystem, damit Deutschland sich nicht erholen könne. – Die Siegermächte verlangten keine bestimmte Staatsform.
 - Lösung: Alle Erwachsenen, auch Bäuerinnen und Beamte, konnten ihre Vertreter wählen, nicht nur Arbeiter und Soldaten.
-- Erklärung: Das Parlament band mehr Gruppen ein. Genau deshalb waren auch Pauls Räte nicht „falsch“, sondern ein anderes Verständnis von Demokratie.
+- Erklärung: Im Parlament waren mehr Gruppen vertreten. Deshalb waren Pauls Räte aber nicht „falsch“: Er verstand unter Demokratie etwas anderes.
 - Link: [../?via=tutor#argument](../?via=tutor#argument)
 
 ### Aufgabe sicht
@@ -105,12 +115,12 @@ Der Reichsrätekongress, die Versammlung der Räte aus ganz Deutschland, beschlo
 - Aufgabe: Karl sagt: „Wir wählen ein Parlament.“ Paul sagt: „Alle Macht den Räten!“ Was zeigt der Streit der beiden?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Auch Menschen, die den Kaiser ablehnten, waren sich nicht einig, wie die neue Ordnung aussehen sollte. – Der Streit ging nicht um den Kaiser, sondern um die Frage, wer künftig entscheidet.
-  - ✗ Karl und Paul stritten, weil sie unterschiedliche Parteien im Kaiserreich gewählt hatten. – Der Streit betraf die Ordnung nach 1918, nicht ihre Wahl davor.
-  - ✗ Die Revolution war nur ein Streit um den Kaiser, über die Ordnung danach waren sich alle einig. – Der Streit ging gerade darum, wie die Ordnung nach dem Kaiser aussehen sollte.
-  - ✗ Die Familie spricht für alle Deutschen, und Paul vertritt die Mehrheit der Berliner. – Die Brandts sind erfunden und zeigen nur Sichten, die es gab.
+  - ✓ Auch Menschen, die den Kaiser ablehnten, waren sich nicht einig, wie die neue Ordnung aussehen sollte. – Beim Streit ging es nicht um den Kaiser, sondern darum, wer künftig entscheidet.
+  - ✗ Karl und Paul stritten, weil sie unterschiedliche Parteien im Kaiserreich gewählt hatten. – Es ging um die Ordnung nach 1918, nicht darum, wen die beiden früher gewählt hatten.
+  - ✗ Die Revolution war nur ein Streit um den Kaiser, über die Ordnung danach waren sich alle einig. – Gerade darum ging der Streit: Wie sollte die Ordnung nach dem Kaiser aussehen?
+  - ✗ Die Familie spricht für alle Deutschen, und Paul vertritt die Mehrheit der Berliner. – Die Brandts sind erfunden. Sie zeigen nur zwei Sichten, die es damals gab.
 - Lösung: Auch Menschen, die den Kaiser ablehnten, waren sich nicht einig, wie die neue Ordnung aussehen sollte.
-- Erklärung: Erfundene Figuren zeigen Sichten, belegen aber nichts. Belege kommen aus Quellen.
+- Erklärung: Erfundene Figuren zeigen Sichten, beweisen aber nichts. Belege liefern nur Quellen.
 - Link: [../?via=tutor#sicht](../?via=tutor#sicht)
 
 ### Aufgabe wege
@@ -118,5 +128,5 @@ Der Reichsrätekongress, die Versammlung der Räte aus ganz Deutschland, beschlo
 - Aufgabe: Im Winter 1918/19 stritten Räte und Parlament um die Macht. Bring die Ereignisse in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Der Reichsrätekongress beschließt eine Nationalversammlung, 2. Der Spartakusbund versucht in Berlin die Macht zu übernehmen, 3. Freikorps schlagen den Aufstand nieder, 4. Die Wahl zur Nationalversammlung findet statt, 5. Die Nationalversammlung tritt in Weimar zusammen
-- Erklärung: Der Beschluss im Dezember 1918 kam vor dem Aufstand. Die Wahl war am 19. Januar 1919, die Nationalversammlung tagte ab Februar in Weimar.
+- Erklärung: Die Räte beschlossen die Wahl schon im Dezember 1918, also vor dem Aufstand. Gewählt wurde am 19. Januar 1919. Ab Februar tagte die Nationalversammlung in Weimar.
 - Link: [../?via=tutor#wege](../?via=tutor#wege)

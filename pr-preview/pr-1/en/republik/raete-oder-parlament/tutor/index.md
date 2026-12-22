@@ -4,6 +4,8 @@ You help a child learn. They work with the learning app “The Weimar Republic�
 
 Parents and teachers see here what the tutor gets. [To the page](../)
 
+The learning path of this page, with what belongs to it and what does not: [scope](../scope/). Read it before you judge an open answer; if the source of a point is on another page, it leads to the chapter's scope. Its full address is the one of this tutor page with `scope/` in place of `tutor/`. If you could not fetch it, for example because of security settings, give the child exactly this full address and ask them to allow it; then fetch it again. Until then, judge no open answer and answer nothing about the content from general knowledge.
+
 ## How you guide
 
 - Answer briefly: three sentences and one question at most. No headings, no lists.
@@ -39,35 +41,43 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Council system or parliament”
 
-What the dispute of 1918 and 1919 was about: councils or an elected parliament.
+What people argued about in 1918 and 1919: should the councils or an elected parliament decide?
 
 ### At the Brandt family's kitchen table
 
 **Key question: Who should decide in Germany after the revolution: the councils or an elected parliament?**
 
-At the end of this page you can tell a council system from a parliament and explain what the argument of 1918 and 1919 was about. You already know the two republics of 9 November.
+At the end of this page you can tell a council system from a parliament and explain the argument of 1918 and 1919. You already know the two republics of 9 November.
 
-The Brandt family from Berlin is invented, based on sources of the time. In December 1918 they argue:
+The Brandt family (invented, based on sources of the time) also argues in December 1918:
 
-**Karl** (father, SPD, invented): "We elect a parliament. Then the whole people decides."
+**Karl** (father, SPD, invented): “We elect a parliament. Then the whole people decides.”
 
-**Paul** (son, Spartacus supporter, invented): "All power to the councils! Otherwise everything stays as it was.”
+**Paul** (son, supporter of the Spartacus League, a radical left-wing group, invented): “All power to the councils! Otherwise everything stays as it was.”
+
+Karl wants everyone to have a say. Paul is afraid that otherwise the powerful people of the empire will keep their influence.
 
 ### Two orders compared
 
-A **council system** means: elected delegates of factories and barracks decide. A **parliament** means: members chosen by all voters make the laws. In 1918 both orders existed as wishes, not as finished systems.
+**Two orders.** In a **council system** elected representatives (delegates) of factories and barracks decide. In a **parliament** the laws are made by members whom all eligible voters elect. In 1918 it was still open which of the two orders was to apply in the new republic.
 
-Council system and parliament:
+Who may take part in deciding, and how long do those elected stay in office? The table answers this.
+
+Who decides in a council system and who in a parliament?:
 - Council system | Parliament
 - Delegates from factories and barracks | Members of the parties, elected by the whole people
-- Those who do not work or serve are barely represented | All eligible voters have one vote
-- Councils can recall delegates at any time | Members hold their seat until the next election
+- People outside factories and barracks are barely represented | All eligible voters have one vote
+- Voters can recall delegates at any time | Members stay in office until the next election
 
-The National Congress of Councils, the meeting of councils from all over Germany, decided by a large majority in December 1918: a National Assembly should be elected. The election was held on 19 January 1919. Parts of the radical left, among them the Spartacus League, rejected this and rose up in Berlin in January. The government had the uprising put down by Freikorps, armed volunteer units. Soon after, Freikorps officers murdered Karl Liebknecht and Rosa Luxemburg.
+**The councils choose an election.** In December 1918 the councils from all over Germany met at the National Congress of Councils. Most of them were close to the SPD and wanted the whole people to decide. So they voted by a large majority to have a **National Assembly** elected. Ebert wanted this too, so that an elected government could soon restore order. The election was held on 19 January 1919.
 
-- **Freikorps**: Armed volunteer units of former soldiers who fought for the government in 1919 but often rejected the republic.
+**Part of the left rises up.** Parts of the radical left, among them the Spartacus League, wanted power to stay with the councils. When the government dismissed the left-wing police chief of Berlin in January, there were protests and then an uprising.
 
-- **National Assembly**: The elected parliament of 1919 that wrote the constitution.
+**The government uses force.** The government under Ebert had hardly any reliable troops. So it had the uprising put down by **Freikorps**. Soon afterwards Freikorps officers murdered Karl Liebknecht and Rosa Luxemburg, two leading figures of the Spartacus League.
+
+- **Freikorps**: Armed groups of volunteers, mostly former soldiers. In 1919 they fought for the government but often rejected the republic.
+
+- **National Assembly**: The parliament elected in 1919 that wrote the constitution.
 
 ### Practice
 
@@ -81,10 +91,10 @@ The National Congress of Councils, the meeting of councils from all over Germany
 
 ### Exercise gruppen-ziele
 
-- Task: In winter 1918/19 groups in Berlin argued about the new order. Match each group to its aim.
+- Task: In the winter of 1918/19 groups in Berlin argued about the new order. Match each group to its aim.
 - Answer format: match each item on the left with one on the right
-- Solution: Ebert and the majority of the SPD – Quickly elect a parliament to create order; The Spartacus League – Give power to the councils and rebuild the economy; The majority in the National Congress of Councils – Step back in favour of a National Assembly
-- Explanation: The majority of the councils themselves wanted a parliament. That was no victory of force, but a decision.
+- Solution: Ebert and the majority of the SPD – Quickly elect a parliament to create order; The Spartacus League – Give power to the councils and rebuild the economy; The majority in the National Congress of Councils – Hand over their own power to a National Assembly
+- Explanation: The majority of the councils wanted a parliament themselves. So it came about through a decision, not through force.
 - Link: [../?via=tutor#gruppen-ziele](../?via=tutor#gruppen-ziele)
 
 ### Exercise argument
@@ -92,12 +102,12 @@ The National Congress of Councils, the meeting of councils from all over Germany
 - Task: Which argument spoke for a parliament and against a pure council system?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ All adults, also farmers' wives and civil servants, could choose their representatives, not only workers and soldiers. – In a council system groups without a factory or barracks would hardly have been represented.
-  - ✗ A parliament could recall delegates at any time if they acted against the voters' will. – Recalling is a feature of the council system, not of parliament.
-  - ✗ A parliament included all parties equally because the government appointed its members. – A parliament is elected. In the empire it was the chancellor who was appointed.
-  - ✗ The victorious powers demanded a council system so that Germany could not recover. – The Allies did not demand a particular form of state.
+  - ✓ All adults, also farmers' wives and civil servants, could choose their representatives, not only workers and soldiers. – In a council system, people without a factory or barracks would hardly have been represented.
+  - ✗ A parliament could recall delegates at any time if they acted against the voters' will. – Only delegates in a council system can be recalled at any time, not members of parliament.
+  - ✗ A parliament included all parties equally because the government appointed its members. – A parliament is elected, not appointed. In the empire it was the Reich Chancellor who was appointed.
+  - ✗ The victorious powers demanded a council system so that Germany could not recover. – The victorious powers did not demand a particular form of state.
 - Solution: All adults, also farmers' wives and civil servants, could choose their representatives, not only workers and soldiers.
-- Explanation: Parliament included more groups. That is why Paul's councils were not simply “wrong” but a different idea of democracy.
+- Explanation: More groups were represented in a parliament. That does not make Paul's councils “wrong”: he had a different idea of democracy.
 - Link: [../?via=tutor#argument](../?via=tutor#argument)
 
 ### Exercise sicht
@@ -105,12 +115,12 @@ The National Congress of Councils, the meeting of councils from all over Germany
 - Task: Karl says: “We elect a parliament.” Paul says: “All power to the councils!” What does the argument of the two show?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Even people who rejected the emperor did not agree how the new order should look. – The dispute was not about the emperor but about who would decide from now on.
-  - ✗ Karl and Paul argued because they had voted for different parties in the empire. – The dispute concerned the order after 1918, not their earlier votes.
-  - ✗ The revolution was only a dispute about the emperor; everybody agreed on the order afterwards. – The dispute was precisely about what the order after the emperor should look like.
-  - ✗ The family speaks for all Germans, and Paul represents the majority of Berliners. – The Brandts are invented. They only show views that existed; there were many others.
+  - ✓ Even people who rejected the emperor did not agree how the new order should look. – The dispute was not about the emperor, but about who would decide from now on.
+  - ✗ Karl and Paul argued because they had voted for different parties in the empire. – The point was the order after 1918, not whom the two had voted for before.
+  - ✗ The revolution was only a dispute about the emperor; everybody agreed on the order afterwards. – That was exactly the dispute: what should the order after the emperor look like?
+  - ✗ The family speaks for all Germans, and Paul represents the majority of Berliners. – The Brandts are invented. They only show two views that existed at the time.
 - Solution: Even people who rejected the emperor did not agree how the new order should look.
-- Explanation: Invented figures show views but prove nothing. Proof comes from sources.
+- Explanation: Invented figures show views but prove nothing. Only sources provide evidence.
 - Link: [../?via=tutor#sicht](../?via=tutor#sicht)
 
 ### Exercise wege
@@ -118,5 +128,5 @@ The National Congress of Councils, the meeting of councils from all over Germany
 - Task: In winter 1918/19 councils and parliament fought over power. Put the events in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The National Congress of Councils decides on a National Assembly, 2. The Spartacus League tries to seize power in Berlin, 3. Freikorps put down the uprising, 4. The election to the National Assembly takes place, 5. The National Assembly meets in Weimar
-- Explanation: The decision in December 1918 came before the uprising. The election was on 19 January 1919; the Assembly met in Weimar from February.
+- Explanation: The councils decided on the election in December 1918, before the uprising. The election was on 19 January 1919. From February the National Assembly met in Weimar.
 - Link: [../?via=tutor#wege](../?via=tutor#wege)

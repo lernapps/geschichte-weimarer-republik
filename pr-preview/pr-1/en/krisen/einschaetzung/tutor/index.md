@@ -52,7 +52,7 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 - self-assessment of the chapter
 - “What you need here”
 - “Enemies of the Weimar Republic” · Tasks A1, A2
-- “Hyperinflation of 1923” · Tasks A3, A4
+- “Inflation of 1923” · Tasks A3, A4
 - “The crisis year 1923” · Tasks A5, A6
 - “Stabilisation of the Weimar Republic” · Tasks A7, A8
 
@@ -68,8 +68,8 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 - A1: exercise gegner of the page “Enemies of the Weimar Republic” (always the same task, on its page too: right may be remembered)
 - A2: exercise kapp-ende of the page “Enemies of the Weimar Republic” (always the same task, on its page too: right may be remembered)
-- A3: exercise brot of the page “Hyperinflation of 1923” (always the same task, on its page too: right may be remembered)
-- A4: exercise kette of the page “Hyperinflation of 1923” (always the same task, on its page too: right may be remembered)
+- A3: exercise brot of the page “Inflation of 1923” (always the same task, on its page too: right may be remembered)
+- A4: exercise kette of the page “Inflation of 1923” (always the same task, on its page too: right may be remembered)
 - A5: exercise folge of the page “The crisis year 1923” (always the same task, on its page too: right may be remembered)
 - A6: exercise putsch-scheitert of the page “The crisis year 1923” (always the same task, on its page too: right may be remembered)
 - A7: exercise vertraege of the page “Stabilisation of the Weimar Republic” (always the same task, on its page too: right may be remembered)
