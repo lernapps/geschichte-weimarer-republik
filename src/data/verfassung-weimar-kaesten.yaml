@@ -51,16 +51,16 @@
   platz: rechts
   name:
     de: Reichskanzler
-    en: Chancellor
+    en: Reich Chancellor
   zeile:
     de: und die Minister
     en: and the ministers
   satzVon:
     de: Der Reichskanzler
-    en: The Chancellor
+    en: The Reich Chancellor
   satzNach:
     de: den Reichskanzler
-    en: the Chancellor
+    en: the Reich Chancellor
 - id: notverordnung
   art: amt
   platz: mitte

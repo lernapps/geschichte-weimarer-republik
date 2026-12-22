@@ -7,6 +7,19 @@ description:
   en: Occupation of the Ruhr, inflation, uprisings and the Hitler putsch in one year, and how the republic was saved.
 competencies:
   - krisenjahr-1923
+scope:
+  de: |
+    Die Krisen von 1923: Frankreich und Belgien besetzten wegen ausgebliebener Reparationen das Ruhrgebiet,
+    die Regierung rief zum passiven Widerstand auf und finanzierte ihn mit gedrucktem Geld, Stresemann brach
+    ihn im September ab. Kommunisten regierten in Sachsen und Thüringen mit und scheiterten mit ihrem Aufstand
+    in Hamburg. Hitlers Putsch in München wurde von der Polizei gestoppt, seine Haft blieb kurz. Die
+    Rentenmark beendete im November die Inflation. Einschätzung der Lage 1923.
+  en: |
+    The crises of 1923: France and Belgium occupied the Ruhr because reparations had not been paid, the
+    government called for passive resistance and financed it with printed money, and Stresemann ended it in
+    September. Communists shared government in Saxony and Thuringia and their uprising in Hamburg failed.
+    Police stopped Hitler's putsch in Munich, and his imprisonment was short. The Rentenmark ended the
+    inflation in November. A judgement on 1923.
 blocks:
   - type: section
     id: einstieg
@@ -20,10 +33,14 @@ blocks:
             **Leitfrage: Warum stand die Republik 1923 am Rand des Zusammenbruchs, und was rettete sie?**
 
             Am Ende dieser Seite kannst du die Krisen des Jahres 1923 beschreiben, zum Beispiel die Ruhrbesetzung und den Hitlerputsch. Du kennst die Inflation und die Feinde der Republik von den Seiten davor.
+
+            Wo liegt das Jahr 1923? Das zeigt der Zeitstrahl.
           en: |
             **Key question: Why was the republic on the edge of collapse in 1923, and what saved it?**
 
             At the end of this page you can describe the crises of 1923, for example the occupation of the Ruhr and the Hitler putsch. You know the inflation and the enemies of the republic from the pages before.
+
+            Where is the year 1923? The timeline shows it.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -75,6 +92,9 @@ blocks:
             ereignisse:
               de: "Eingetragen:"
               en: "Marked:"
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
             davor:
               de: "Davor schon eingetragen:"
               en: "Already marked before:"
@@ -95,31 +115,35 @@ blocks:
   - type: section
     id: ereignisse
     title:
-      de: Fünf Krisen in einem Jahr
-      en: Five crises in one year
+      de: "Viele Krisen in einem Jahr"
+      en: "Many crises in one year"
     blocks:
       - type: text
         text:
           de: |
-            **Ruhrbesetzung.** Im Januar 1923 besetzten französische und belgische Truppen das Ruhrgebiet, weil Deutschland Reparationen schuldig blieb. Die Regierung rief zum **passiven Widerstand** auf: Arbeiter und Beamte arbeiteten nicht mit den Besatzern. Der Staat zahlte ihnen den Lohn mit gedrucktem Geld. Das trieb die Inflation auf die Spitze.
+            **Ruhrbesetzung.** Deutschland blieb Reparationen schuldig, also Zahlungen an die Siegermächte. Frankreich wollte das Geld für seine Kriegsschäden. Deshalb besetzten französische und belgische Truppen im Januar 1923 das Ruhrgebiet.
 
-            **Ende des Widerstands.** Im September brach Kanzler Gustav Stresemann den Widerstand ab, denn der Staat konnte ihn nicht mehr bezahlen. Rechte warfen ihm Verrat vor.
+            **Widerstand.** Die Regierung wollte sich nicht beugen und rief zum **passiven Widerstand** auf. Viele Arbeiter und Beamte machten mit, weil sie nicht für fremde Truppen arbeiten wollten. Ihren Lohn zahlte der Staat mit gedrucktem Geld. Das trieb die Inflation auf die Spitze.
 
-            **Aufstände.** Im Oktober scheiterte ein kommunistischer Aufstand in Hamburg. Die Regierung setzte in Sachsen und Thüringen Reichstruppen ein, weil dort Kommunisten mitregierten.
+            **Ende des Widerstands.** Im September brach Reichskanzler Gustav Stresemann den Widerstand ab, weil der Staat ihn nicht mehr bezahlen konnte. Rechte warfen ihm Verrat vor.
 
-            **Hitlerputsch.** Am 8. und 9. November 1923 versuchte Adolf Hitler, die Regierung in München zu stürzen. Die Polizei stoppte den Zug seiner Anhänger vor der Feldherrnhalle mit Schüssen. Hitler wurde zu fünf Jahren Festungshaft verurteilt, kam aber nach etwa neun Monaten frei.
+            **Aufstände.** Die Kommunisten hofften, dass die Not ihnen Anhänger bringt. Im Oktober scheiterte ihr Aufstand in Hamburg. In Sachsen und Thüringen regierten sie mit. Die Reichsregierung fürchtete auch dort einen Aufstand und schickte die Reichswehr.
 
-            **Rettung.** Im November führte die Regierung die Rentenmark ein. Sie war durch Land und Industrie gedeckt, und die Inflation endete.
+            **Hitlerputsch.** Auch Adolf Hitler, der Anführer der Nationalsozialisten, wollte die Empörung nutzen. Am 8. und 9. November 1923 versuchte er, in München die Macht an sich zu reißen und die Regierung zu stürzen. Die Polizei stoppte den Zug seiner Anhänger vor der Feldherrnhalle mit Schüssen. Hitler wurde zu fünf Jahren Festungshaft verurteilt, kam aber nach etwa neun Monaten frei.
+
+            **Rettung.** Die Menschen brauchten wieder Geld, dem sie trauten. Deshalb führte die Regierung im November die Rentenmark ein, abgesichert durch Land und Industrie. Die Inflation endete.
           en: |
-            **Occupation of the Ruhr.** In January 1923 French and Belgian troops occupied the Ruhr area because Germany had not paid reparations. The government called for **passive resistance**: workers and officials did not work with the occupiers. The state paid their wages with printed money. That drove inflation to its peak.
+            **Occupation of the Ruhr.** Germany had fallen behind with reparations, the payments to the victorious powers. France wanted the money for its war damage. So French and Belgian troops occupied the Ruhr area in January 1923.
 
-            **End of the resistance.** In September Chancellor Gustav Stresemann ended the resistance because the state could no longer pay for it. The right accused him of betrayal.
+            **Resistance.** The government did not want to give in and called for **passive resistance**. Many workers and officials joined in because they did not want to work for foreign troops. The state paid their wages with printed money. That drove inflation to its peak.
 
-            **Uprisings.** In October a communist uprising failed in Hamburg. The government sent Reich troops to Saxony and Thuringia because communists were part of the governments there.
+            **End of the resistance.** In September Reich Chancellor Gustav Stresemann ended the resistance because the state could no longer pay for it. The right accused him of betrayal.
 
-            **Hitler putsch.** On 8 and 9 November 1923 Adolf Hitler tried to overthrow the government in Munich. The police stopped the march of his followers in front of the Feldherrnhalle with gunfire. Hitler was sentenced to five years in a fortress prison but was released after about nine months.
+            **Uprisings.** The communists hoped that hardship would win them followers. In October their uprising in Hamburg failed. In Saxony and Thuringia they were part of the governments. The Reich government feared an uprising there too and sent the Reichswehr.
 
-            **Rescue.** In November the government introduced the Rentenmark. It was backed by land and industry, and the inflation ended.
+            **Hitler putsch.** Adolf Hitler, the leader of the National Socialists, also wanted to use the anger. On 8 and 9 November 1923 he tried to seize power in Munich and overthrow the government. The police stopped the march of his followers in front of the Feldherrnhalle with gunfire. Hitler was sentenced to five years in a fortress prison but was released after about nine months.
+
+            **Rescue.** People needed money they could trust again. So in November the government introduced the Rentenmark, secured by land and industry. The inflation ended.
       - type: definition
         term:
           de: Passiver Widerstand
@@ -142,6 +166,12 @@ blocks:
       de: "Die Fieberkurve: 1923"
       en: "The fever chart: 1923"
     blocks:
+      - type: text
+        text:
+          de: |
+            Wie ernst war die Lage der Republik? Die Kurve zeigt 1918 bis 1920. Schätze danach das Jahr 1923.
+          en: |
+            How serious was the republic's situation? The chart shows 1918 to 1920. Then estimate the year 1923.
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -154,8 +184,8 @@ blocks:
               en: crisis
             - de: große Krise
               en: major crisis
-            - de: schwere Krise
-              en: severe crisis
+            - de: "sehr große Krise"
+              en: "very major crisis"
           punkte:
             - jahr: 1918
               name:
@@ -182,8 +212,8 @@ blocks:
               de: Fieberkurve der Republik
               en: Fever chart of the republic
             satz:
-              de: Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis schwere Krise.
-              en: Chart of the situation of the Weimar Republic, five levels from stable to severe crisis.
+              de: "Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis sehr große Krise."
+              en: "Chart of the situation of the Weimar Republic, five levels from stable to very major crisis."
             offen:
               de: "Als Nächstes:"
               en: "Next:"
@@ -193,12 +223,6 @@ blocks:
         nojs:
           de: "Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise. Offen ist 1923, Krisenjahr."
           en: "Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis. Open is 1923, crisis year."
-      - type: text
-        text:
-          de: |
-            Die Kurve zeigt 1918 bis 1920. Schätze jetzt 1923.
-          en: |
-            The chart shows 1918 to 1920. Now estimate 1923.
   - type: section
     id: uebung
     title:
@@ -231,7 +255,7 @@ blocks:
           en: Why did the government end the passive resistance in September?
         options:
           - text:
-              de: Der Staat konnte die Löhne nicht mehr bezahlen, ohne die Inflation weiter anzuheizen.
+              de: Der Staat konnte die Löhne nicht mehr zahlen, ohne die Inflation weiter anzutreiben.
               en: The state could no longer pay the wages without driving inflation further.
             correct: true
             info:
@@ -249,8 +273,8 @@ blocks:
               en: The workers in the Ruhr wanted to work for the occupiers again.
             correct: false
             info:
-              de: Der Widerstand wurde von der Regierung abgebrochen, nicht von den Arbeitern.
-              en: The resistance was ended by the government, not by the workers.
+              de: Nicht die Arbeiter beendeten den Widerstand, sondern die Regierung.
+              en: It was not the workers who ended the resistance but the government.
           - text:
               de: Die Reparationen wurden vom Völkerbund gestrichen.
               en: The reparations were cancelled by the League of Nations.
@@ -272,8 +296,8 @@ blocks:
               en: Police and Reichswehr turned against the putschists and the population did not join in.
             correct: true
             info:
-              de: Die Republik hatte 1923 noch genug Schutz, obwohl sie in der Krise war.
-              en: In 1923 the republic still had enough protection, although in crisis.
+              de: Trotz der Krise hatte die Republik 1923 noch genug Schutz.
+              en: Despite the crisis the republic still had enough protection in 1923.
           - text:
               de: Die Reichswehr half den Putschisten zuerst, wandte sich aber nach dem ersten Schuss ab.
               en: The Reichswehr first helped the putschists but turned away after the first shot.
@@ -289,12 +313,12 @@ blocks:
               de: Sie waren bewaffnet; mehrere Menschen starben.
               en: They were armed; several people died.
           - text:
-              de: Die Alliierten besetzten München, weil sie einen neuen Krieg fürchteten.
-              en: The Allies occupied Munich because they feared a new war.
+              de: Die Siegermächte besetzten München, weil sie einen neuen Krieg fürchteten.
+              en: The victors occupied Munich because they feared a new war.
             correct: false
             info:
-              de: Es war eine innere deutsche Angelegenheit.
-              en: It was an internal German matter.
+              de: Das war ein Konflikt unter Deutschen.
+              en: This was a conflict among Germans.
         explanation:
           de:
             Der Putsch scheiterte, aber das milde Urteil zeigt, wie nachsichtig viele Gerichte gegenüber rechten Tätern
@@ -303,9 +327,8 @@ blocks:
       - type: single-choice
         id: stufe-1923
         text:
-          de: Die Fieberkurve hat fünf Stufen von stabil bis schwere Krise. Wie ernst war die Lage der Republik 1923?
-          en: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation
-            in 1923?
+          de: "Die Fieberkurve hat fünf Stufen von stabil bis sehr große Krise. Wie ernst war die Lage der Republik 1923?"
+          en: "The fever chart has five levels from stable to very major crisis. How serious was the republic's situation in 1923?"
         options:
           - text:
               de: "angespannt: Wegen der Besatzung gab es Streit, aber kaum wirtschaftliche Not."
@@ -326,11 +349,11 @@ blocks:
               en: "major crisis: occupation and inflation weighed, but the state had everything under control."
             correct: false
             info:
-              de: Länder und Währung gerieten außer Kontrolle.
-              en: States and currency ran out of control.
+              de: Die Regierung verlor die Kontrolle über die Währung und über Teile des Landes.
+              en: The government lost control of the currency and of parts of the country.
           - text:
-              de: "schwere Krise: Besatzung, Inflation, Aufstände und Putschversuch trafen zusammen."
-              en: "severe crisis: occupation, inflation, uprisings and an attempted putsch came together."
+              de: "sehr große Krise: Besatzung, Inflation, Aufstände und Putschversuch trafen zusammen."
+              en: "very major crisis: occupation, inflation, uprisings and an attempted putsch came together."
             correct: true
             info:
               de: "Viele Krisen zugleich: Die Republik stand am Rand, überlebte aber."

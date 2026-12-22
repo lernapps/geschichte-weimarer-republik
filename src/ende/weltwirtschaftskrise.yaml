@@ -4,9 +4,21 @@ title:
   en: The Great Depression
 description:
   de: Wie der Börsenkrach von 1929 in Deutschland zu Massenarbeitslosigkeit und Not führte.
-  en: How the stock crash of 1929 led to mass unemployment and hardship in Germany.
+  en: How the stock market crash of 1929 led to mass unemployment and hardship in Germany.
 competencies:
   - weltwirtschaftskrise
+scope:
+  de: |
+    Wie der Börsenkrach von 1929 Deutschland traf: US-Banken forderten kurzfristige Kredite zurück, Firmen
+    verloren Geld und gingen pleite, 1931 kam eine Bankenkrise, Arbeiter wurden entlassen. Die
+    Arbeitslosenzahl stieg von etwa 1,9 Millionen (1929) auf etwa 5,6 Millionen (1932); Unterstützung gab es
+    nur knapp. Preise und Löhne sanken, anders als 1923 gab es keine Inflation. Viele verloren das Vertrauen
+    in die Parteien der Republik. Einschätzung der Lage 1929.
+  en: |
+    How the stock market crash of 1929 hit Germany: US banks called in short-term loans, firms lost money and
+    went bankrupt, a banking crisis followed in 1931, workers were dismissed. Unemployment rose from about 1.9
+    million (1929) to about 5.6 million (1932); support was meagre. Prices and wages fell, with no inflation
+    unlike 1923. Many lost trust in the parties of the republic. A judgement on 1929.
 blocks:
   - type: section
     id: einstieg
@@ -17,17 +29,21 @@ blocks:
       - type: text
         text:
           de: |
-            **Leitfrage: Wie führte eine Krise an der Börse in New York zu Not und Hunger in Deutschland?**
+            **Leitfrage: Wie führte ein Börsenkrach in New York zu Not und Hunger in Deutschland?**
 
             Hinweis: Diese Seite und die nächsten handeln von Not, politischer Gewalt und dem Ende einer Demokratie.
 
-            Am Ende dieser Seite kannst du erklären, wie die Weltwirtschaftskrise ab 1929 in Deutschland zu Massenarbeitslosigkeit und Not führte. Du weißt schon: Die Wirtschaft lebte von Krediten aus den USA.
+            Du weißt schon: Die deutsche Wirtschaft lebte von Krediten aus den USA. Am Ende dieser Seite kannst du erklären, warum deshalb ab 1929 so viele Menschen in Deutschland ihre Arbeit verloren und in Not gerieten. Diese Weltwirtschaftskrise traf viele Länder.
+
+            Wann geschah das? Der Zeitstrahl zeigt die Jahre der Krise und das Ende der Republik.
           en: |
-            **Key question: How did a crash on the stock exchange in New York lead to hardship and hunger in Germany?**
+            **Key question: How did a stock market crash in New York lead to hardship and hunger in Germany?**
 
             Note: This page and the next ones deal with hardship, political violence and the end of a democracy.
 
-            At the end of this page you can explain how the Great Depression from 1929 led to mass unemployment and hardship in Germany. You already know: the economy lived on loans from the USA.
+            You already know: the German economy lived on loans from the USA. At the end of this page you can explain why so many people in Germany therefore lost their jobs and fell into hardship from 1929. This Great Depression hit many countries.
+
+            When did this happen? The timeline shows the years of the crisis and the end of the republic.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -57,6 +73,9 @@ blocks:
                 en: Hitler chancellor
               jahr: 1933
           texte:
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
             ur:
               de: Ur­ge­schich­te
               en: Pre­his­tory
@@ -108,17 +127,21 @@ blocks:
       - type: text
         text:
           de: |
-            Im Oktober 1929 stürzten die Aktienkurse an der Börse in New York ab. Amerikanische Banken brauchten Geld und forderten ihre kurzfristigen Kredite aus Deutschland zurück. Deutsche Firmen konnten nicht weiter investieren, viele gingen pleite. Die Industrie stellte 1932 etwa 40 von 100 Waren weniger her als 1929. Dazu kam 1931 eine Bankenkrise: Sparer holten ihr Geld ab, einige Banken brachen zusammen.
+            **Der Börsenkrach.** Im Oktober 1929 stürzten die Aktienkurse an der Börse in New York ab. Die amerikanischen Banken brauchten nun selbst Geld. Deshalb forderten sie ihre kurzfristigen Kredite aus Deutschland zurück.
 
-            Die Zahl der **Arbeitslosen** stieg von etwa 1,9 Millionen im Jahr 1929 auf etwa 5,6 Millionen im Jahr 1932 (Jahresdurchschnitt). Das war etwa jeder dritte Arbeiter. Die Arbeitslosenversicherung zahlte nur kurz, danach gab es Fürsorge, oft nur wenig.
+            **Die Firmen.** Ohne dieses Geld konnten deutsche Firmen nicht mehr investieren, und viele gingen pleite. 1932 stellte die Industrie etwa 40 von 100 Waren weniger her als 1929. 1931 kam eine Bankenkrise dazu: Geldgeber zogen Kredite ab, große Firmen gingen pleite, und eine große Bank brach zusammen. Dann holten viele Sparer ihr Geld ab.
 
-            **Paul** (Sohn, erfunden): Er verliert 1931 seine Arbeit in einer Fabrik und steht stundenlang vor dem Arbeitsamt.
+            **Die Menschen.** Wer weniger verkaufen konnte, entließ Arbeiter. Die Zahl der **Arbeitslosen** stieg von etwa 1,9 Millionen im Jahr 1929 auf etwa 5,6 Millionen im Jahr 1932 (Jahresdurchschnitt). Das war etwa jeder dritte Arbeiter. Die Arbeitslosenversicherung zahlte einige Monate. Danach gab es eine geringere Krisenunterstützung, am Ende oft nur die Fürsorge, eine sehr kleine Hilfe. Anders als 1923 stiegen die Preise nicht: Preise und Löhne sanken.
+
+            **Paul** (Sohn, erfunden) verliert 1931 seine Arbeit in einer Fabrik. Nun steht er stundenlang vor dem Arbeitsamt, weil er dringend wieder Geld verdienen will.
           en: |
-            In October 1929 share prices collapsed on the stock exchange in New York. American banks needed money and demanded their short-term loans back from Germany. German firms could not invest any more, and many went bankrupt. In 1932 industry made about 40 in 100 goods less than in 1929. In 1931 there was also a banking crisis: savers withdrew their money and some banks collapsed.
+            **The stock market crash.** In October 1929 share prices collapsed on the stock exchange in New York. The American banks now needed money themselves. So they demanded their short-term loans back from Germany.
 
-            The number of **unemployed** rose from about 1.9 million in 1929 to about 5.6 million in 1932 (yearly average). That was about one in three workers. Unemployment insurance paid only for a short time, after that there was welfare, often very little.
+            **The firms.** Without this money German firms could no longer invest, and many went bankrupt. In 1932 industry made about 40 in 100 goods less than in 1929. In 1931 a banking crisis followed: lenders withdrew loans, large firms went bankrupt and a big bank collapsed. Then many savers took out their money.
 
-            **Paul** (son, invented): He loses his job in a factory in 1931 and stands for hours in front of the employment office.
+            **The people.** Those who could sell less dismissed workers. The number of **unemployed** rose from about 1.9 million in 1929 to about 5.6 million in 1932 (yearly average). That was about one in three workers. Unemployment insurance paid for some months. After that there was a smaller crisis benefit, in the end often only welfare, a very small support. Unlike in 1923, prices did not rise: prices and wages fell.
+
+            **Paul** (son, invented) loses his job in a factory in 1931. Now he stands for hours in front of the employment office, because he urgently wants to earn money again.
       - type: definition
         term:
           de: Weltwirtschaftskrise
@@ -135,8 +158,8 @@ blocks:
           en: People who want and are able to work but cannot find a job.
       - type: table
         caption:
-          de: Arbeitslose in Deutschland (Jahresdurchschnitt, Statistik)
-          en: Unemployed in Germany (yearly average, statistics)
+          de: Wie viele Menschen hatten von 1929 bis 1932 keine Arbeit? (Jahresdurchschnitt, Statistik)
+          en: How many people had no job from 1929 to 1932? (yearly average, statistics)
         rowHeaders: true
         header:
           - de: Jahr
@@ -166,6 +189,12 @@ blocks:
       de: "Die Fieberkurve: 1929"
       en: "The fever chart: 1929"
     blocks:
+      - type: text
+        text:
+          de: |
+            Wie ernst war die Lage 1929 im Vergleich zu früher? Die Fieberkurve zeigt, wie es der Republik bis 1926 ging. Schätze danach selbst das Jahr 1929.
+          en: |
+            How serious was the situation in 1929 compared with earlier years? The fever chart shows how the republic was doing up to 1926. Then estimate the year 1929 yourself.
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -178,8 +207,8 @@ blocks:
               en: crisis
             - de: große Krise
               en: major crisis
-            - de: schwere Krise
-              en: severe crisis
+            - de: "sehr große Krise"
+              en: "very major crisis"
           punkte:
             - jahr: 1918
               name:
@@ -221,8 +250,8 @@ blocks:
               de: Fieberkurve der Republik
               en: Fever chart of the republic
             satz:
-              de: Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis schwere Krise.
-              en: Chart of the situation of the Weimar Republic, five levels from stable to severe crisis.
+              de: "Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis sehr große Krise."
+              en: "Chart of the situation of the Weimar Republic, five levels from stable to very major crisis."
             offen:
               de: "Als Nächstes:"
               en: "Next:"
@@ -232,12 +261,6 @@ blocks:
         nojs:
           de: "Fieberkurve: 1924 angespannt, 1926 stabil. Offen ist 1929, Börsenkrach."
           en: "Fever chart: 1924 tense, 1926 stable. Open is 1929, stock crash."
-      - type: text
-        text:
-          de: |
-            Die Kurve zeigt die Jahre bis 1926. Schätze jetzt 1929.
-          en: |
-            The chart shows the years up to 1926. Now estimate 1929.
   - type: section
     id: uebung
     title:
@@ -248,17 +271,17 @@ blocks:
         id: faktor
         text:
           de:
-            Die Zahl der Arbeitslosen stieg von etwa 1,9 Millionen (1929) auf etwa 5,6 Millionen (1932). Um das Wievielfache
-            stieg sie? Runde auf eine Stelle nach dem Komma.
-          en: The number of unemployed rose from about 1.9 million (1929) to about 5.6 million (1932). By what factor
-            did it rise? Round to one decimal place.
+            Die Zahl der Arbeitslosen stieg von etwa 1,9 Millionen (1929) auf etwa 5,6 Millionen (1932). Wie viel Mal so
+            hoch war sie am Ende? Runde auf eine Stelle nach dem Komma.
+          en: The number of unemployed rose from about 1.9 million (1929) to about 5.6 million (1932). How many times as
+            high was it at the end? Round to one decimal place.
         answer: 2.9
         tolerance: 0.2
         mistakes:
           - answer: 3.7
             message:
-              de: Das ist die Differenz in Millionen. Gefragt ist das Vielfache, also die Teilung.
-              en: That is the difference in millions. The question asks for the multiple, so divide.
+              de: "Das ist der Unterschied in Millionen. Gefragt ist, wie viel Mal so hoch die Zahl war: Teile."
+              en: "That is the difference in millions. The question asks how many times as high the number was: divide."
         explanation:
           de: "5,6 geteilt durch 1,9 ist etwa 2,9: fast das Dreifache."
           en: "5.6 divided by 1.9 is about 2.9: almost three times."
@@ -269,12 +292,12 @@ blocks:
           en: The Great Depression brought inflation to Germany with quickly rising prices, as in 1923.
         answer: false
         explanation:
-          de: "Es war umgekehrt: Preise und Löhne sanken, und viele verloren die Arbeit."
-          en: "It was the other way round: prices and wages fell and many lost their jobs."
+          de: "Es war umgekehrt: Preise und Löhne sanken, und viele verloren ihre Arbeit."
+          en: "It was the other way round: prices and wages fell, and many lost their jobs."
       - type: single-choice
         id: kette-wwk
         text:
-          de: Welche Kette erklärt, warum die Krise aus den USA in Deutschland so hart ankam?
+          de: Welche Kette erklärt, warum die Krise aus den USA Deutschland so hart traf?
           en: Which chain explains why the crisis from the USA hit Germany so hard?
         options:
           - text:
@@ -297,8 +320,8 @@ blocks:
               en: The victorious powers raised the reparations until firms had to close.
             correct: false
             info:
-              de: Die Reparationen waren gesenkt worden und endeten 1932 faktisch.
-              en: Reparations had been lowered and in effect ended in 1932.
+              de: "Die Reparationen waren neu geordnet worden und endeten 1932 faktisch."
+              en: "Reparations had been rearranged and in effect ended in 1932."
           - text:
               de: Die Arbeiter streikten monatelang, und die Betriebe standen still.
               en: The workers went on strike for months and the firms stood idle.
@@ -307,22 +330,23 @@ blocks:
               de: Die Arbeiter wurden entlassen, sie streikten nicht.
               en: Workers were laid off; they did not strike.
         explanation:
-          de: Die Verbindung zur Weltwirtschaft machte Deutschland verwundbar.
-          en: The link to the world economy made Germany vulnerable.
+          de: Deutschland war mit der Weltwirtschaft verbunden. Deshalb traf die Krise es so leicht.
+          en: Germany was linked to the world economy. That is why the crisis could hit it so easily.
       - type: single-choice
         id: folge
         text:
-          de: Welche Folge der Not hatte später politisch das größte Gewicht?
-          en: Which result of the hardship later had the greatest political weight?
+          de: Welche Folge der Not war später für die Politik am wichtigsten?
+          en: Which result of the hardship was later most important for politics?
         options:
           - text:
-              de: Viele Menschen verloren das Vertrauen in die Parteien der Republik und wählten Parteien, die radikal
-                Hilfe versprachen.
-              en: Many people lost trust in the parties of the republic and voted for parties that promised help radically.
+              de: Viele Menschen trauten den Parteien der Republik nicht mehr und wählten Parteien, die radikale Hilfe
+                versprachen.
+              en: Many people no longer trusted the parties of the republic and voted for parties that promised radical
+                help.
             correct: true
             info:
-              de: Not und Angst machten die Wähler offen für einfache Versprechen.
-              en: Hardship and fear made voters open to simple promises.
+              de: Wer in Not ist und Angst hat, hört eher auf einfache Versprechen.
+              en: People in hardship and fear listen more readily to simple promises.
           - text:
               de: Die Menschen zogen in großer Zahl auf das Land und wählten dort gar nicht mehr.
               en: People moved to the country in large numbers and did not vote there at all.
@@ -345,14 +369,13 @@ blocks:
               de: Eine Rückkehr des Kaisers gab es nicht.
               en: There was no return of the emperor.
         explanation:
-          de: "Wirtschaftsnot wird politisch: Sie nützt denen, die einfache Antworten bieten."
-          en: "Economic hardship becomes political: it helps those who offer simple answers."
+          de: "Not verändert die Politik: Sie nützt denen, die einfache Antworten anbieten."
+          en: "Hardship changes politics: it helps those who offer simple answers."
       - type: single-choice
         id: stufe-1929
         text:
-          de: Die Fieberkurve hat fünf Stufen von stabil bis schwere Krise. Wie ernst war die Lage der Republik 1929?
-          en: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation
-            in 1929?
+          de: "Die Fieberkurve hat fünf Stufen von stabil bis sehr große Krise. Wie ernst war die Lage der Republik 1929?"
+          en: "The fever chart has five levels from stable to very major crisis. How serious was the republic's situation in 1929?"
         options:
           - text:
               de: "stabil: Die Wirtschaft wuchs weiter, und die Regierung hatte eine Mehrheit."
@@ -383,5 +406,5 @@ blocks:
               de: Das trifft eher auf 1930 und danach zu, 1929 begann es erst.
               en: That fits 1930 and later better; in 1929 it was only beginning.
         explanation:
-          de: Die Stufe ist ein Urteil; du begründest sie mit dem, was die Seite zeigt.
-          en: The level is a judgement; you give reasons from what the page shows.
+          de: Die Stufe ist ein Urteil. Du begründest sie mit dem, was die Seite zeigt.
+          en: The level is a judgement. You give reasons from what the page shows.

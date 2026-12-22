@@ -7,6 +7,21 @@ description:
   en: Why the republic calmed in the mid-twenties and how safe this calm was.
 competencies:
   - stabilisierung
+scope:
+  de: |
+    Warum sich die Republik ab 1924 beruhigte: Rentenmark und Reichsmark, Stresemanns Außenpolitik des
+    Verhandelns, der Dawes-Plan mit geringerer Reparationslast und US-Krediten, Räumung des Ruhrgebiets 1925,
+    Locarno, Aufnahme in den Völkerbund 1926, Friedensnobelpreis für Stresemann und Briand, lebendige Kultur
+    in Berlin. Brüchig blieb die Ruhe wegen der Kredite, der Arbeitslosigkeit und der Wahl des Monarchisten
+    Hindenburg 1925. Offene Aufgabe: die Lage an der Ruhr 1923, warum Menschen nicht für die Besatzer
+    arbeiteten und welche Änderung von außen anderes Handeln ermöglicht hätte.
+  en: |
+    Why the republic calmed from 1924: Rentenmark and Reichsmark, Stresemann's foreign policy of negotiation,
+    the Dawes Plan with a lighter reparations burden and US loans, evacuation of the Ruhr in 1925, Locarno,
+    joining the League of Nations in 1926, the Nobel Peace Prize for Stresemann and Briand, a lively culture
+    in Berlin. The calm stayed fragile because of the loans, unemployment and the election of the monarchist
+    Hindenburg in 1925. Open task: the situation in the Ruhr in 1923, why people did not work for the
+    occupiers and which outside change would have allowed them to act differently.
 blocks:
   - type: section
     id: einstieg
@@ -19,15 +34,15 @@ blocks:
           de: |
             **Leitfrage: Warum ging es der Republik ab 1924 besser, und wie sicher war diese Ruhe?**
 
-            Am Ende dieser Seite kannst du erklären, warum sich die Republik Mitte der 1920er-Jahre stabilisierte, auch durch die Außenpolitik Stresemanns. Du kennst das Krisenjahr 1923.
+            Am Ende dieser Seite kannst du erklären, warum sich die Republik Mitte der 1920er-Jahre stabilisierte, auch durch die Außenpolitik Stresemanns. „Goldene Zwanziger“ nennt man die ruhigeren Jahre ab 1924. Du kennst das Krisenjahr 1923.
 
-            **Anna** (Tochter, erfunden): Sie arbeitet als Schreibkraft in einem Berliner Büro, hört Radio und geht abends ins Kino. Sparen will sie nicht mehr: „Wer weiß, was das Geld morgen wert ist?“
+            **Anna** (Tochter, erfunden): Sie arbeitet als Schreibkraft in einem Berliner Büro, hört Radio und geht abends ins Kino. Sparen will sie nicht mehr, denn sie hat gesehen, wie Erspartes wertlos wurde: „Wer weiß, was das Geld morgen wert ist?“
           en: |
             **Key question: Why did things get better for the republic from 1924, and how safe was this calm?**
 
-            At the end of this page you can explain why the republic stabilised in the mid-1920s, also through Stresemann's foreign policy. You know the crisis year 1923.
+            At the end of this page you can explain why the republic stabilised in the mid-1920s, also through Stresemann's foreign policy. The calmer years from 1924 are called the “Golden Twenties”. You know the crisis year 1923.
 
-            **Anna** (daughter, invented): She works as a typist in a Berlin office, listens to the radio and goes to the cinema in the evening. She does not want to save any more: “Who knows what money will be worth tomorrow?”
+            **Anna** (daughter, invented): She works as a typist in a Berlin office, listens to the radio and goes to the cinema in the evening. She does not want to save any more, because she saw savings become worthless: “Who knows what money will be worth tomorrow?”
   - type: section
     id: gruende
     title:
@@ -39,23 +54,31 @@ blocks:
           de: |
             **Neues Geld.** 1923 kam die Rentenmark, 1924 die Reichsmark. Die Inflation war vorbei.
 
-            **Ein neuer Weg nach außen.** Gustav Stresemann war Außenminister von 1923 bis 1929. Er wollte Deutschland durch Verträge wieder stark machen, nicht durch Drohungen. Der Dawes-Plan senkte die Last der Reparationen, und amerikanische Kredite kamen ins Land. Das Ruhrgebiet wurde 1925 geräumt.
+            **Verhandeln statt drohen.** Gustav Stresemann war von 1923 bis 1929 Außenminister. Er wollte Deutschland wieder stark machen. Mit Drohungen ging das nicht, deshalb suchte er Verträge mit den Siegermächten.
 
-            **Mehr Sicherheit.** Mit den Verträgen von Locarno und der Aufnahme in den Völkerbund wurde Deutschland wieder anerkannt. Stresemann erhielt 1926 mit dem Franzosen Aristide Briand den Friedensnobelpreis.
+            **Geld aus den USA.** Auch Frankreich und Großbritannien wollten, dass Deutschland zahlen kann, denn sie selbst hatten Kriegsschulden bei den USA. Der Dawes-Plan passte deshalb die jährlichen Reparationen, also die Zahlungen an die Sieger, an die Wirtschaftskraft an. Amerikaner liehen Deutschland Geld. 1925 verließen die fremden Truppen das Ruhrgebiet.
 
-            **Kultur und Alltag.** Berlin war Weltstadt: Kino, Radio, Bauhaus, Theater, Zeitschriften.
+            **Mehr Sicherheit.** Frankreich wollte Schutz vor einem neuen deutschen Angriff. Stresemann wollte, dass man Deutschland wieder vertraut. Beides brachten die Verträge von Locarno, und Deutschland kam in den Völkerbund. Stresemann erhielt 1926 mit dem Franzosen Aristide Briand den Friedensnobelpreis.
+
+            **Kultur und Alltag.** Berlin war eine Weltstadt mit Kino, Radio, Bauhaus, Theater und Zeitschriften.
+
+            Welche Verträge halfen wie? Das zeigt die Tabelle.
           en: |
             **New money.** In 1923 the Rentenmark came, in 1924 the Reichsmark. The inflation was over.
 
-            **A new way abroad.** Gustav Stresemann was foreign minister from 1923 to 1929. He wanted to make Germany strong again through treaties, not through threats. The Dawes Plan lowered the burden of reparations, and American loans came into the country. The Ruhr was evacuated in 1925.
+            **Talking instead of threatening.** Gustav Stresemann was foreign minister from 1923 to 1929. He wanted to make Germany strong again. Threats would not work, so he sought treaties with the victorious powers.
 
-            **More security.** With the Locarno treaties and admission to the League of Nations, Germany was recognised again. In 1926 Stresemann received the Nobel Peace Prize together with the Frenchman Aristide Briand.
+            **Money from the USA.** France and Great Britain also wanted Germany to be able to pay, because they had war debts to the USA themselves. So the Dawes Plan adjusted the yearly reparations, the payments to the victors, to the strength of the economy. Americans lent Germany money. In 1925 the foreign troops left the Ruhr.
 
-            **Culture and daily life.** Berlin was a world city: cinema, radio, Bauhaus, theatre, magazines.
+            **More security.** France wanted protection against a new German attack. Stresemann wanted others to trust Germany again. The Locarno treaties brought both, and Germany joined the League of Nations. In 1926 Stresemann received the Nobel Peace Prize together with the Frenchman Aristide Briand.
+
+            **Culture and daily life.** Berlin was a world city with cinema, radio, Bauhaus, theatre and magazines.
+
+            Which treaties helped, and how? The table shows it.
       - type: table
         caption:
-          de: Die Außenpolitik der Mitte der zwanziger Jahre
-          en: Foreign policy of the mid-twenties
+          de: Welche Verträge halfen Deutschland, und wie?
+          en: Which treaties helped Germany, and how?
         rowHeaders: true
         header:
           - de: Vertrag
@@ -69,9 +92,8 @@ blocks:
               en: Reparations according to ability to pay; American loans for the economy
           - - de: Locarno, 1925
               en: Locarno, 1925
-            - de: Deutschland erkennt seine Westgrenzen an, die Ostgrenzen nicht; Frankreich und Belgien erkennen sie
-                an
-              en: Germany accepts its western borders, but not the eastern ones; France and Belgium accept them
+            - de: "Deutschland, Frankreich und Belgien erkennen die Grenzen im Westen an. Die Grenzen im Osten erkennt Deutschland nicht an"
+              en: "Germany, France and Belgium accept the borders in the west. Germany does not accept the borders in the east"
           - - de: Völkerbund, 1926
               en: League of Nations, 1926
             - de: Deutschland wird aufgenommen und erhält einen ständigen Ratssitz
@@ -94,15 +116,25 @@ blocks:
       - type: text
         text:
           de: |
-            Die Ruhe war brüchig. Die Wirtschaft hing von kurzfristigen Krediten aus den USA ab. Es gab weiterhin viele Arbeitslose. Und 1925 wählte das Volk nach dem Tod Friedrich Eberts Paul von Hindenburg zum Reichspräsidenten, einen Monarchisten, der die Republik innerlich ablehnte.
+            **Die Ruhe war brüchig.** Die Wirtschaft hing an Krediten aus den USA, die schnell zurückgefordert werden konnten. Viele Menschen blieben ohne Arbeit.
+
+            **Ein neuer Reichspräsident.** 1925 starb Friedrich Ebert. Viele Wähler wünschten sich einen bekannten, starken Mann und wählten den früheren Heerführer Paul von Hindenburg zum Reichspräsidenten. Er war Monarchist, wollte also einen Kaiser, und lehnte die Republik innerlich ab.
           en: |
-            The calm was fragile. The economy depended on short-term loans from the USA. There were still many unemployed. And in 1925, after the death of Friedrich Ebert, the people elected Paul von Hindenburg as Reich President, a monarchist who inwardly rejected the republic.
+            **The calm was fragile.** The economy depended on loans from the USA that could be called back quickly. Many people remained without work.
+
+            **A new Reich President.** In 1925 Friedrich Ebert died. Many voters wished for a well-known, strong man and elected the former army commander Paul von Hindenburg as Reich President. He was a monarchist, so he wanted an emperor, and inwardly rejected the republic.
   - type: section
     id: kurve
     title:
       de: "Die Fieberkurve: 1924"
       en: "The fever chart: 1924"
     blocks:
+      - type: text
+        text:
+          de: |
+            Wie ernst war die Lage der Republik? Die Kurve zeigt 1918 bis 1923. Schätze danach 1924, das Jahr des Dawes-Plans.
+          en: |
+            How serious was the republic's situation? The chart shows 1918 to 1923. Then estimate 1924, the year of the Dawes Plan.
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -115,8 +147,8 @@ blocks:
               en: crisis
             - de: große Krise
               en: major crisis
-            - de: schwere Krise
-              en: severe crisis
+            - de: "sehr große Krise"
+              en: "very major crisis"
           punkte:
             - jahr: 1918
               name:
@@ -148,8 +180,8 @@ blocks:
               de: Fieberkurve der Republik
               en: Fever chart of the republic
             satz:
-              de: Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis schwere Krise.
-              en: Chart of the situation of the Weimar Republic, five levels from stable to severe crisis.
+              de: "Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis sehr große Krise."
+              en: "Chart of the situation of the Weimar Republic, five levels from stable to very major crisis."
             offen:
               de: "Als Nächstes:"
               en: "Next:"
@@ -157,15 +189,8 @@ blocks:
               de: "Die Figuren:"
               en: "The figures:"
         nojs:
-          de: "Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise, 1923 schwere Krise. Offen ist 1924, Dawes-Plan."
-          en: "Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis, 1923 severe crisis. Open is 1924, Dawes
-            Plan."
-      - type: text
-        text:
-          de: |
-            Die Kurve zeigt 1918 bis 1923. Schätze jetzt 1924: Dawes-Plan und neue Währung.
-          en: |
-            The chart shows 1918 to 1923. Now estimate 1924: Dawes Plan and new currency.
+          de: "Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise, 1923 sehr große Krise. Offen ist 1924, Dawes-Plan."
+          en: "Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis, 1923 very major crisis. Open is 1924, Dawes Plan."
   - type: section
     id: uebung
     title:
@@ -182,8 +207,8 @@ blocks:
               de: Der Dawes-Plan
               en: The Dawes Plan
             right:
-              de: Weniger Last durch Reparationen, dazu Kredite aus den USA
-              en: Less burden from reparations, plus loans from the USA
+              de: "Reparationen nach Wirtschaftskraft, dazu Kredite aus den USA"
+              en: "Reparations according to economic strength, plus loans from the USA"
           - left:
               de: Die Verträge von Locarno
               en: The Locarno treaties
@@ -205,9 +230,8 @@ blocks:
       - type: single-choice
         id: stufe-1924
         text:
-          de: Die Fieberkurve hat fünf Stufen von stabil bis schwere Krise. Wie ernst war die Lage der Republik 1924?
-          en: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation
-            in 1924?
+          de: "Die Fieberkurve hat fünf Stufen von stabil bis sehr große Krise. Wie ernst war die Lage der Republik 1924?"
+          en: "The fever chart has five levels from stable to very major crisis. How serious was the republic's situation in 1924?"
         options:
           - text:
               de: "stabil: Die neue Währung und der Dawes-Plan lösten alle Probleme."
@@ -228,14 +252,14 @@ blocks:
               en: "crisis: the inflation went on and the reparations rose even more."
             correct: false
             info:
-              de: Die Reichsmark war stabil, und der Dawes-Plan senkte die Raten.
-              en: The Reichsmark was stable and the Dawes Plan lowered the instalments.
+              de: "Die Reichsmark war stabil, und der Dawes-Plan passte die Raten an die Wirtschaftskraft an."
+              en: "The Reichsmark was stable and the Dawes Plan adjusted the instalments to the strength of the economy."
           - text:
               de: "große Krise: Rechte und Linke kämpften offen auf den Straßen gegeneinander."
               en: "major crisis: the right and the left fought openly in the streets."
             correct: false
             info:
-              de: Das war eher 1920 und 1923 so, 1924 beruhigte sich die Lage.
+              de: So war es eher 1920 und 1923. 1924 beruhigte sich die Lage.
               en: That was more the case in 1920 and 1923; in 1924 things calmed.
         explanation:
           de: Die Stufe ist ein Urteil; du begründest sie mit dem, was die Seite zeigt.
@@ -251,15 +275,15 @@ blocks:
               en: The economy lived on short-term foreign loans, and many enemies of the republic remained.
             correct: true
             info:
-              de: Beides würde in der Weltwirtschaftskrise gefährlich.
-              en: Both would become dangerous in the Great Depression.
+              de: Beides wurde in der Weltwirtschaftskrise gefährlich.
+              en: Both became dangerous in the Great Depression.
           - text:
               de: Die Reparationen stiegen wieder stark an, und die Inflation kehrte 1925 zurück.
               en: Reparations rose strongly again, and inflation returned in 1925.
             correct: false
             info:
-              de: Die Reichsmark blieb stabil, und der Dawes-Plan senkte die Raten.
-              en: The Reichsmark stayed stable, and the Dawes Plan lowered the instalments.
+              de: "Die Reichsmark blieb stabil, und der Dawes-Plan passte die Raten an die Wirtschaftskraft an."
+              en: "The Reichsmark stayed stable, and the Dawes Plan adjusted the instalments to the strength of the economy."
           - text:
               de: Die Verträge von Locarno wurden von Frankreich 1925 bald wieder gekündigt.
               en: The Locarno treaties were soon cancelled by France in 1925.
@@ -275,8 +299,8 @@ blocks:
               de: Er gewann knapp; viele Wähler anderer Parteien stützten die Republik weiter.
               en: He won narrowly; many voters of other parties still backed the republic.
         explanation:
-          de: Eine ruhige Zeit kann trügen. Das lernst du im nächsten Kapitel.
-          en: A calm time can deceive. You learn that in the next chapter.
+          de: Ruhe kann täuschen. Warum, siehst du im nächsten Kapitel.
+          en: Calm can deceive. The next chapter shows why.
       - type: ordering
         id: stationen
         text:
@@ -294,3 +318,36 @@ blocks:
         explanation:
           de: Erst das Geld, dann die Reparationen, dann die Sicherheit, dann der Völkerbund (1923, 1924, 1925, 1926).
           en: First money, then reparations, then security, then the League (1923, 1924, 1925, 1926).
+      - type: open-task
+        id: ruhr-handeln
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage im Ruhrgebiet 1923 war und was die Menschen dazu brachte, nicht für die Besatzer zu arbeiten. Was hätte sich von außen ändern müssen (durch etwas, das diese Menschen nicht selbst bestimmen konnten), damit sie anders gehandelt hätten?"
+          en: "Describe in your own words what the situation in the Ruhr was like in 1923 and what led people not to work for the occupiers. What would have had to change from outside (through something these people could not decide themselves) for them to act differently?"
+        points:
+          - text:
+              de: Frankreich und Belgien besetzten das Ruhrgebiet, weil Reparationen ausblieben.
+              en: France and Belgium occupied the Ruhr because reparations had not been paid.
+            source: /krisen/krisenjahr-1923/#ereignisse
+          - text:
+              de: Die Regierung rief zum passiven Widerstand auf und zahlte die Löhne.
+              en: The government called for passive resistance and paid the wages.
+            source: /krisen/krisenjahr-1923/#ereignisse
+          - text:
+              de: Gedrucktes Geld trieb die Inflation an.
+              en: Printed money drove up inflation.
+            source: /krisen/inflation-1923/#erklaerung
+          - text:
+              de: "Von außen: Ohne Besetzung hätte es keinen Widerstand gegeben."
+              en: "From outside: without the occupation there would have been no resistance."
+            source: /krisen/krisenjahr-1923/#ereignisse
+        solution:
+          de: Französische und belgische Truppen hatten das Ruhrgebiet besetzt, weil Deutschland Reparationen schuldig
+            blieb. Viele Menschen wollten nicht für fremde Truppen arbeiten. Die Regierung wollte sich nicht beugen, rief
+            zum Widerstand auf und zahlte den Lohn weiter. Anders hätten die Menschen gehandelt, wenn die Siegermächte
+            verhandelt und die Zahlungen früher an die Kraft der Wirtschaft angepasst hätten, wie später im Dawes-Plan.
+            Dann wäre das Ruhrgebiet wohl nicht besetzt worden.
+          en: French and Belgian troops had occupied the Ruhr because Germany had not paid reparations. Many people did
+            not want to work for foreign troops. The government did not want to give in, called for resistance and went
+            on paying wages. People would have acted differently if the victorious powers had negotiated and adjusted the
+            payments to the strength of the economy earlier, as the Dawes Plan later did. Then the Ruhr would probably
+            not have been occupied.

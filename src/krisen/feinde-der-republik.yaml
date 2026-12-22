@@ -7,6 +7,21 @@ description:
   en: "Who fought the republic from the right and the left: stab-in-the-back myth, Kapp putsch, murders and uprisings."
 competencies:
   - feinde-der-republik
+scope:
+  de: |
+    Wer die Republik bekämpfte: Von rechts die Dolchstoßlegende, obwohl die Heeresführung 1918 selbst den
+    Waffenstillstand verlangt hatte, der Kapp-Putsch 1920, den ein Generalstreik beendete, während die
+    Reichswehr die Regierung nicht schützte, und die Morde an Erzberger 1921 und Rathenau 1922, auch aus
+    Judenhass. Von links die KPD mit dem Ziel einer Räterepublik und Aufständen in Mitteldeutschland 1921 und
+    Hamburg 1923. Gegen rechts ging die Republik oft milder vor. Aussagen Hindenburgs und Wirths werden als
+    Quellen eingeordnet; Einschätzung der Lage 1920.
+  en: |
+    Who fought the republic: on the right the stab-in-the-back myth, although the army command had itself
+    demanded the armistice in 1918, the Kapp putsch of 1920, ended by a general strike while the Reichswehr
+    did not protect the government, and the murders of Erzberger in 1921 and Rathenau in 1922, also out of
+    hatred of Jews. On the left the KPD, aiming at a council republic, with uprisings in central Germany in
+    1921 and Hamburg in 1923. The republic often acted more mildly against the right. Statements by Hindenburg
+    and Wirth are examined as sources; a judgement on 1920.
 blocks:
   - type: section
     id: einstieg
@@ -19,15 +34,19 @@ blocks:
           de: |
             **Leitfrage: Wer kämpfte gegen die Weimarer Republik, und womit?**
 
-            Hinweis: Diese Seite spricht von politischen Morden.
+            Hinweis: Es geht um politische Morde.
 
-            Am Ende dieser Seite kannst du erklären, wie Gegner von rechts und links gegen die Demokratie kämpften, zum Beispiel mit der Dolchstoßlegende. Du weißt schon: Viele Deutsche lehnten den Versailler Vertrag ab, und die Revolution hatte die Gesellschaft gespalten.
+            Am Ende kannst du erklären, wie Rechte und Linke die Demokratie bekämpften.
+
+            Der Zeitstrahl zeigt, wann.
           en: |
             **Key question: Who fought against the Weimar Republic, and with what?**
 
             Note: This page speaks of political murders.
 
-            At the end of this page you can explain how enemies from the right and the left fought against democracy, for example with the stab-in-the-back myth. You already know: many Germans rejected the Treaty of Versailles, and the revolution had split society.
+            At the end you can explain how the right and the left fought democracy. You know: many rejected the Treaty of Versailles, and the revolution had divided the country.
+
+            When did this happen? The timeline shows it.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -84,6 +103,9 @@ blocks:
             ereignisse:
               de: "Eingetragen:"
               en: "Marked:"
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
             davor:
               de: "Davor schon eingetragen:"
               en: "Already marked before:"
@@ -110,28 +132,33 @@ blocks:
       - type: text
         text:
           de: |
-            Rechte Gegner wollten die Republik und ihre Politiker bekämpfen. Sie verbreiteten die **Dolchstoßlegende**: Das Heer sei im Krieg nicht besiegt worden, sondern von Revolutionären und Politikern „von hinten erdolcht“ worden. Das stimmt nicht. Die Oberste Heeresleitung selbst hatte im Herbst 1918 den Waffenstillstand verlangt, weil sie nicht mehr siegen konnte.
+            **Rechts** wollten viele einen starken Staat wie das Kaiserreich. Sie gaben den Politikern die Schuld an Niederlage und Versailler Vertrag und verbreiteten die **Dolchstoßlegende**. Dabei hatte die Oberste Heeresleitung, die Führung des Heeres, 1918 selbst den Waffenstillstand verlangt, weil sie nicht mehr siegen konnte.
 
-            Im März 1920 besetzten Freikorps unter General von Lüttwitz Berlin und riefen Wolfgang Kapp zum Kanzler aus. Die Regierung floh. Gewerkschaften und Arbeiter riefen den Generalstreik aus, und der **Kapp-Putsch** brach nach wenigen Tagen zusammen.  Rechte Attentäter ermordeten Politiker der Republik, 1921 Matthias Erzberger und 1922 Walther Rathenau.
+            **Putsch.** Wegen des Versailler Vertrags musste das Heer kleiner werden. Deshalb sollten auch Freikorps, bewaffnete Trupps früherer Soldaten, aufgelöst werden. Aus Protest besetzten einige im März 1920 unter General von Lüttwitz Berlin und riefen ihren Verbündeten Wolfgang Kapp zum Reichskanzler aus. Die Regierung floh, weil ihr Heer, die Reichswehr, sie nicht schützte. Arbeiter und Gewerkschaften streikten. Ohne Verkehr, Strom und Verwaltung konnten die Putschisten nicht regieren: Der **Kapp-Putsch** scheiterte.
+
+            **Morde.** Rechte Attentäter hielten Politiker für Verräter. 1921 ermordeten sie Matthias Erzberger, der den Waffenstillstand unterschrieben hatte, 1922 Außenminister Walther Rathenau. Rathenau hassten sie auch, weil er Jude war.
           en: |
-            Enemies on the right wanted to fight the republic and its politicians. They spread the **stab-in-the-back myth**: the army had not been beaten in the war but “stabbed in the back” by revolutionaries and politicians. That is not true. The army command itself had demanded the armistice in autumn 1918 because it could no longer win.
+            **On the right** many wanted a strong state like the Empire. They blamed the politicians for defeat and the Treaty of Versailles and spread the **stab-in-the-back myth**. Yet the army command, the leadership of the army, had demanded the armistice in 1918 because it could no longer win.
 
-            In March 1920 Freikorps under General von Lüttwitz occupied Berlin and proclaimed Wolfgang Kapp chancellor. The government fled. Trade unions and workers called a general strike, and the **Kapp putsch** collapsed after a few days.  Right-wing assassins murdered politicians of the republic, Matthias Erzberger in 1921 and Walther Rathenau in 1922.
+            **Putsch.** Because of the Treaty of Versailles the army had to become smaller. So Freikorps, armed bands of former soldiers, were to be disbanded too. In protest, in March 1920 some occupied Berlin under General von Lüttwitz and proclaimed Wolfgang Kapp, one of their allies, Reich Chancellor. The government fled because its army, the Reichswehr, did not protect it. Workers and trade unions went on strike. Without transport, power and administration the putschists could not govern: the **Kapp putsch** failed.
+
+            **Murders.** Right-wing assassins saw politicians as traitors. In 1921 they murdered Matthias Erzberger, who had signed the armistice, in 1922 Foreign Minister Walther Rathenau. They also hated him because he was Jewish.
       - type: definition
         term:
           de: Dolchstoßlegende
           en: Stab-in-the-back myth
         explanation:
-          de: Die falsche Behauptung, das deutsche Heer sei 1918 unbesiegt gewesen und von Politikern und Revolutionären
-            verraten worden.
-          en: The false claim that the German army was undefeated in 1918 and betrayed by politicians and revolutionaries.
+          de:
+            Die falsche Behauptung, das Heer sei 1918 nicht besiegt, sondern von Politikern und Revolutionären „von hinten
+            erdolcht“ worden.
+          en: The false claim that the army was not beaten in 1918 but “stabbed in the back” by politicians and revolutionaries.
       - type: definition
         term:
           de: Generalstreik
           en: General strike
         explanation:
-          de: Ein Streik, an dem fast alle Arbeiter eines Landes teilnehmen und das ganze Leben still steht.
-          en: A strike in which almost all workers of a country take part and all life stands still.
+          de: Ein Streik fast aller Arbeiter eines Landes, der das Leben lahmlegt.
+          en: A strike of almost all workers of a country that brings life to a halt.
       - type: true-false
         id: heer-waffenstillstand
         text:
@@ -166,8 +193,8 @@ blocks:
       - &id002
         type: table
         caption:
-          de: "Quellenkärtchen: Hindenburgs Aussage"
-          en: "Source card: Hindenburg's statement"
+          de: "Quellenkärtchen: Wer sagte das über den Dolchstoß, und wozu?"
+          en: "Source card: who said this about the stab in the back, and why?"
         rowHeaders: true
         header:
           - de: Frage
@@ -193,7 +220,7 @@ blocks:
               en: For the committee and the newspapers
           - - de: Warum?
               en: Why?
-            - de: Die Aussage lenkte die Schuld an der Niederlage von der Armee auf die Politiker.
+            - de: Die Aussage schob die Schuld an der Niederlage vom Heer auf die Politiker.
               en: The statement turned the blame for defeat from the army towards politicians.
       - type: quote
         text:
@@ -213,8 +240,8 @@ blocks:
         licence: gemeinfrei
       - type: table
         caption:
-          de: "Quellenkärtchen: Wirths Rede"
-          en: "Source card: Wirth's speech"
+          de: "Quellenkärtchen: Wer warnte nach dem Mord an Rathenau, und wovor?"
+          en: "Source card: who gave a warning after Rathenau’s murder, and against what?"
         rowHeaders: true
         header:
           - de: Frage
@@ -229,7 +256,7 @@ blocks:
           - - de: Wer?
               en: Who?
             - de: Joseph Wirth, Reichskanzler, Zentrum
-              en: Joseph Wirth, chancellor, Centre Party
+              en: Joseph Wirth, Reich Chancellor, Centre Party
           - - de: Wann?
               en: When?
             - de: 25. Juni 1922, einen Tag nach dem Mord an Rathenau
@@ -251,29 +278,31 @@ blocks:
       - type: text
         text:
           de: |
-            Auch links gab es Gegner. Die **KPD** wollte statt der Republik eine Räterepublik nach dem Vorbild Sowjetrusslands. Sie rief mehrfach zu Aufständen auf, zum Beispiel 1921 in Mitteldeutschland und 1923 in Hamburg. Die Aufstände scheiterten. Die Republik antwortete mit Polizei und Reichswehr. Gegen rechts ging sie dagegen oft milder vor.
+            **Links** wollte die **KPD** eine Räterepublik wie in Sowjetrussland: Arbeiterräte sollten regieren. Viele arme Arbeiter waren enttäuscht von der Revolution. Aufstände in Mitteldeutschland (1921) und Hamburg (1923) scheiterten an Polizei und Reichswehr. Gegen rechte Täter ging die Republik oft milder vor als gegen linke, weil viele Richter und Offiziere am Kaiserreich hingen.
+
+            Die KPD versprach 1924 höhere Löhne, den Achtstundentag und Brot für Kinder ([Plakat](http://digital.wlb-stuttgart.de/purl/kxp192836103X)). Wir zeigen es aus Urheberrechtsgründen nicht.
           en: |
-            There were enemies on the left too. The **KPD** wanted a council republic on the model of Soviet Russia instead of the republic. It called several times for uprisings, for example in central Germany in 1921 and in Hamburg in 1923. The uprisings failed. The republic answered with police and the Reichswehr. Against the right it often acted more mildly.
-      - type: text
-        text:
-          de: |
-            Ein KPD-Wahlplakat von 1924 versprach höhere Löhne, den Achtstundentag und Brot für hungernde Kinder. Du findest es bei der [Landesbibliothek Stuttgart](http://digital.wlb-stuttgart.de/purl/kxp192836103X). Wir zeigen es nicht: Es ist vermutlich noch urheberrechtlich geschützt.
-          en: |
-            A KPD election poster of 1924 promised higher wages, the eight-hour day and bread for hungry children. You can find it at the [Stuttgart State Library](http://digital.wlb-stuttgart.de/purl/kxp192836103X). We do not show it: it is probably still protected by copyright.
+            **On the left** the **KPD** wanted a council republic like Soviet Russia, where workers' councils govern. Many poor workers were disappointed with the revolution. Uprisings in central Germany (1921) and Hamburg (1923) were crushed by police and Reichswehr. Against offenders on the right the republic often acted more mildly than against those on the left, because many judges and officers were loyal to the Empire.
+
+            In 1924 the KPD promised higher wages, the eight-hour day and bread for children ([poster](http://digital.wlb-stuttgart.de/purl/kxp192836103X)). We do not show it for copyright reasons.
       - type: definition
         term:
           de: KPD
           en: KPD
         explanation:
-          de: Die Kommunistische Partei Deutschlands, gegründet 1918/19; sie wollte eine Räterepublik nach sowjetischem
-            Vorbild.
-          en: The Communist Party of Germany, founded 1918/19; it wanted a council republic on the Soviet model.
+          de: Die Kommunistische Partei Deutschlands, gegründet 1918/19.
+          en: The Communist Party of Germany, founded 1918/19.
   - type: section
     id: kurve
     title:
       de: "Die Fieberkurve: 1920"
       en: "The fever chart: 1920"
     blocks:
+      - type: text
+        text:
+          de: |
+            Wie ernst war die Lage 1920? Die Kurve zeigt die Jahre davor.
+          en: "How serious was the situation in 1920? The chart shows the years before."
       - type: vue-component
         component: VerlaufskurveAnzeige
         props:
@@ -286,8 +315,8 @@ blocks:
               en: crisis
             - de: große Krise
               en: major crisis
-            - de: schwere Krise
-              en: severe crisis
+            - de: "sehr große Krise"
+              en: "very major crisis"
           punkte:
             - jahr: 1918
               name:
@@ -309,8 +338,8 @@ blocks:
               de: Fieberkurve der Republik
               en: Fever chart of the republic
             satz:
-              de: Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis schwere Krise.
-              en: Chart of the situation of the Weimar Republic, five levels from stable to severe crisis.
+              de: "Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis sehr große Krise."
+              en: "Chart of the situation of the Weimar Republic, five levels from stable to very major crisis."
             offen:
               de: "Als Nächstes:"
               en: "Next:"
@@ -320,12 +349,6 @@ blocks:
         nojs:
           de: "Fieberkurve: 1918 große Krise, 1919 Krise. Offen ist 1920, Kapp-Putsch."
           en: "Fever chart: 1918 major crisis, 1919 crisis. Open is 1920, Kapp putsch."
-      - type: text
-        text:
-          de: |
-            Die Kurve zeigt 1918 und 1919. Schätze jetzt 1920: den Kapp-Putsch.
-          en: |
-            The chart shows 1918 and 1919. Now estimate 1920: the Kapp putsch.
   - type: section
     id: uebung
     title:
@@ -342,26 +365,26 @@ blocks:
           - *id002
         options:
           - text:
-              de: Er wollte die Armee entlasten und die Schuld an der Niederlage anderen geben.
+              de: Er wollte das Heer entlasten und die Schuld an der Niederlage anderen geben.
               en: He wanted to shift the blame for defeat from the army onto others.
             correct: true
             info:
-              de: Die Armee hatte den Krieg verloren. Die Legende machte die Republik zum Sündenbock.
+              de: Das Heer hatte den Krieg verloren. Die Legende machte die Republik zum Sündenbock.
               en: The army had lost the war. The myth made the republic the scapegoat.
           - text:
               de: Er wollte genau berichten, wie die Front im Herbst 1918 zusammengebrochen war.
               en: He wanted to report exactly how the front collapsed in autumn 1918.
             correct: false
             info:
-              de: Er selbst hatte den Waffenstillstand verlangt, was die Legende ausblendet.
-              en: He himself had demanded the armistice, which the myth ignores.
+              de: Er selbst hatte den Waffenstillstand verlangt. Das verschweigt die Legende.
+              en: He himself had demanded the armistice. The myth hides this.
           - text:
-              de: Er wollte die Alliierten überzeugen, den Versailler Vertrag zu mildern.
-              en: He wanted to convince the Allies to soften the Treaty of Versailles.
+              de: Er wollte die Siegermächte überzeugen, den Versailler Vertrag zu mildern.
+              en: He wanted to win over the victors to soften the Treaty of Versailles.
             correct: false
             info:
-              de: Er sprach vor einem deutschen Ausschuss, nicht vor den Alliierten, und der Vertrag war schon unterzeichnet.
-              en: He spoke before a German committee, not the Allies, and the treaty was already signed.
+              de: Er sprach vor einem deutschen Ausschuss, nicht vor den Siegern, und der Vertrag war schon unterschrieben.
+              en: He spoke before a German committee, not the victors, and the treaty was already signed.
           - text:
               de: Er wollte einem englischen General für seine Hilfe im Krieg danken.
               en: He wanted to thank an English general for help in the war.
@@ -425,12 +448,12 @@ blocks:
               de: "Die Reichswehr hielt sich zurück: „Truppe schießt nicht auf Truppe“."
               en: "The Reichswehr held back: “troops do not fire on troops”."
           - text:
-              de: Die Alliierten drohten mit einem neuen Krieg.
-              en: The Allies threatened a new war.
+              de: Die Siegermächte drohten mit einem neuen Krieg.
+              en: The victorious powers threatened a new war.
             correct: false
             info:
-              de: Das war eine innere Krise; die Alliierten griffen nicht ein.
-              en: It was an internal crisis; the Allies did not step in.
+              de: Das war eine Krise im Inneren; die Siegermächte griffen nicht ein.
+              en: It was a crisis inside Germany; the victorious powers did not step in.
           - text:
               de: Kapp gab auf, weil die Wahl verloren war.
               en: Kapp gave up because the election was lost.
@@ -445,9 +468,8 @@ blocks:
       - type: single-choice
         id: stufe-1920
         text:
-          de: Die Fieberkurve hat fünf Stufen von stabil bis schwere Krise. Wie ernst war die Lage der Republik 1920?
-          en: The fever chart has five levels from stable to severe crisis. How serious was the republic's situation
-            in 1920?
+          de: "Die Fieberkurve hat fünf Stufen von stabil bis sehr große Krise. Wie ernst war die Lage der Republik 1920?"
+          en: "The fever chart has five levels from stable to very major crisis. How serious was the republic's situation in 1920?"
         options:
           - text:
               de: "angespannt: Der Putsch war schnell vorbei und änderte kaum etwas."
@@ -457,8 +479,8 @@ blocks:
               de: "Die Regierung musste Berlin verlassen: Das änderte viel."
               en: "The government had to leave Berlin: that changed a lot."
           - text:
-              de: "Krise: Der Putsch betraf nur Berlin, und die Armee schlug ihn schnell nieder."
-              en: "crisis: the putsch only affected Berlin and the army put it down quickly."
+              de: "Krise: Der Putsch betraf nur Berlin, und die Reichswehr schlug ihn schnell nieder."
+              en: "crisis: the putsch only affected Berlin and the Reichswehr put it down quickly."
             correct: false
             info:
               de: Die Reichswehr schlug ihn nicht nieder, ein Generalstreik tat es.
@@ -468,11 +490,11 @@ blocks:
               en: "major crisis: the government had to leave Berlin and a strike ended the putsch."
             correct: true
             info:
-              de: Die Republik wurde vertrieben und gerettet, aber nicht von ihrer Armee.
-              en: The republic was driven out and saved, but not by its army.
+              de: Die Regierung musste fliehen. Gerettet wurde die Republik, aber nicht von ihrem Heer.
+              en: The government had to flee. The republic was saved, but not by its army.
           - text:
-              de: "schwere Krise: Die Republik war gestürzt, und eine Militärregierung herrschte."
-              en: "severe crisis: the republic had fallen and a military government ruled."
+              de: "sehr große Krise: Die Republik war gestürzt, und eine Militärregierung herrschte."
+              en: "very major crisis: the republic had fallen and a military government ruled."
             correct: false
             info:
               de: Die Regierung kehrte zurück; eine Militärregierung gab es nicht.
