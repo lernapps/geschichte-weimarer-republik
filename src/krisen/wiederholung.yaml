@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: "Kurze Wiederholung: der Versailler Vertrag."
+  en: "A short recap: the Treaty of Versailles."
+recap: geschichte/versailler-vertrag
+scope:
+  de: |
+    Wiederholung zum Versailler Vertrag: Gebietsabtretungen, Heer mit höchstens 100 000 Mann, Reparationen und
+    Artikel 231, der Deutschland für den Krieg verantwortlich machte. Viele Deutsche nannten ihn ein „Diktat“,
+    weil Deutschland nicht mitverhandeln durfte.
+  en: |
+    Recap of the Treaty of Versailles: loss of territory, an army of at most 100,000 men, reparations and
+    Article 231, which made Germany responsible for the war. Many Germans called it a “Diktat” because Germany
+    was not allowed to take part in the talks.
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? Dann geht es gleich los.
+
+        - **Versailler Vertrag:** Ich kann die wichtigsten Bestimmungen des Versailler Vertrags nennen und erklären, warum viele Deutsche ihn ablehnten. Die Siegermächte wollten, dass Deutschland für die Kriegsschäden zahlt und nicht noch einmal angreifen kann. Deshalb musste Deutschland Gebiete abgeben, das Heer auf 100 000 Mann verkleinern und Reparationen zahlen, also Geld an die Sieger. Artikel 231 machte Deutschland für den Krieg verantwortlich. Viele Deutsche nannten den Vertrag ein „Diktat“, weil Deutschland nicht mitverhandeln durfte.
+      en: |
+        Can you do this already? Then let's start.
+
+        - **Treaty of Versailles:** I can name the most important terms of the Treaty of Versailles and explain why many Germans rejected it. The victorious powers wanted Germany to pay for the war damage and to be unable to attack again. So Germany had to give up land, reduce its army to 100,000 men and pay reparations, which means money to the victors. Article 231 made Germany responsible for the war. Many Germans called the treaty a “Diktat” because Germany was not allowed to take part in the talks.

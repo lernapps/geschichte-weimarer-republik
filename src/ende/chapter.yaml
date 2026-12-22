@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das Ende der Republik
+  en: The end of the republic
+summary:
+  de: "Wie die erste deutsche Demokratie scheiterte: durch die Weltwirtschaftskrise, die Präsidialkabinette und den
+    Aufstieg der NSDAP."
+  en:
+    "How the first German democracy failed: through the Great Depression, the presidential cabinets and the rise of the
+    Nazi Party."
+pages:
+  - weltwirtschaftskrise
+  - praesidialkabinette
+  - aufstieg-der-nsdap
+  - scheitern-von-weimar
+selfAssessment:
+  pages:
+    - exercises:
+        - /ende/weltwirtschaftskrise/#faktor
+        - /ende/weltwirtschaftskrise/#kette-wwk
+        - /ende/praesidialkabinette/#verhaeltnis
+    - exercises:
+        - /ende/praesidialkabinette/#namen
+        - /ende/aufstieg-der-nsdap/#wahl-1930
+        - /ende/aufstieg-der-nsdap/#wahlfolge
+    - exercises:
+        - /ende/scheitern-von-weimar/#belege
+        - /ende/scheitern-von-weimar/#einseitig

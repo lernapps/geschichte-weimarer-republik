@@ -1,0 +1,26 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Die Republik entsteht
+  en: The republic begins
+summary:
+  de: "Deutschland verlor den Ersten Weltkrieg. Wie entstand daraus die erste deutsche Demokratie? Es geht um die Revolution, den Streit um die neue Ordnung, die Verfassung und das Frauenwahlrecht."
+  en: "Germany lost the First World War. How did the first German democracy come out of this? The topics are the revolution, the argument about the new order, the constitution and women's right to vote."
+pages:
+  - wiederholung
+  - novemberrevolution
+  - raete-oder-parlament
+  - weimarer-verfassung
+  - frauenwahlrecht
+selfAssessment:
+  pages:
+    - exercises:
+        - /republik/novemberrevolution/#reihenfolge
+        - /republik/novemberrevolution/#zwei-republiken
+        - /republik/raete-oder-parlament/#gruppen-ziele
+    - exercises:
+        - /republik/raete-oder-parlament/#wege
+        - /republik/weimarer-verfassung/#kanzler
+        - /republik/weimarer-verfassung/#artikel
+    - exercises:
+        - /republik/frauenwahlrecht/#anteil
+        - /republik/frauenwahlrecht/#reihenfolge

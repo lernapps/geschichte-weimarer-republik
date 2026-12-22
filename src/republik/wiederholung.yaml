@@ -1,0 +1,37 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Das brauchst du hier
+  en: What you need here
+description:
+  de: "Kurze Wiederholung: die Verfassung des Kaiserreichs, das Jahr 1917 und die Frauenbewegung."
+  en: "A short recap: the constitution of the empire, the year 1917 and the women's movement."
+recap:
+  - geschichte/verfassung-des-kaiserreichs
+  - geschichte/epochenjahr-1917
+  - geschichte/frauenbewegung
+scope:
+  de: |
+    Wiederholung von Vorwissen: Im Kaiserreich ernannte der Kaiser den Reichskanzler, der Reichstag konnte den
+    Reichskanzler nicht abwählen. 1917 begann eine neue Zeit, weil die USA in den Ersten Weltkrieg eintraten
+    und in Russland die Revolution begann. Die Frauenbewegung forderte gleiche Rechte, Bildung und das
+    Wahlrecht, da Frauen nicht wählen durften und weniger Rechte hatten.
+  en: |
+    Recap of prior knowledge: in the empire the emperor appointed the Reich Chancellor, and the Reichstag
+    could not vote the Reich Chancellor out. In 1917 a new age began because the USA entered the First World
+    War and revolution started in Russia. The women's movement demanded equal rights, education and the vote,
+    as women could not vote and had fewer rights.
+blocks:
+  - type: text
+    text:
+      de: |
+        Kannst du das schon? Dann geht es gleich los.
+
+        - **Verfassung des Kaiserreichs:** Ich kann beschreiben, wer im Kaiserreich wie viel Macht hatte: Kaiser, Reichskanzler und Reichstag (das gewählte Parlament). Der Kaiser ernannte den Reichskanzler. Der Reichstag konnte ihn nicht abwählen.
+        - **Epochenjahr 1917:** Ich kann erklären, warum mit dem Jahr 1917 eine neue Zeit beginnt: Die USA traten in den Ersten Weltkrieg ein, und in Russland begann die Revolution.
+        - **Frauenbewegung im Kaiserreich:** Ich kann erklären, wofür die Frauenbewegung kämpfte. Frauen durften nicht wählen und hatten weniger Rechte als Männer. Deshalb forderten sie gleiche Rechte, Bildung und das Wahlrecht.
+      en: |
+        Can you do this already? Then let's start.
+
+        - **Constitution of the empire:** I can describe who had how much power in the empire: the emperor, the Reich Chancellor and the Reichstag (the elected parliament). The emperor appointed the Reich Chancellor. The Reichstag could not vote him out.
+        - **The year 1917:** I can explain why a new age begins with the year 1917: the USA entered the First World War, and in Russia the revolution began.
+        - **The women's movement in the empire:** I can explain what the women's movement fought for. Women were not allowed to vote and had fewer rights than men. That is why they demanded equal rights, education and the vote.

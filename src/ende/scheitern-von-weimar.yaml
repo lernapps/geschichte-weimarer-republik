@@ -1,0 +1,504 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Scheitern der Weimarer Republik
+  en: Collapse of the Weimar Republic
+description:
+  de: "Warum die Weimarer Republik endete: mehrere Ursachen gewichten und selbst urteilen."
+  en: "Why the Weimar Republic ended: weigh several causes and judge for yourself."
+competencies:
+  - scheitern-von-weimar
+scope:
+  de: |
+    Warum die Republik endete: Papen und andere überzeugten Hindenburg, Hitler am 30. Januar 1933 zu ernennen;
+    er wurde nicht vom Volk zum Reichskanzler gewählt. Mehrere Ursachen wirkten zusammen und werden mit
+    Belegen gewichtet: Weltwirtschaftskrise, Schwächen der Verfassung, Feinde der Demokratie, politische
+    mächtige Einzelne, zerstrittene Demokraten und Belastungen seit 1919. Das NSDAP-Plakat nach dem Reichstagsbrand wird
+    als Propaganda untersucht. Offene Aufgabe zur Lage 1930 bis 1932, zur Wahl der NSDAP und zu Änderungen von
+    außen. Kurzer Vergleich mit dem Grundgesetz: Menschenwürde, schwächerer Bundespräsident, konstruktive
+    Abwahl des Kanzlers, Fünfprozentgrenze. Einschätzung der Lage 1933.
+  en: |
+    Why the republic ended: Papen and others persuaded Hindenburg to appoint Hitler on 30 January 1933; the
+    people did not elect him Reich Chancellor. Several causes worked together and are weighed with evidence:
+    the Great Depression, weaknesses of the constitution, enemies of democracy, powerful individuals, divided
+    democrats and burdens since 1919. The Nazi poster after the Reichstag fire is examined as propaganda. An
+    open task covers 1930 to 1932, why people voted for the Nazi Party and outside changes. A short comparison
+    with the Basic Law: human dignity, a weaker Federal President, removing a chancellor only by electing a
+    successor, the five per cent threshold. A judgement on 1933.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Die Frage, die alles verbindet
+      en: The question that connects everything
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum scheiterte die erste deutsche Demokratie?**
+
+            Hinweis: Es geht um Propaganda und Diktatur.
+
+            Am Ende kannst du Ursachen nennen und gewichten.
+
+            **Familie Brandt** (erfunden) streitet 1933, wer schuld ist: die Wirtschaft, die Politiker oder die Wähler?
+          en: |
+            **Key question: Why did the first German democracy fail?**
+
+            Note: This page deals with propaganda and the beginning of the dictatorship.
+
+            At the end you can name several causes and say which weighed most heavily.
+
+            The **Brandt family** (invented) argues in 1933 about who is to blame: the economy, the politicians or the voters?
+  - type: section
+    id: ende
+    title:
+      de: Der 30. Januar 1933
+      en: 30 January 1933
+    blocks:
+      - type: text
+        text:
+          de: |
+            Nach den Wahlen von 1932 hatte kein Kanzler eine Mehrheit.
+
+            **Hindenburgs Berater.** Franz von Papen und andere wollten statt der Republik einen starken Staat. Dazu brauchten sie Hitlers Wähler. Sie überzeugten Hindenburg.
+
+            **Die Ernennung.** Hindenburg hoffte auf eine Regierung mit Rückhalt von rechts. Hitler wollte die Macht. Am 30. Januar 1933 **ernannte** der Reichspräsident ihn zum Reichskanzler. Gewählt war er nicht. In der Regierung gehörten nur zwei weitere Minister zur NSDAP. Auch deshalb glaubten die anderen, Hitler lenken zu können.
+          en: |
+            After the elections of 1932 no chancellor had a majority.
+
+            **Hindenburg's advisers.** Franz von Papen and others wanted a strong state instead of the republic. For this they needed Hitler's voters. They convinced Hindenburg.
+
+            **The appointment.** Hindenburg hoped for a government with support from the right. Hitler wanted power. On 30 January 1933 the Reich President **appointed** him Reich Chancellor. He had not been elected. In the government only two other ministers belonged to the Nazi Party. That is also why the others believed they could steer Hitler.
+  - type: section
+    id: plakat
+    title:
+      de: Eine Quelle der Propaganda
+      en: A source of propaganda
+    blocks:
+      - type: text
+        text:
+          de: "Am 27. Februar 1933, vier Wochen nach Hitlers Ernennung, brannte das Gebäude des Reichstags. Die NSDAP nutzte den Brand für ihren Wahlkampf. Ihr Plakat ist **Propaganda**: Es will überzeugen und täuschen, nicht informieren. Wen erklärt es zum Feind, und wozu?"
+          en: "On 27 February 1933, four weeks after Hitler's appointment, the Reichstag building burned. The Nazi Party used the fire for its election campaign. Its poster is **propaganda**: it wants to persuade and deceive, not inform. Whom does it declare the enemy, and why?"
+      - &id001
+        type: figure
+        image: images/nsdap-wahlplakat-hitler-liste-1-1933.jpg
+        alt:
+          de: NSDAP-Wahlplakat von 1933 in Frakturschrift mit einem Hakenkreuz und der Aufschrift „Wählt Hitler Liste
+            1“
+          en: NSDAP election poster of 1933 in Fraktur lettering with a swastika and the words “Wählt Hitler Liste 1”
+            (Vote Hitler list 1)
+        caption:
+          de: "Propaganda: Wahlplakat der NSDAP vom Frühjahr 1933 zur Reichstagswahl am 5. März 1933 („Der Reichstag
+            in Flammen! Von Kommunisten in Brand gesteckt! … Zerstampft den Kommunismus! Zerschmettert die Sozialdemokratie!
+            Wählt Hitler Liste 1“)."
+          en: "Propaganda: election poster of the Nazi Party from spring 1933 for the Reichstag election of 5 March 1933 (“The Reichstag in flames! Set on fire by communists! … Crush communism! Smash social democracy! Vote Hitler list 1”)."
+        source: http://digital.wlb-stuttgart.de/purl/kxp1899081860
+        author: NSDAP (Verlag nicht ermittelbar)
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Wer machte das Plakat, für wen und wozu? (Quellenkärtchen: NSDAP-Plakat)"
+          en: "Who made the poster, for whom and why? (source card: NSDAP poster)"
+        rowHeaders: true
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Wahlplakat, Propaganda (Überrest)
+              en: Election poster, propaganda (remains)
+          - - de: Wer?
+              en: Who?
+            - de: Die NSDAP, die seit dem 30. Januar 1933 den Kanzler stellte
+              en: "The Nazi Party, whose leader had been chancellor since 30 January 1933"
+          - - de: Wann?
+              en: When?
+            - de: Frühjahr 1933, vor der Reichstagswahl am 5. März 1933
+              en: Spring 1933, before the Reichstag election of 5 March 1933
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Wähler im ganzen Reich
+              en: For voters all over the Reich
+          - - de: Warum?
+              en: Why?
+            - de:
+                Die Partei wollte Angst vor Kommunisten schüren und die Macht sichern. Die Behauptung, Kommunisten hätten
+                den Reichstag angezündet, war nicht belegt.
+              en: The party wanted to stir up fear of communists and secure power. The claim that communists had set the
+                Reichstag on fire was not proven.
+      - type: definition
+        term:
+          de: Propaganda
+          en: Propaganda
+        explanation:
+          de: Werbung für eine politische Sicht, die Gefühle weckt und oft einseitig oder falsch ist.
+          en: Advertising for a political view that stirs feelings and is often one-sided or false.
+      - type: text
+        text:
+          de: "**Das Ende.** Die Regierung Hitler regierte bald mit Notverordnungen und Gewalt. Sie zerstörte die Demokratie in wenigen Wochen."
+          en: "**The end.** Hitler's government soon ruled with emergency decrees and violence. Within weeks it destroyed democracy."
+
+  - type: section
+    id: kurve
+    title:
+      de: "Die Fieberkurve: 1933"
+      en: "The fever chart: 1933"
+    blocks:
+      - type: text
+        text:
+          de: "Wie ernst war die Lage 1933? Schätze in der Übung das Jahr 1933 ein."
+          en: "How serious was the situation in 1933? Estimate the year 1933 in the practice."
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: stabil
+              en: stable
+            - de: angespannt
+              en: tense
+            - de: Krise
+              en: crisis
+            - de: große Krise
+              en: major crisis
+            - de: "sehr große Krise"
+              en: "very major crisis"
+          punkte:
+            - jahr: 1918
+              name:
+                de: Revolution
+                en: Revolution
+              stufe: 4
+            - jahr: 1919
+              name:
+                de: Verfassung
+                en: Constitution
+              stufe: 3
+            - jahr: 1920
+              name:
+                de: Kapp-Putsch
+                en: Kapp putsch
+              stufe: 4
+            - jahr: 1923
+              name:
+                de: Krisenjahr
+                en: Crisis year
+              stufe: 5
+            - jahr: 1924
+              name:
+                de: Dawes-Plan
+                en: Dawes Plan
+              stufe: 2
+            - jahr: 1926
+              name:
+                de: Völkerbund
+                en: League of Nations
+              stufe: 1
+            - jahr: 1929
+              name:
+                de: Börsenkrach
+                en: Stock crash
+              stufe: 3
+            - jahr: 1930
+              name:
+                de: Brüning
+                en: Brüning
+              stufe: 4
+            - jahr: 1932
+              name:
+                de: Wahlen 1932
+                en: Elections 1932
+              stufe: 5
+          offen:
+            jahr: 1933
+            name:
+              de: Hitler Reichskanzler
+              en: Hitler Reich Chancellor
+          texte:
+            titel:
+              de: Fieberkurve der Republik
+              en: Fever chart of the republic
+            satz:
+              de: "Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis sehr große Krise."
+              en: "Chart of the situation of the Weimar Republic, five levels from stable to very major crisis."
+            offen:
+              de: "Noch offen:"
+              en: "Still open:"
+            figuren:
+              de: "Die Figuren:"
+              en: "The figures:"
+        nojs:
+          de: "Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise, 1923 sehr große Krise, 1924 angespannt, 1926 stabil, 1929 Krise, 1930 große Krise, 1932 sehr große Krise. Offen ist 1933, Hitler Reichskanzler."
+          en: "Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis, 1923 very major crisis, 1924 tense, 1926 stable, 1929 crisis, 1930 major crisis, 1932 very major crisis. Open is 1933, Hitler Reich Chancellor."
+  - type: section
+    id: urteil
+    title:
+      de: Ursachen gewichten
+      en: Weighing the causes
+    blocks:
+      - type: text
+        text:
+          de: |
+            Historiker nennen:
+
+            - **Weltwirtschaftskrise:** Aus Not hörten viele auf Radikale.
+            - **Schwächen der Verfassung:** Mit Artikel 48 konnte ein starker Präsident ohne den Reichstag regieren lassen. Im Reichstag saßen außerdem viele kleine Parteien, die sich schwer einigten.
+            - **Feinde der Demokratie:** NSDAP, KPD und die Rechten wollten die Republik nie.
+            - **Mächtige Einzelne:** Hindenburg, Papen und andere öffneten Hitler die Tür.
+            - **Zerstrittene Demokraten:** 1930 fanden die Parteien keinen Kompromiss.
+            - **Belastungen seit 1919:** Versailler Vertrag, Dolchstoßlegende und Inflation schadeten dem Vertrauen.
+
+            Welche wog schwerer?
+          en: |
+            Historians name:
+
+            - **Great Depression:** Because many were in hardship, they listened to radicals.
+            - **Weaknesses of the constitution:** With Article 48 a strong president could have the country governed without the Reichstag. The Reichstag also had many small parties that found it hard to agree.
+            - **Enemies of democracy:** The Nazi Party, the KPD and the right wing never wanted the republic.
+            - **Powerful individuals:** Hindenburg, Papen and others opened the door to Hitler.
+            - **Divided democrats:** In 1930 the parties found no compromise.
+            - **Burdens since 1919:** The Treaty of Versailles, the stab-in-the-back myth and inflation damaged trust.
+
+            Which weighed more?
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: plakat-frage
+        text:
+          de: Was wollte die NSDAP mit diesem Plakat im Wahlkampf 1933 erreichen?
+          en: "What did the Nazi Party want to achieve with this poster in the campaign of 1933?"
+        material:
+          - *id001
+        options:
+          - text:
+              de: Die Wähler sachlich über die Ursache des Reichstagsbrands informieren.
+              en: Inform voters objectively about the cause of the Reichstag fire.
+            correct: false
+            info:
+              de: Die Ursache war nicht geklärt; das Plakat behauptet sie nur.
+              en: The cause was not clear; the poster merely claims it.
+          - text:
+              de: Angst vor Kommunisten und Sozialdemokraten schüren, damit mehr Menschen sie wählen.
+              en: Stir up fear of communists and social democrats so that more people vote for it.
+            correct: true
+            info:
+              de: Das Plakat nennt Feinde, die man „zerschmettern“ soll, und behauptet etwas ohne Beleg.
+              en: The poster names enemies to be “smashed” and makes a claim without proof.
+          - text:
+              de: Die Demokratie verteidigen und zur Wahl aller Parteien aufrufen.
+              en: Defend democracy and call for votes for all parties.
+            correct: false
+            info:
+              de: Es ruft zur Wahl einer Partei auf und zur Vernichtung anderer.
+              en: It calls for the vote for one party and the destruction of others.
+          - text:
+              de: Die Regierung Hitler an das Ende der Notverordnungen erinnern.
+              en: Remind the Hitler government of the end of emergency decrees.
+            correct: false
+            info:
+              de: Davon steht nichts auf dem Plakat.
+              en: There is nothing about that on the poster.
+        explanation:
+          de: Propaganda verrät, was ihre Urheber wollten, nicht, ob ihre Behauptungen wahr sind.
+          en: Propaganda shows what its makers wanted, not whether their claims are true.
+      - type: true-false
+        id: gewaehlt
+        text:
+          de: Hitler wurde 1933 von der Mehrheit der Wähler zum Reichskanzler gewählt.
+          en: Hitler was elected chancellor in 1933 by the majority of voters.
+        answer: false
+        explanation:
+          de: Hindenburg ernannte Hitler. Bei der letzten freien Wahl im November 1932 hatte die NSDAP knapp ein Drittel
+            bekommen.
+          en: Hindenburg appointed Hitler. In the last free election in November 1932 the Nazi Party got just under a
+            third.
+      - type: matching
+        id: belege
+        text:
+          de: Ordne jeder Ursache einen passenden Beleg zu.
+          en: Match each cause to a fitting piece of evidence.
+        pairs:
+          - left:
+              de: Weltwirtschaftskrise
+              en: Great Depression
+            right:
+              de: Die Zahl der Arbeitslosen stieg von etwa 1,9 auf etwa 5,6 Millionen
+              en: The number of unemployed rose from about 1.9 to about 5.6 million
+          - left:
+              de: Schwäche der Verfassung
+              en: Weakness of the constitution
+            right:
+              de: 1932 gab es etwa 66 Notverordnungen und nur etwa 5 Gesetze
+              en: In 1932 there were about 66 emergency decrees and only about 5 laws
+          - left:
+              de: Feinde der Demokratie
+              en: Enemies of democracy
+            right:
+              de: Die NSDAP wuchs von 2,6 auf 37,3 Prozent der Stimmen
+              en: "The Nazi Party grew from 2.6 to 37.3 per cent of the votes"
+          - left:
+              de: "Mächtige Einzelne"
+              en: "Powerful individuals"
+            right:
+              de: Hindenburg ernannte Hitler 1933 zum Kanzler
+              en: Hindenburg appointed Hitler chancellor in 1933
+        explanation:
+          de: Belege sind Zahlen, Artikel, Wahlen und Entscheidungen.
+          en: Evidence can be numbers, articles, elections and decisions.
+      - type: single-choice
+        id: einseitig
+        text:
+          de: Welche Aussage ist zu einseitig?
+          en: Which statement is too one-sided?
+        options:
+          - text:
+              de: "Die Republik scheiterte am Versailler Vertrag, weil er das Vertrauen von Anfang an zerstörte."
+              en: "The republic failed because of the Treaty of Versailles, since it destroyed trust from the start."
+            correct: true
+            info:
+              de: Der Vertrag belastete sie. Erst Krise, Feinde der Demokratie und Fehlentscheidungen führten aber zum
+                Ende.
+              en: The treaty burdened it. But it took the crisis, enemies of democracy and wrong decisions to bring the
+                end.
+          - text:
+              de: Die Republik scheiterte an mehreren Ursachen, die zusammenwirkten.
+              en: The republic failed because of several causes working together.
+            correct: false
+            info:
+              de: Das ist die Sicht der Forschung.
+              en: That is the view of research.
+          - text:
+              de: Die Weltwirtschaftskrise war ein wichtiger Grund, aber nicht der einzige.
+              en: The Great Depression was an important cause but not the only one.
+            correct: false
+            info:
+              de: "Das ist begründet: Die Republik hielt 1923 und überstand viele Krisen."
+              en: "That is justified: the republic held in 1923 and survived many crises."
+          - text:
+              de: Ohne Hindenburgs Entscheidung wäre Hitler am 30. Januar nicht Kanzler geworden.
+              en: Without Hindenburg's decision Hitler would not have become chancellor on 30 January.
+            correct: false
+            info:
+              de: "Das stimmt: Menschen trafen Entscheidungen, das Ende musste nicht so kommen."
+              en: "That is true: people made decisions, and the end did not have to happen."
+        explanation:
+          de: Wer nur eine Ursache nennt, übersieht die anderen.
+          en: Whoever names only one cause overlooks the others.
+      - type: single-choice
+        id: stufe-1933
+        text:
+          de: "Die Fieberkurve hat fünf Stufen von stabil bis sehr große Krise. Wie ernst war die Lage der Republik 1933?"
+          en: "The fever chart has five levels from stable to very major crisis. How serious was the republic's situation in 1933?"
+        options:
+          - text:
+              de: "stabil: Eine Regierung ohne Notverordnungen beendete die Krise."
+              en: "stable: a government without emergency decrees ended the crisis."
+            correct: false
+            info:
+              de: Die Regierung Hitler regierte bald mit Notverordnungen und Gewalt.
+              en: The Hitler government soon governed with emergency decrees and violence.
+          - text:
+              de: "Krise: Es gab nur einen Kanzlerwechsel wie schon oft zuvor."
+              en: "crisis: there was only a change of chancellor as so often before."
+            correct: false
+            info:
+              de: Diesmal begann die Beseitigung der Demokratie.
+              en: This time the removal of democracy began.
+          - text:
+              de: "große Krise: Hindenburgs Ernennung beruhigte die Lage, die Republik bestand weiter."
+              en: "major crisis: Hindenburg's appointment calmed the situation and the republic went on."
+            correct: false
+            info:
+              de: Die Verfassung wurde ausgehöhlt und die Republik beseitigt.
+              en: The constitution was hollowed out and the republic removed.
+          - text:
+              de: "sehr große Krise: Die Regierung Hitler begann, die Demokratie in Wochen zu zerstören."
+              en: "very major crisis: the Hitler government began to destroy democracy within weeks."
+            correct: true
+            info:
+              de: Die Kurve endet oben, weil die Republik endete.
+              en: The chart ends at the top because the republic ended.
+        explanation:
+          de: Die Stufe ist ein Urteil. Du begründest sie mit der Seite.
+          en: The level is a judgement. You give reasons from the page.
+      - type: single-choice
+        id: urteil-final
+        text:
+          de: Welche Antwort auf die Leitfrage ist am besten begründet?
+          en: Which answer to the key question is best argued?
+        options:
+          - text:
+              de: Die Deutschen wollten die Demokratie nicht, deshalb wählten sie die Feinde der Republik.
+              en: Germans did not want democracy, which is why they voted for the enemies of the republic.
+            correct: false
+            info:
+              de:
+                Bis 1930 wählte die Mehrheit demokratische Parteien; 1932 hatten die Gegner über die Hälfte. Viele wählten
+                aus Not.
+              en: Until 1930 the majority voted for democratic parties; in 1932 the enemies had over half. Many voted
+                out of hardship.
+          - text:
+              de: Hitler war so geschickt, dass er die Republik fast allein zerstörte, ohne dass jemand helfen musste.
+              en: Hitler was so clever that he destroyed the republic almost alone, without anyone needing to help.
+            correct: false
+            info:
+              de: "Sie nennt eine Person und lässt Not, Verfassung und andere Mächtige weg."
+              en: "It names one person and leaves out hardship, constitution and other powerful people."
+          - text:
+              de: "Mehrere Ursachen wirkten zusammen: die Not der Krise, die Macht des Präsidenten und die Entscheidung mächtiger Männer."
+              en: "Several causes worked together: the hardship of the crisis, the President's power and the decision of powerful men."
+            correct: true
+            info:
+              de: Sie nennt mehrere Ursachen und verbindet sie.
+              en: It names several causes and links them.
+          - text:
+              de: Die Niederlage im Krieg war zu schwer, deshalb konnte die Republik nie richtig überleben.
+              en: The defeat in the war was too heavy, so the republic could never really survive.
+            correct: false
+            info:
+              de: Sie überlebte die ersten Jahre und hielt sich bis 1933.
+              en: It survived the first years and lasted until 1933.
+        explanation:
+          de: Ein gutes Urteil gewichtet mehrere Ursachen und belegt sie.
+          en: A good judgement weighs several causes and backs them up.
+      - type: open-task
+        id: lage-und-handeln
+        task:
+          de: "Beschreibe in eigenen Worten, wie die Lage 1930 bis 1932 war und was die Menschen dazu brachte, die NSDAP zu wählen. Was hätte sich von außen ändern müssen (durch etwas, das diese Menschen nicht selbst bestimmen konnten), damit sie anders gehandelt hätten?"
+          en: "Describe in your own words what the situation was like from 1930 to 1932 and what made people vote for the Nazi Party. What would have had to change from outside (through something these people could not decide themselves) for them to act differently?"
+        points:
+          - text:
+              de: Die Not durch die Weltwirtschaftskrise und die Angst um die Arbeit.
+              en: The hardship caused by the Great Depression and the fear for jobs.
+            source: /ende/weltwirtschaftskrise/#ablauf
+          - text:
+              de: Der Reichstag hatte kaum noch etwas zu sagen, und die Parteien waren zerstritten.
+              en: The Reichstag had little say any more, and the parties were divided.
+            source: /ende/praesidialkabinette/#weg
+          - text:
+              de: Die Versprechen, erfundenen Schuldigen, Werbung und Gewalt der NSDAP, auch der Protest vieler Wähler.
+              en: The Nazi Party's promises, invented culprits, advertising and violence, and the protest of many voters.
+            source: /ende/aufstieg-der-nsdap/#gruende
+          - text:
+              de: Eine begründete Änderung von außen, zum Beispiel weniger Arbeitslosigkeit.
+              en: A change from outside with a reason, for example less unemployment.
+            source: /ende/weltwirtschaftskrise/#ablauf
+        solution:
+          de: "Ab 1930 waren Millionen arbeitslos oder fürchteten es. Die Parteien stritten, und die Regierung arbeitete mit Notverordnungen statt mit dem Reichstag. Viele trauten der Republik nicht mehr. Die NSDAP versprach „Arbeit und Brot“, erfand Schuldige und warb laut und mit Gewalt. Manche wählten sie aus Protest. Von außen hätte vor allem die Krise milder sein müssen, etwa wenn die amerikanischen Banken ihre Kredite in Deutschland gelassen hätten. Dann hätten vielleicht weniger Menschen ihre Arbeit verloren und auf radikale Versprechen gehört."
+          en: "From 1930 millions were unemployed or feared becoming so. The parties quarrelled, and the government worked with emergency decrees instead of with the Reichstag. Many no longer trusted the republic. The Nazi Party promised “work and bread”, invented culprits and campaigned loudly and with violence. Some voted for it in protest. From outside, above all the crisis would have had to be milder, for example if the American banks had left their loans in Germany. Then perhaps fewer people would have lost their jobs and listened to radical promises."
+  - type: section
+    id: gegenwart
+    title:
+      de: Was heißt das heute?
+      en: What does this mean today?
+    blocks:
+      - type: text
+        text:
+          de: "Seit 1949 ist das Grundgesetz unsere Verfassung, mit Lehren aus Weimar und der NS-Diktatur. **Artikel 1** schützt die Würde des Menschen, vor allem wegen der NS-Verbrechen. Der Reichspräsident war sehr mächtig, deshalb hat der Bundespräsident viel weniger Macht. Ein Kanzler wird nur abgewählt, wenn der Bundestag, unser Parlament, zugleich einen neuen wählt. Gegen viele kleine Parteien gilt meist eine Hürde von fünf Prozent (Bundeswahlgesetz)."
+          en: "Since 1949 the Basic Law has been our constitution, with lessons from Weimar and the Nazi dictatorship. **Article 1** protects human dignity, above all because of the Nazis' crimes. The Reich President was very powerful, so the Federal President has much less power. A chancellor is only voted out if the Bundestag, our parliament, elects a new one at the same time. Against many small parties there is usually a five per cent hurdle (Federal Election Act)."

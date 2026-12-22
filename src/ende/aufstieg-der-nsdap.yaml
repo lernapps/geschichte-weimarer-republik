@@ -1,0 +1,449 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Aufstieg der NSDAP
+  en: Rise of the Nazi Party
+description:
+  de: "Warum die NSDAP ab 1930 so viele Stimmen gewann: die Wahlergebnisse von 1928 bis 1932."
+  en: "Why the Nazi Party won so many votes from 1930: the election results from 1928 to 1932."
+competencies:
+  - aufstieg-der-nsdap
+scope:
+  de: |
+    Warum die NSDAP ab 1930 viele Stimmen gewann: Stimmenanteile 2,6 (1928), 18,3 (1930), 37,3 (Juli 1932) und
+    33,1 Prozent (November 1932), nie eine Mehrheit in freien Wahlen. Gründe: Not und Angst, das Versprechen
+    „Arbeit und Brot“, Hetze gegen erfundene Schuldige, besonders Juden und Demokraten, Werbung, Gewalt der SA
+    und Protest. Wähler kamen aus vielen Gruppen; Katholiken und Anhänger von SPD und KPD blieben meist bei
+    ihren Parteien. Wahlstatistik als Quelle lesen; Einschätzung der Lage 1932.
+  en: |
+    Why the Nazi Party won many votes from 1930: shares of 2.6 (1928), 18.3 (1930), 37.3 (July 1932) and 33.1
+    per cent (November 1932), never a majority in free elections. Reasons: hardship and fear, the promise of
+    “work and bread”, agitation against invented culprits, above all Jews and democrats, advertising, SA
+    violence and protest. Voters came from many groups; Catholics and supporters of the SPD and KPD mostly
+    stayed with their parties. Reading election statistics as a source; a judgement on 1932.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Eine kleine Partei wird groß
+      en: A small party becomes big
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum wählten ab 1930 so viele Menschen die NSDAP?**
+
+            Hinweis: Diese Seite handelt von einer Partei, die Gewalt anwandte und später Millionen Menschen verfolgte und ermordete. Wir erklären ihren Aufstieg, ohne ihre Sprache zu übernehmen.
+
+            Am Ende dieser Seite kannst du erklären, warum die NSDAP, die Nationalsozialistische Deutsche Arbeiterpartei, ab 1930 so viele Stimmen gewann.
+          en: |
+            **Key question: Why did so many people vote for the Nazi Party from 1930?**
+
+            Note: This page is about a party that used violence and later persecuted and murdered millions of people. We explain its rise without taking over its language.
+
+            At the end of this page you can explain why the Nazi Party (NSDAP), the National Socialist German Workers' Party, won so many votes from 1930.
+  - type: section
+    id: wahlen
+    title:
+      de: Vier Wahlen im Vergleich
+      en: Four elections compared
+    blocks:
+      - type: text
+        text:
+          de: "Das **Balkendiagramm** zeigt je Partei vier Wahlen, von hell (1928) bis dunkel (November 1932), in Prozent der Stimmen. Anklicken kannst du nichts. BVP: Bayerische Volkspartei. DNVP: eine Partei ganz rechts. „Wie viel Mal so groß“ rechnest du durch Teilen."
+          en: "The **bar chart** shows four elections for each party, from light (1928) to dark (November 1932), in per cent of the votes. There is nothing to click. BVP: Bavarian People’s Party. DNVP: a party on the far right. You work out “how many times as large” by dividing."
+      - type: definition
+        term:
+          de: NSDAP
+          en: NSDAP
+        explanation:
+          de: Die Nationalsozialistische Deutsche Arbeiterpartei, geführt von Adolf Hitler. Sie hetzte gegen Juden und
+            bekämpfte die Demokratie.
+          en: The National Socialist German Workers' Party, led by Adolf Hitler. It agitated against Jews and fought
+            democracy.
+      - type: figure
+        image:
+          de: images/wahlen-1928-1932-de.svg
+          en: images/wahlen-1928-1932-en.svg
+        alt:
+          de:
+            "Balkendiagramm der Stimmenanteile bei vier Reichstagswahlen. NSDAP: 2,6 (Mai 1928), 18,3 (September 1930),
+            37,3 (Juli 1932), 33,1 Prozent (November 1932). SPD: 29,8, 24,5, 21,6, 20,4. KPD: 10,6, 13,1, 14,3, 16,9.
+            Zentrum und BVP: 15,1, 14,8, 15,7, 15,0. DNVP: 14,2, 7,0, 5,9, 8,3."
+          en: "Bar chart of the shares of votes in four Reichstag elections. NSDAP: 2.6 (May 1928), 18.3 (September
+            1930), 37.3 (July 1932), 33.1 per cent (November 1932). SPD: 29.8, 24.5, 21.6, 20.4. KPD: 10.6, 13.1, 14.3,
+            16.9. Centre and BVP: 15.1, 14.8, 15.7, 15.0. DNVP: 14.2, 7.0, 5.9, 8.3."
+        caption:
+          de: Stimmenanteile in Prozent bei den Reichstagswahlen 1928 bis 1932. Die Balken nennen den Wert; weitere
+            kleine Parteien fehlen.
+          en: Share of votes in per cent in the Reichstag elections 1928 to 1932. The bars give the value; other small
+            parties are missing.
+        source:
+          de: Statistik des Deutschen Reichs (Reichstagswahlen 1928 bis 1932); eigene Darstellung
+          en: Statistik des Deutschen Reichs (Reichstag elections 1928 to 1932); own chart
+        licence: CC0-1.0
+      - type: table
+        caption:
+          de: "Woher kommen die Zahlen, und was kann man damit beweisen? (Quellenkärtchen: Wahlstatistik)"
+          en: "Where do the figures come from, and what can they prove? (source card: election statistics)"
+        rowHeaders: true
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Amtliche Zahlen der Reichstagswahlen (Überrest)
+              en: Official figures of the Reichstag elections (remains)
+          - - de: Wer?
+              en: Who?
+            - de: Das Statistische Reichsamt
+              en: The Reich statistical office
+          - - de: Wann?
+              en: When?
+            - de: 1928 bis 1932, veröffentlicht kurz nach jeder Wahl
+              en: 1928 to 1932, published shortly after each election
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Regierung, Parteien und Öffentlichkeit
+              en: For government, parties and the public
+          - - de: Warum?
+              en: Why?
+            - de: Sie sollte genau zählen, wie das Volk gewählt hatte.
+              en: It was meant to count exactly how the people had voted.
+      - type: text
+        text:
+          de: |
+            **Der Aufstieg.** 1928 war die NSDAP klein. Im Juli 1932 war sie die stärkste Partei.
+
+            **Keine Mehrheit.** Auch 1932 wählten also fast zwei Drittel eine andere Partei. In freien Wahlen hatte die NSDAP nie eine Mehrheit.
+          en: |
+            **The rise.** In 1928 the Nazi Party was small. In July 1932 it was the strongest party.
+
+            **No majority.** So even in 1932 almost two thirds voted for another party. The Nazi Party never had a majority in free elections.
+  - type: section
+    id: gruende
+    title:
+      de: Warum gewannen sie Stimmen?
+      en: Why did they win votes?
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Not und Angst.** Millionen Menschen waren arbeitslos oder fürchteten, es zu werden. Deshalb hofften viele auf schnelle Hilfe. Die NSDAP versprach „Arbeit und Brot“, also Arbeit und genug zu essen. Für die Not machte sie die Republik und ihre Parteien verantwortlich.
+
+            **Erfundene Schuldige.** Wer in Not ist, sucht oft nach Schuldigen. Die NSDAP hetzte gegen den Versailler Vertrag, gegen Demokraten und gegen Juden und gab ihnen die Schuld. Das war gelogen und gefährlich.
+
+            **Werbung und Gewalt.** Die Partei wollte überall auffallen. Sie nutzte Plakate, Märsche, Zeitungen und Versammlungen. Ihre Kampfgruppe, die SA, schlug politische Gegner auf der Straße, um sie einzuschüchtern.
+
+            **Wer wählte sie?** Nicht nur Arbeitslose. Auch viele Selbstständige, Angestellte, Bauern und Erstwähler wählten die NSDAP, oft aus Protest, weil sie den anderen Parteien nicht mehr trauten. Gläubige Katholiken und Anhänger von SPD und KPD wählten sie meist nicht, weil sie fest zu ihren eigenen Parteien hielten.
+          en: |
+            **Hardship and fear.** Millions of people were unemployed or feared becoming so. So many hoped for quick help. The Nazi Party promised “work and bread”, meaning jobs and enough to eat. It blamed the republic and its parties for the hardship.
+
+            **Invented culprits.** People in hardship often look for someone to blame. The Nazi Party agitated against the Treaty of Versailles, against democrats and against Jews and put the blame on them. That was a lie and dangerous.
+
+            **Advertising and violence.** The party wanted to be noticed everywhere. It used posters, marches, newspapers and meetings. Its fighting group, the SA, beat political opponents in the street to intimidate them.
+
+            **Who voted for it?** Not only the unemployed. Many self-employed people, clerks, farmers and first-time voters also voted for the Nazi Party, often in protest, because they no longer trusted the other parties. Devout Catholics and supporters of the SPD and KPD mostly did not, because they stayed loyal to their own parties.
+      - type: definition
+        term:
+          de: SA
+          en: SA
+        explanation:
+          de: Die „Sturmabteilung“, die Schlägertruppe der NSDAP, die politische Gegner einschüchterte und angriff.
+          en: "The “Sturmabteilung”, the Nazi Party's street-fighting force, which intimidated and attacked political opponents."
+  - type: section
+    id: kurve
+    title:
+      de: "Die Fieberkurve: 1932"
+      en: "The fever chart: 1932"
+    blocks:
+      - type: text
+        text:
+          de: "Wie ernst war die Lage zur Zeit der Wahlen 1932? Schätze in der Übung den Sommer 1932 ein."
+          en: "How serious was the situation at the time of the 1932 elections? Estimate the summer of 1932 in the practice."
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: stabil
+              en: stable
+            - de: angespannt
+              en: tense
+            - de: Krise
+              en: crisis
+            - de: große Krise
+              en: major crisis
+            - de: "sehr große Krise"
+              en: "very major crisis"
+          punkte:
+            - jahr: 1918
+              name:
+                de: Revolution
+                en: Revolution
+              stufe: 4
+            - jahr: 1919
+              name:
+                de: Verfassung
+                en: Constitution
+              stufe: 3
+            - jahr: 1920
+              name:
+                de: Kapp-Putsch
+                en: Kapp putsch
+              stufe: 4
+            - jahr: 1923
+              name:
+                de: Krisenjahr
+                en: Crisis year
+              stufe: 5
+            - jahr: 1924
+              name:
+                de: Dawes-Plan
+                en: Dawes Plan
+              stufe: 2
+            - jahr: 1926
+              name:
+                de: Völkerbund
+                en: League of Nations
+              stufe: 1
+            - jahr: 1929
+              name:
+                de: Börsenkrach
+                en: Stock crash
+              stufe: 3
+            - jahr: 1930
+              name:
+                de: Brüning
+                en: Brüning
+              stufe: 4
+          offen:
+            jahr: 1932
+            name:
+              de: Wahlen 1932
+              en: Elections 1932
+          texte:
+            titel:
+              de: Fieberkurve der Republik
+              en: Fever chart of the republic
+            satz:
+              de: "Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis sehr große Krise."
+              en: "Chart of the situation of the Weimar Republic, five levels from stable to very major crisis."
+            offen:
+              de: "Noch offen:"
+              en: "Still open:"
+            figuren:
+              de: "Die Figuren:"
+              en: "The figures:"
+        nojs:
+          de: "Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise, 1923 sehr große Krise, 1924 angespannt, 1926 stabil, 1929 Krise, 1930 große Krise. Offen ist 1932, Wahlen 1932."
+          en: "Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis, 1923 very major crisis, 1924 tense, 1926 stable, 1929 crisis, 1930 major crisis. Open is 1932, elections of 1932."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: number
+        id: wahl-1930
+        text:
+          de:
+            "Das Diagramm zeigt: 1928 bekam die NSDAP 2,6 Prozent der Stimmen, im September 1930 18,3 Prozent. Wie viel
+            Mal so hoch war ihr Anteil 1930? Runde auf eine ganze Zahl."
+          en:
+            "The chart shows: in 1928 the Nazi Party got 2.6 per cent of the votes, in September 1930 18.3 per cent. How
+            many times as high was its share in 1930? Round to a whole number."
+        material:
+          - type: figure
+            image:
+              de: images/wahlen-1928-1932-de.svg
+              en: images/wahlen-1928-1932-en.svg
+            alt:
+              de: "Balkendiagramm der Stimmenanteile bei vier Reichstagswahlen. NSDAP: 2,6 (Mai 1928), 18,3 (September
+                1930), 37,3 (Juli 1932), 33,1 Prozent (November 1932). SPD: 29,8, 24,5, 21,6, 20,4. KPD: 10,6, 13,1, 14,3,
+                16,9. Zentrum und BVP: 15,1, 14,8, 15,7, 15,0. DNVP: 14,2, 7,0, 5,9, 8,3."
+              en: "Bar chart of the shares of votes in four Reichstag elections. NSDAP: 2.6 (May 1928), 18.3 (September
+                1930), 37.3 (July 1932), 33.1 per cent (November 1932). SPD: 29.8, 24.5, 21.6, 20.4. KPD: 10.6, 13.1,
+                14.3, 16.9. Centre and BVP: 15.1, 14.8, 15.7, 15.0. DNVP: 14.2, 7.0, 5.9, 8.3."
+            caption:
+              de: Stimmenanteile in Prozent bei den Reichstagswahlen 1928 bis 1932. Die Balken nennen den Wert; weitere
+                kleine Parteien fehlen.
+              en:
+                Share of votes in per cent in the Reichstag elections 1928 to 1932. The bars give the value; other small
+                parties are missing.
+            source:
+              de: Statistik des Deutschen Reichs (Reichstagswahlen 1928 bis 1932); eigene Darstellung
+              en: Statistik des Deutschen Reichs (Reichstag elections 1928 to 1932); own chart
+            licence: CC0-1.0
+        answer: 7
+        tolerance: 0.5
+        mistakes:
+          - answer: 15.7
+            message:
+              de: "Das ist der Unterschied in Prozentpunkten. Gefragt ist, wie viel Mal so hoch der Anteil war: Teile."
+              en: "That is the difference in percentage points. The question asks how many times as high the share was:
+                divide."
+        explanation:
+          de: "18,3 geteilt durch 2,6 ist etwa 7: In zwei Jahren wurde der Stimmenanteil siebenmal so groß."
+          en: "18.3 divided by 2.6 is about 7: in two years the share became seven times as large."
+      - type: single-choice
+        id: mehrheit
+        text:
+          de: Im Juli 1932 war die NSDAP mit 37,3 Prozent die stärkste Partei. Was folgt daraus?
+          en: "In July 1932 the Nazi Party was the strongest party with 37.3 per cent. What follows from that?"
+        material:
+          - type: figure
+            image:
+              de: images/wahlen-1928-1932-de.svg
+              en: images/wahlen-1928-1932-en.svg
+            alt:
+              de: "Balkendiagramm der Stimmenanteile bei vier Reichstagswahlen. NSDAP: 2,6 (Mai 1928), 18,3 (September
+                1930), 37,3 (Juli 1932), 33,1 Prozent (November 1932). SPD: 29,8, 24,5, 21,6, 20,4. KPD: 10,6, 13,1, 14,3,
+                16,9. Zentrum und BVP: 15,1, 14,8, 15,7, 15,0. DNVP: 14,2, 7,0, 5,9, 8,3."
+              en: "Bar chart of the shares of votes in four Reichstag elections. NSDAP: 2.6 (May 1928), 18.3 (September
+                1930), 37.3 (July 1932), 33.1 per cent (November 1932). SPD: 29.8, 24.5, 21.6, 20.4. KPD: 10.6, 13.1,
+                14.3, 16.9. Centre and BVP: 15.1, 14.8, 15.7, 15.0. DNVP: 14.2, 7.0, 5.9, 8.3."
+            caption:
+              de: Stimmenanteile in Prozent bei den Reichstagswahlen 1928 bis 1932. Die Balken nennen den Wert; weitere
+                kleine Parteien fehlen.
+              en:
+                Share of votes in per cent in the Reichstag elections 1928 to 1932. The bars give the value; other small
+                parties are missing.
+            source:
+              de: Statistik des Deutschen Reichs (Reichstagswahlen 1928 bis 1932); eigene Darstellung
+              en: Statistik des Deutschen Reichs (Reichstag elections 1928 to 1932); own chart
+            licence: CC0-1.0
+        options:
+          - text:
+              de: Die Mehrheit der Deutschen wollte eine Diktatur unter Hitler.
+              en: The majority of Germans wanted a dictatorship under Hitler.
+            correct: false
+            info:
+              de: Die Mehrheit wählte andere Parteien, in beiden Wahlen 1932.
+              en: The majority voted for other parties in both elections of 1932.
+          - text:
+              de: Die Wahl war gefälscht, sonst hätte die NSDAP nie so viele Stimmen bekommen.
+              en: "The election was rigged, otherwise the Nazi Party would never have won so many votes."
+            correct: false
+            info:
+              de: Die Wahlen waren frei; die Zahlen sind amtlich.
+              en: The elections were free; the figures are official.
+          - text:
+              de: Die NSDAP durfte nun alleine regieren, weil sie die meisten Sitze hatte.
+              en: "The Nazi Party could now govern alone because it had the most seats."
+            correct: false
+            info:
+              de: Der Reichskanzler brauchte Hindenburgs Ernennung. Eine Regierung braucht Unterstützung.
+              en: The chancellor needed Hindenburg's appointment. A government needs support.
+          - text:
+              de: Die meisten Wähler, fast zwei von drei, hatten eine andere Partei gewählt, und doch war sie die größte
+                im Reichstag.
+              en: Most voters, almost two out of three, had voted for another party, and yet it was the largest in the
+                Reichstag.
+            correct: true
+            info:
+              de: Stärkste Partei heißt nicht Mehrheit. Die anderen Parteien waren zerstritten.
+              en: Strongest party does not mean majority. The other parties were divided.
+        explanation:
+          de: "Zahlen sind eine Quelle, aber man muss sie genau lesen: Viele wählten die NSDAP, die Mehrheit nicht."
+          en: "Numbers are a source, but you have to read them exactly: many voted for the Nazi Party, the majority did
+            not."
+      - type: multiple-choice
+        id: gruende-ue
+        text:
+          de: Welche Gründe trugen zum Aufstieg der NSDAP bei? Wähle alle zutreffenden Aussagen.
+          en: "Which reasons helped the rise of the Nazi Party? Choose all that apply."
+        options:
+          - text:
+              de: Die Wähler kannten die Ziele der NSDAP nicht, weil sie nichts veröffentlichte.
+              en: "Voters did not know the aims of the Nazi Party because it published nothing."
+            correct: false
+            info:
+              de: Die Partei warb mit Zeitungen, Plakaten und Reden.
+              en: The party advertised with newspapers, posters and speeches.
+          - text:
+              de: Die Not der Weltwirtschaftskrise machte viele Menschen offen für einfache Versprechen.
+              en: The hardship of the Great Depression made many people open to simple promises.
+            correct: true
+            info:
+              de: Von 1928 bis 1932 verloren sehr viele ihre Arbeit.
+              en: From 1928 to 1932 very many people lost their jobs.
+          - text:
+              de: Die Partei machte mit Plakaten, Märschen und Schlägertrupps auf sich aufmerksam.
+              en: The party drew attention with posters, marches and thugs.
+            correct: true
+            info:
+              de: Propaganda und Gewalt gehörten zusammen.
+              en: Propaganda and violence belonged together.
+          - text:
+              de: Viele Wähler lehnten die Republik ab und wählten aus Protest.
+              en: Many voters rejected the republic and voted in protest.
+            correct: true
+            info:
+              de: Protest war ein Grund. Er heißt nicht, dass die Wähler allen Zielen zustimmten.
+              en: Protest was a reason. It does not mean that the voters agreed with all aims.
+          - text:
+              de: Die Wahlen waren nicht geheim, und die NSDAP kontrollierte die Wahllokale.
+              en: "The elections were not secret and the Nazi Party controlled the polling stations."
+            correct: false
+            info:
+              de: Bis 1933 waren die Wahlen frei und geheim.
+              en: Until 1933 elections were free and secret.
+        explanation:
+          de: Der Aufstieg hat mehrere Gründe. Keiner allein erklärt ihn.
+          en: The rise has several reasons. None alone explains it.
+      - type: ordering
+        id: wahlfolge
+        text:
+          de: "Bring die Reichstagswahlen in die zeitliche Reihenfolge. Jede Zeile beschreibt das Ergebnis einer Wahl. Nutze das Balkendiagramm."
+          en: "Put the Reichstag elections in order of time. Each line describes the result of one election. Use the bar chart."
+        items:
+          - de: "Die DNVP ist noch deutlich größer als die NSDAP"
+            en: "The DNVP is still clearly larger than the Nazi Party"
+          - de: "Die NSDAP überholt die KPD, bleibt aber hinter der SPD"
+            en: "The Nazi Party overtakes the KPD but stays behind the SPD"
+          - de: "Die NSDAP erreicht ihren höchsten Anteil"
+            en: "The Nazi Party reaches its highest share"
+          - de: "Die KPD erreicht ihren höchsten Anteil"
+            en: "The KPD reaches its highest share"
+        explanation:
+          de: 1928, September 1930, Juli 1932, November 1932.
+          en: 1928, September 1930, July 1932, November 1932.
+      - type: single-choice
+        id: stufe-1932
+        text:
+          de: "Die Fieberkurve hat fünf Stufen von stabil bis sehr große Krise. Wie ernst war die Lage der Republik 1932?"
+          en: "The fever chart has five levels from stable to very major crisis. How serious was the republic's situation in 1932?"
+        options:
+          - text:
+              de: "sehr große Krise: Über fünf Millionen waren arbeitslos, die Gegner der Republik gewannen viele Stimmen."
+              en: "very major crisis: over five million were unemployed and the enemies of the republic won many votes."
+            correct: true
+            info:
+              de: Not und Feinde der Republik kamen zusammen, und die Regierung hatte keine Mehrheit.
+              en: Hardship and enemies of the republic came together, and the government had no majority.
+          - text:
+              de: "stabil: Die Wahlen waren frei, deshalb war die Demokratie gesichert."
+              en: "stable: the elections were free, so democracy was secure."
+            correct: false
+            info:
+              de: Freie Wahlen allein sichern keine Demokratie.
+              en: Free elections alone do not secure democracy.
+          - text:
+              de: "Krise: Die NSDAP war noch eine kleine Partei ohne Einfluss."
+              en: "crisis: the Nazi Party was still a small party without influence."
+            correct: false
+            info:
+              de: Sie war mit 37,3 Prozent die stärkste Partei geworden.
+              en: With 37.3 per cent it had become the strongest party.
+          - text:
+              de: "große Krise: Die Wirtschaft erholte sich schon, nur die Politik blieb schwierig."
+              en: "major crisis: the economy was already recovering, only politics stayed difficult."
+            correct: false
+            info:
+              de: Die Arbeitslosigkeit war 1932 am höchsten.
+              en: Unemployment was highest in 1932.
+        explanation:
+          de: Die Stufe ist ein Urteil. Du begründest sie mit dem, was die Seite zeigt.
+          en: The level is a judgement. You give reasons from what the page shows.

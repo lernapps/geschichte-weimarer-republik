@@ -1,0 +1,405 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Frauenwahlrecht
+  en: Women's suffrage
+description:
+  de: "Seit wann Frauen wählen dürfen, was sich für sie änderte und was nicht."
+  en: "Since when women have been allowed to vote, what changed for them and what did not."
+competencies:
+  - frauenwahlrecht
+scope:
+  de: |
+    Seit dem 12. November 1918 durften Frauen wählen und gewählt werden. Im Januar 1919 wählten etwa 82 von
+    100 Frauen, 37 von 423 Abgeordneten waren Frauen, Marie Juchacz sprach als erste Frau im Parlament.
+    Ungleich blieben das letzte Wort des Ehemanns, der sogar mit Erlaubnis eines Gerichts die Arbeitsstelle kündigen konnte, Kündigungen verheirateter Lehrerinnen und
+    Beamtinnen und niedrigere Löhne; Artikel 109 versprach gleiche Rechte nur „grundsätzlich“. Quellen: Aufruf
+    der Regierung und ein USPD-Plakat, das Frauen als Mütter anspricht. In einer offenen Aufgabe wird außerdem
+    die Lage im Herbst 1918 beschrieben und überlegt, welche Änderung von außen zu anderem Handeln geführt
+    hätte.
+  en: |
+    From 12 November 1918 women could vote and be elected. In January 1919 about 82 in 100 women voted, 37 of
+    423 members were women, and Marie Juchacz was the first woman to speak in parliament. Inequality remained:
+    the husband's last word (with a court's permission he could even end her job), dismissal of married women teachers and civil servants, and lower
+    wages; Article 109 promised equal rights only “in principle”. Sources: the government's proclamation and a
+    USPD poster addressing women as mothers. An open task also describes the situation in autumn 1918 and asks
+    which outside change would have led people to act differently.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Anna wählt zum ersten Mal
+      en: Anna votes for the first time
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Was änderte das Frauenwahlrecht für Frauen in der Weimarer Republik, und was blieb gleich?**
+
+            Am Ende dieser Seite kannst du erklären, seit wann Frauen in Deutschland wählen dürfen, was sich für sie änderte und was nicht. Aus der Wiederholung weißt du: Die Frauenbewegung forderte das Wahlrecht, weil Frauen nicht mitbestimmen durften.
+
+            **Anna** (Tochter, 24 Jahre, erfunden, nach Quellen) geht am 19. Januar 1919 zum ersten Mal wählen. Ihre Mutter Martha ist Anfang 50 und hat noch nie gewählt.
+          en: |
+            **Key question: What did women's suffrage change for women in the Weimar Republic, and what stayed the same?**
+
+            At the end of this page you can explain since when women in Germany have been allowed to vote, what changed for them and what did not. From the recap you know: the women's movement demanded the vote because women were not allowed to have a say.
+
+            **Anna** (daughter, 24, invented, based on sources) votes for the first time on 19 January 1919. Her mother Martha is in her early fifties and has never voted.
+  - type: section
+    id: quelle
+    title:
+      de: Das neue Wahlrecht
+      en: The new right to vote
+    blocks:
+      - &id001
+        type: quote
+        text:
+          de: Alle Wahlen zu öffentlichen Körperschaften sind fortan nach dem gleichen, geheimen, direkten, allgemeinen
+            Wahlrecht auf Grund des proportionalen Wahlsystems für alle mindestens 20 Jahre alten männlichen und weiblichen
+            Personen zu vollziehen.
+          en: All elections to public bodies are from now on to be held by equal, secret, direct and general vote, on
+            the basis of proportional representation, for all male and female persons at least 20 years old.
+        origin:
+          author: Rat der Volksbeauftragten
+          work:
+            de: Aufruf „An das deutsche Volk“, 12. November 1918
+            en: Proclamation “To the German people”, 12 November 1918
+          year: 1918
+        source:
+          de: "Reichs-Gesetzblatt 1918, S. 1303; englisch: eigene Übersetzung"
+          en: "Reichs-Gesetzblatt 1918, p. 1303; English: own translation"
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Quellenkärtchen Aufruf vom 12. November 1918: Wer versprach das Wahlrecht, und wozu?"
+          en: "Source card proclamation of 12 November 1918: who promised the vote, and why?"
+        rowHeaders: true
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Amtlicher Aufruf der Regierung (Überrest)
+              en: Official proclamation of the government (remains)
+          - - de: Wer?
+              en: Who?
+            - de: "Der Rat der Volksbeauftragten (die neue Regierung) unter Ebert"
+              en: "The Council of People's Deputies (the new government) under Ebert"
+          - - de: Wann?
+              en: When?
+            - de: 12. November 1918, drei Tage nach der Revolution
+              en: 12 November 1918, three days after the revolution
+          - - de: Für wen?
+              en: For whom?
+            - de: Für das ganze Volk, in Zeitungen und Plakaten
+              en: For the whole people, in newspapers and on posters
+          - - de: Warum?
+              en: Why?
+            - de: Die neue Regierung wollte Frauen und Arbeiter für die Republik gewinnen.
+              en: The new government wanted to win women and workers for the republic.
+      - &id002
+        type: figure
+        image: images/uspd-plakat-muetter-1920.jpg
+        alt:
+          de: "Wahlplakat der USPD 1920: Kinder tanzen im Kreis um einen Baum, Aufruf an die Mütter"
+          en: "USPD election poster of 1920: children dance in a circle around a tree, an appeal to mothers"
+        caption:
+          de:
+            „Mütter! Erkämpft Euren Kindern frohe Zukunft – Darum wählt U.S.P.D.“ Wahlplakat der USPD zur Reichstagswahl
+            1920.
+          en: “Mothers! Fight for a happy future for your children – so vote USPD.” Election poster of the USPD for
+            the Reichstag election of 1920.
+        source: http://digital.wlb-stuttgart.de/purl/kxp189907452X
+        author: "Entwurf: Gottfried Kirchbach (gest. 1942); Druck: Tiefdruck Rotophot A.-G., Berlin"
+        licence: gemeinfrei
+      - type: table
+        caption:
+          de: "Quellenkärtchen Wahlplakat: Wen wollte die Partei gewinnen, und wie?"
+          en: "Source card election poster: whom did the party want to win over, and how?"
+        rowHeaders: true
+        header:
+          - de: Frage
+            en: Question
+          - de: Antwort
+            en: Answer
+        rows:
+          - - de: Was?
+              en: What?
+            - de: Wahlplakat (Überrest)
+              en: Election poster (remains)
+          - - de: Wer?
+              en: Who?
+            - de: Die USPD, eine Partei links von der SPD
+              en: The USPD, a party to the left of the SPD
+          - - de: Wann?
+              en: When?
+            - de: 1920, zur Reichstagswahl im Juni
+              en: 1920, for the Reichstag election in June
+          - - de: Für wen?
+              en: For whom?
+            - de: Für Frauen, die zum zweiten Mal wählen durften
+              en: For women who could vote for the second time
+          - - de: Warum?
+              en: Why?
+            - de: "Die Partei sprach Frauen als Mütter an, um ihre Stimmen zu bekommen."
+              en: "The party addressed women as mothers to get their votes."
+      - type: text
+        text:
+          de: |
+            **Frauen wählen.** Seit dem 12. November 1918 durften Frauen wählen und gewählt werden. Viele wollten nun mitbestimmen: Am 19. Januar 1919 gingen etwa 82 von 100 wahlberechtigten Frauen zur Wahl.
+
+            **Frauen im Parlament.** Von den 423 Abgeordneten der Nationalversammlung waren 37 Frauen. Den Anteil in Prozent findest du so: Teile die Zahl der Frauen durch die Zahl aller Abgeordneten und nimm das Ergebnis mal 100. Am 19. Februar 1919 sprach dort die SPD-Abgeordnete Marie Juchacz als erste Frau im Parlament. Sie begann mit den Worten: „Meine Herren und Damen!“
+
+            **Vieles blieb ungleich.** Viele Menschen fanden weiter, eine Frau gehöre vor allem zur Familie. Nach dem Bürgerlichen Gesetzbuch hatte in der Ehe der Mann oft das letzte Wort. Er konnte sogar mit Erlaubnis eines Gerichts die Arbeitsstelle seiner Frau kündigen. Lehrerinnen und Beamtinnen mussten oft kündigen, wenn sie heirateten. Außerdem verdienten Frauen weniger als Männer.
+
+            **Die Verfassung ließ Ausnahmen zu.** Nach Artikel 109 hatten Männer und Frauen nur „grundsätzlich“ dieselben Rechte und Pflichten als Bürger. „Grundsätzlich“ heißt hier: in der Regel, aber Ausnahmen waren möglich.
+          en: |
+            **Women vote.** From 12 November 1918 women could vote and be elected. Many now wanted to have a say: on 19 January 1919 about 82 out of 100 eligible women voted.
+
+            **Women in parliament.** Of the 423 members of the National Assembly, 37 were women. You find the share in per cent like this: divide the number of women by the number of all members and multiply by 100. On 19 February 1919 the SPD member Marie Juchacz spoke there as the first woman to speak in parliament. She began with the words “Meine Herren und Damen!” (in English “Ladies and gentlemen!”, but with the gentlemen first).
+
+            **Much stayed unequal.** Many people still thought that a woman belonged mainly to her family. Under the Civil Code the husband often had the last word in a marriage. With a court's permission he could even give notice to end his wife's job. Women teachers and civil servants often had to resign when they married. Women also earned less than men.
+
+            **The constitution allowed exceptions.** Under Article 109 men and women had the same rights and duties as citizens only “in principle”. “In principle” means here: as a rule, but exceptions were possible.
+      - type: definition
+        term:
+          de: Wahlrecht
+          en: Right to vote
+        explanation:
+          de: Das Recht, bei einer Wahl abzustimmen (aktives Wahlrecht) und gewählt zu werden (passives Wahlrecht).
+          en: The right to vote in an election (active) and to be elected (passive).
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: single-choice
+        id: seit-wann
+        text:
+          de: Seit wann durften Frauen in Deutschland wählen und gewählt werden?
+          en: Since when could women in Germany vote and be elected?
+        material:
+          - *id001
+        options:
+          - text:
+              de: Seit der Verfassung vom August 1919, davor galt das Wahlrecht nur für Männer.
+              en: Since the constitution of August 1919, before that only men could vote.
+            correct: false
+            info:
+              de: "Frauen wählten schon vor der Verfassung, im Januar 1919."
+              en: "Women voted before the constitution, in January 1919."
+          - text:
+              de: Seit einer Entscheidung der neuen Regierung nach der Revolution im November 1918.
+              en: Since a decision of the new government after the revolution in November 1918.
+            correct: true
+            info:
+              de: "Die Regierung Ebert verkündete es am 12. November 1918."
+              en: "Ebert's government announced it on 12 November 1918."
+          - text:
+              de: Seit der Gründung des Kaiserreichs 1871, aber ihre Stimmen zählten weniger.
+              en: Since the founding of the empire in 1871, but their votes counted less.
+            correct: false
+            info:
+              de: "Im Kaiserreich durften Frauen nicht wählen."
+              en: "Women could not vote in the empire."
+          - text:
+              de: Seit dem Versailler Vertrag, den die Siegermächte verlangt hatten.
+              en: Since the Treaty of Versailles, which the victorious powers had demanded.
+            correct: false
+            info:
+              de: "Deutschland entschied das selbst und früher."
+              en: "Germany decided this itself, and earlier."
+        explanation:
+          de: "Das Frauenwahlrecht kam mit der Revolution."
+          en: "Women's suffrage came with the revolution."
+      - type: number
+        id: anteil
+        text:
+          de: "Von 423 Abgeordneten der Nationalversammlung waren 37 Frauen. Wie viel Prozent sind das? Runde auf eine Stelle nach dem Komma."
+          en: "Of 423 members of the National Assembly, 37 were women. What percentage is that? Round to one decimal place."
+        answer: 8.7
+        tolerance: 0.2
+        unit:
+          de: "%"
+          en: "%"
+        mistakes:
+          - answer: 11.4
+            message:
+              de: "Du hast wohl andersherum geteilt. Teile die Zahl der Frauen durch die Zahl aller Abgeordneten."
+              en: "You may have divided the wrong way round. Divide the number of women by the number of all members."
+        explanation:
+          de: "37 : 423 sind etwa 8,7 Prozent. Nur wenige Frauen saßen im Parlament."
+          en: "37 : 423 is about 8.7 per cent. Few women sat in parliament."
+      - type: multiple-choice
+        id: blieb
+        text:
+          de: Was blieb für Frauen auch nach 1919 ungleich? Wähle alle zutreffenden Aussagen.
+          en: What remained unequal for women even after 1919? Choose all that apply.
+        options:
+          - text:
+              de: Frauen durften zwar wählen, aber nicht in Parteien mitarbeiten.
+              en: Women could vote but were not allowed to work in parties.
+            correct: false
+            info:
+              de: "Viele Frauen kandidierten für Parteien."
+              en: "Many women stood for parties."
+          - text:
+              de: "In der Ehe hatte oft der Ehemann das letzte Wort."
+              en: "In a marriage the husband often had the last word."
+            correct: true
+            info:
+              de: "Das Bürgerliche Gesetzbuch galt weiter."
+              en: "The Civil Code stayed in force."
+          - text:
+              de: Frauen durften nicht mehr als Lehrerinnen arbeiten.
+              en: Women were no longer allowed to work as teachers.
+            correct: false
+            info:
+              de: "Benachteiligt wurden vor allem verheiratete Lehrerinnen."
+              en: "Mainly married teachers were disadvantaged."
+          - text:
+              de: Beamtinnen mussten oft kündigen, wenn sie heirateten.
+              en: Women civil servants often had to resign when they married.
+            correct: true
+            info:
+              de: "Oft mussten sie gehen, wenn sie heirateten."
+              en: "They often had to leave when they married."
+          - text:
+              de: Frauen verdienten für gleiche Arbeit meist weniger als Männer.
+              en: Women usually earned less than men for equal work.
+            correct: true
+            info:
+              de: "Frauen bekamen oft eigene, niedrigere Löhne."
+              en: "There were separate women's wages."
+        explanation:
+          de: "Wählen dürfen heißt noch nicht gleichberechtigt sein."
+          en: "Being able to vote is not yet equality."
+      - type: ordering
+        id: reihenfolge
+        text:
+          de: Bring die Schritte zum Frauenwahlrecht in die richtige Reihenfolge.
+          en: Put the steps towards women's suffrage in the right order.
+        items:
+          - de: Die Frauenbewegung fordert im Kaiserreich das Wahlrecht
+            en: The women's movement demands the vote in the empire
+          - de: Die neue Regierung verkündet das Wahlrecht für Frauen
+            en: The new government announces the vote for women
+          - de: Frauen wählen und werden gewählt
+            en: Women vote and are elected
+          - de: Marie Juchacz spricht als erste Frau im Parlament
+            en: Marie Juchacz speaks as the first woman in parliament
+          - de: Die Verfassung nennt gleiche Rechte „grundsätzlich“
+            en: The constitution names equal rights “in principle”
+        explanation:
+          de: "Die Frauenbewegung forderte, die Regierung verkündete (November 1918). Dann folgten Wahl, Rede und Verfassung."
+          en: "The women's movement demanded it, the government announced it (November 1918). Then came election, speech and constitution."
+      - type: single-choice
+        id: plakat
+        text:
+          de: "1920 wirbt eine Partei um Frauenstimmen. Was zeigt ihr Plakat über das damalige Bild der Frau?"
+          en: "In 1920 a party seeks women's votes. What does its poster show about the image of women then?"
+        material:
+          - *id002
+        options:
+          - text:
+              de: Frauen kamen auf Plakaten nicht vor, weil sie noch nicht wählten.
+              en: Women did not appear on posters because they did not vote yet.
+            correct: false
+            info:
+              de: "Das Plakat richtet sich an Wählerinnen."
+              en: "The poster addresses women voters."
+          - text:
+              de: Frauen wurden als Wählerinnen umworben, aber vor allem in der Rolle als Mütter angesprochen.
+              en: Women were courted as voters, but were mainly addressed in their role as mothers.
+            correct: true
+            info:
+              de: "Es ruft „Mütter!“: Politik für Frauen hieß oft Familienpolitik."
+              en: "It calls “Mothers!”: politics for women often meant family policy."
+          - text:
+              de: Die Partei sprach Frauen als Arbeiterinnen an und forderte höhere Löhne.
+              en: The party addressed women as workers and demanded higher wages.
+            correct: false
+            info:
+              de: "Davon steht nichts auf dem Plakat."
+              en: "The poster says nothing of that."
+          - text:
+              de: Frauen wurden 1920 schon überall so bezahlt wie Männer.
+              en: Women were already paid the same as men everywhere in 1920.
+            correct: false
+            info:
+              de: Die Löhne waren ungleich.
+              en: Wages were unequal.
+        explanation:
+          de: "Ein Plakat ist Werbung. Es zeigt, wen eine Partei gewinnen wollte."
+          en: "A poster is advertising. It shows whom a party wanted to win."
+      - type: single-choice
+        id: urteil
+        text:
+          de: Wie ordnest du das Frauenwahlrecht von 1918 ein?
+          en: How do you rate women's suffrage of 1918?
+        options:
+          - text:
+              de: Ein Fortschritt nur auf dem Papier, weil kaum Frauen wählen gingen.
+              en: A step on paper only, because hardly any women voted.
+            correct: false
+            info:
+              de: "Etwa 82 von 100 Frauen wählten."
+              en: "About 82 out of 100 women voted."
+          - text:
+              de: Ein großer Fortschritt der Demokratie, der zugleich Gleichstellung im Alltag noch nicht brachte.
+              en: A big step for democracy that did not yet bring equality in daily life.
+            correct: true
+            info:
+              de: "Wählen war neu, in Familie und Beruf blieb vieles ungleich."
+              en: "The vote was new, much stayed unequal at home and work."
+          - text:
+              de: Kein Fortschritt, da Frauen schon im Kaiserreich wählen durften.
+              en: No progress, since women could already vote in the empire.
+            correct: false
+            info:
+              de: "Vor 1918 durften Frauen nicht wählen."
+              en: "Before 1918 women could not vote."
+          - text:
+              de: Ein Fortschritt, der die Gleichstellung von Mann und Frau vollständig herstellte.
+              en: A step that fully established equality of men and women.
+            correct: false
+            info:
+              de: "Artikel 109 sagte nur „grundsätzlich“."
+              en: "Article 109 only said “in principle”."
+        explanation:
+          de: "Ein gutes Urteil nennt, was neu war und was nicht."
+          en: "A good judgement names what was new and what was not."
+      - type: open-task
+        id: lage-1918
+        task:
+          de: "Zum Schluss des Kapitels schau zurück auf den Herbst 1918. Beschreibe in eigenen Worten, wie die Lage im Herbst 1918 war und was die Menschen dazu brachte, das Kaiserreich zu stürzen. Was hätte sich von außen ändern müssen (durch etwas, das diese Menschen nicht selbst bestimmen konnten), damit sie anders gehandelt hätten?"
+          en: "To end the chapter, look back at autumn 1918. Describe in your own words what the situation was in autumn 1918 and what made people overthrow the empire. What would have had to change from outside (through something these people could not decide themselves) for them to act differently?"
+        points:
+          - text:
+              de: Der Krieg war fast verloren, und die Menschen hungerten.
+              en: The war was almost lost, and people were starving.
+            source: /republik/novemberrevolution/#einstieg
+          - text:
+              de: Die Matrosen wollten nicht sinnlos sterben, und viele Arbeiter und Soldaten schlossen sich dem Aufstand an.
+              en: The sailors did not want to die for nothing, and many workers and soldiers joined the revolt.
+            source: /republik/novemberrevolution/#ablauf
+          - text:
+              de: Max von Baden und Ebert handelten, weil sie die Menschen beruhigen und Ordnung schaffen wollten.
+              en: Max von Baden and Ebert acted because they wanted to calm people down and restore order.
+            source: /republik/novemberrevolution/#ablauf
+          - text:
+              de: Ich nenne eine Änderung von außen und begründe, warum die Menschen dann anders gehandelt hätten.
+              en: I name a change from outside and explain why people would then have acted differently.
+            kind: form
+        solution:
+          de: |
+            Im Herbst 1918 war der Krieg fast verloren, und viele Menschen hungerten. Trotzdem sollte die Flotte noch einmal auslaufen. Die Matrosen in Kiel wollten nicht sinnlos sterben und verweigerten den Befehl. Arbeiter und Soldaten hatten genug von Krieg und Not. Deshalb schlossen sie sich an und bildeten Räte. Max von Baden gab die Abdankung des Kaisers bekannt, um die Menschen zu beruhigen. Scheidemann wollte ein Parlament, Liebknecht eine Republik der Arbeiter und Soldaten.
+
+            Anders wäre es vielleicht gekommen, wenn der Krieg früher geendet hätte oder genug Essen da gewesen wäre. Dann wäre die Wut kleiner gewesen, und die Menschen hätten dem Kaiser womöglich länger vertraut.
+          en: |
+            In autumn 1918 the war was almost lost, and many people were starving. Even so the fleet was to sail out once more. The sailors in Kiel did not want to die for nothing and refused the order. Workers and soldiers had had enough of war and hardship. So they joined in and formed councils. Max von Baden announced the emperor's abdication to calm people down. Scheidemann wanted a parliament, Liebknecht a republic of workers and soldiers.
+
+            Things might have gone differently if the war had ended earlier or if there had been enough food. Then the anger would have been smaller, and people might have trusted the emperor longer.

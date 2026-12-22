@@ -1,0 +1,45 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+strand: geschichte/weltkrieg-weimar
+title:
+  de: Die Weimarer Republik
+  en: The Weimar Republic
+intro:
+  de: |
+    Die Weimarer Republik war die erste Demokratie in Deutschland. In einer Demokratie bestimmt das Volk. Die Weimarer Republik bestand von 1918 bis 1933. Hier erfährst du, wie sie entstand, welche Krisen sie überstand und warum sie scheiterte.
+
+    Eine Familie aus Berlin begleitet dich. Die Familie Brandt ist **erfunden**, aber Quellen aus der Zeit dienen als Vorlage. Vater Karl wählt die SPD, eine Arbeiterpartei. Seine Frau Martha wählt das Zentrum, die Partei vieler Katholiken. Ihr Sohn Paul liest die Zeitung der Kommunisten (KPD). Tochter Anna darf 1919 zum ersten Mal wählen. Am Küchentisch streiten die vier über Politik. Alle echten Menschen sprechen nur mit Worten aus Quellen.
+
+    Über allem steht eine Frage: **Warum scheiterte die erste deutsche Demokratie?** Am Ende urteilst du selbst.
+  en: |
+    The Weimar Republic was the first democracy in Germany. In a democracy the people decide. The Weimar Republic lasted from 1918 to 1933. Here you find out how it began, which crises it survived and why it failed.
+
+    A family from Berlin goes with you. The Brandt family is **invented**, but it is modelled on sources from the time. Father Karl votes for the SPD, a workers' party. His wife Martha votes for the Centre Party, the party of many Catholics. Their son Paul reads the newspaper of the Communists (KPD). Daughter Anna may vote for the first time in 1919. At the kitchen table the four of them argue about politics. All real people speak only with words from sources.
+
+    One question stands above everything: **Why did the first German democracy fail?** At the end you decide for yourself.
+languages:
+  - de
+  - en
+chapters:
+  - republik
+  - krisen
+  - ende
+scope:
+  text:
+    de: |
+      Die Weimarer Republik von 1918 bis 1933 als erste deutsche Demokratie: Novemberrevolution, Rätesystem
+      oder Parlament, Frauenwahlrecht und Verfassung; Gegner von rechts und links, Inflation und Krisenjahr
+      1923, die Stabilisierung; Weltwirtschaftskrise, Präsidialkabinette, Aufstieg der NSDAP und die Ursachen
+      des Scheiterns. Dazu Arbeit mit Quellen und begründetes Urteilen.
+    en: |
+      The Weimar Republic from 1918 to 1933 as the first German democracy: the November Revolution, councils
+      or parliament, women's suffrage and the constitution; enemies on the right and left, inflation and the
+      crisis year 1923, stabilisation; the Great Depression, presidential cabinets, the rise of the Nazi Party
+      and the causes of the collapse. With work on sources and reasoned judgement.
+  out:
+    - de: "Verlauf des Ersten Weltkriegs und das Kaiserreich über das nötige Vorwissen hinaus"
+      en: "The course of the First World War and the empire beyond the prior knowledge needed"
+    - de: "Die NS-Diktatur nach dem Frühjahr 1933, der Zweite Weltkrieg und der Holocaust"
+      en: "The Nazi dictatorship after spring 1933, the Second World War and the Holocaust"
+    - de: "Die Bundesrepublik und heutige Politik über den kurzen Vergleich mit dem Grundgesetz hinaus"
+      en: "The Federal Republic and today's politics beyond the short comparison with the Basic Law"

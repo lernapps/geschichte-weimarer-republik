@@ -1,0 +1,6 @@
+_site/
+dist/
+node_modules/
+playwright-report/
+screenshots/
+test-results/

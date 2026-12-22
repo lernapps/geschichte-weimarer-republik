@@ -1,0 +1,355 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Krisenjahr 1923
+  en: The crisis year 1923
+description:
+  de: Ruhrbesetzung, Inflation, Aufstände und Hitlerputsch in einem Jahr, und wie die Republik gerettet wurde.
+  en: Occupation of the Ruhr, inflation, uprisings and the Hitler putsch in one year, and how the republic was saved.
+competencies:
+  - krisenjahr-1923
+scope:
+  de: |
+    Die Krisen von 1923: Frankreich und Belgien besetzten wegen ausgebliebener Reparationen das Ruhrgebiet,
+    die Regierung rief zum passiven Widerstand auf und finanzierte ihn mit gedrucktem Geld, Stresemann brach
+    ihn im September ab. Kommunisten regierten in Sachsen und Thüringen mit und scheiterten mit ihrem Aufstand
+    in Hamburg. Hitlers Putsch in München wurde von der Polizei gestoppt, seine Haft blieb kurz. Die
+    Rentenmark beendete im November die Inflation. Einschätzung der Lage 1923.
+  en: |
+    The crises of 1923: France and Belgium occupied the Ruhr because reparations had not been paid, the
+    government called for passive resistance and financed it with printed money, and Stresemann ended it in
+    September. Communists shared government in Saxony and Thuringia and their uprising in Hamburg failed.
+    Police stopped Hitler's putsch in Munich, and his imprisonment was short. The Rentenmark ended the
+    inflation in November. A judgement on 1923.
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Ein Jahr mit vielen Krisen
+      en: A year of many crises
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Leitfrage: Warum stand die Republik 1923 am Rand des Zusammenbruchs, und was rettete sie?**
+
+            Am Ende dieser Seite kannst du die Krisen des Jahres 1923 beschreiben, zum Beispiel die Ruhrbesetzung und den Hitlerputsch. Du kennst die Inflation und die Feinde der Republik von den Seiten davor.
+
+            Finde im Zeitstrahl: Was geschah drei Jahre vor dem Krisenjahr?
+          en: |
+            **Key question: Why was the republic on the edge of collapse in 1923, and what saved it?**
+
+            At the end of this page you can describe the crises of 1923, for example the occupation of the Ruhr and the Hitler putsch. You know the inflation and the enemies of the republic from the pages before.
+
+            Find in the timeline: what happened three years before the crisis year?
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt:
+            von: 1920
+            bis: 1929
+            name:
+              de: Krisen
+              en: Crises
+          ereignisse:
+            - name:
+                de: Kapp-Putsch
+                en: Kapp putsch
+              jahr: 1920
+            - name:
+                de: Krisenjahr
+                en: Crisis year
+              jahr: 1923
+          texte:
+            ur:
+              de: Ur­ge­schich­te
+              en: Pre­his­tory
+            antike:
+              de: Antike
+              en: Ancient times
+            mittelalter:
+              de: Mittel­alter
+              en: Middle Ages
+            neuzeit:
+              de: Neuzeit
+              en: Modern times
+            schrift:
+              de: ca. 3000 v. Chr.
+              en: about 3000 BC
+            christi:
+              de: Christi Geburt
+              en: Birth of Christ
+            heute:
+              de: heute
+              en: today
+            vChr:
+              de: v. Chr.
+              en: BC
+            ereignisse:
+              de: "Eingetragen:"
+              en: "Marked:"
+            ausschnitt:
+              de: Ausschnitt
+              en: Close-up
+            davor:
+              de: "Davor schon eingetragen:"
+              en: "Already marked before:"
+            massstab:
+              de: "Maßstab: große Zeitleiste"
+              en: "Scale: big timeline"
+            kaestchen:
+              de: Ein Kästchen ist ein Jahrzehnt.
+              en: One box is a decade.
+            satz:
+              de: "Zeitstrahl: die Jahre 1920 bis 1929 der Weimarer Republik."
+              en: "Timeline: the years 1920 to 1929 of the Weimar Republic."
+        nojs:
+          de: "Zeitstrahl der Neuzeit mit dem Abschnitt 1920 bis 1929. Eingetragen: 1920 Kapp-Putsch, 1923 Krisenjahr."
+          en: "Timeline of modern times with the section 1920 to 1929. Marked: 1920 Kapp putsch, 1923 crisis year."
+  - type: section
+    id: ereignisse
+    title:
+      de: "Viele Krisen in einem Jahr"
+      en: "Many crises in one year"
+    blocks:
+      - type: text
+        text:
+          de: |
+            **Ruhrbesetzung.** Deutschland blieb Reparationen schuldig, also Zahlungen an die Siegermächte. Frankreich wollte das Geld für seine Kriegsschäden. Deshalb besetzten französische und belgische Truppen im Januar 1923 das Ruhrgebiet.
+
+            **Widerstand.** Die Regierung wollte sich nicht beugen und rief zum **passiven Widerstand** auf. Viele Arbeiter und Beamte machten mit, weil sie nicht für fremde Truppen arbeiten wollten. Ihren Lohn zahlte der Staat mit gedrucktem Geld. Das trieb die Inflation auf die Spitze.
+
+            **Ende des Widerstands.** Im September brach Reichskanzler Gustav Stresemann den Widerstand ab, weil der Staat ihn nicht mehr bezahlen konnte. Rechte warfen ihm Verrat vor.
+
+            **Aufstände.** Die Kommunisten hofften, dass die Not ihnen Anhänger bringt. Im Oktober scheiterte ihr Aufstand in Hamburg. In Sachsen und Thüringen regierten sie mit. Die Reichsregierung fürchtete auch dort einen Aufstand und schickte die Reichswehr.
+
+            **Hitlerputsch.** Auch Adolf Hitler, der Anführer der Nationalsozialisten, wollte die Empörung nutzen. Am 8. und 9. November 1923 versuchte er, in München die Macht an sich zu reißen und die Regierung zu stürzen. Reichswehr und Polizei stellten sich gegen den Putsch, und die meisten Menschen machten nicht mit. Die Polizei stoppte den Zug seiner bewaffneten Anhänger vor der Feldherrnhalle mit Schüssen. Hitler wurde zu fünf Jahren Haft verurteilt, kam aber nach etwa neun Monaten frei.
+
+            **Rettung.** Die Menschen brauchten wieder Geld, dem sie trauten. Deshalb führte die Regierung im November die Rentenmark ein, abgesichert durch Land und Industrie. Die Inflation endete.
+          en: |
+            **Occupation of the Ruhr.** Germany had fallen behind with reparations, the payments to the victorious powers. France wanted the money for its war damage. So French and Belgian troops occupied the Ruhr area in January 1923.
+
+            **Resistance.** The government did not want to give in and called for **passive resistance**. Many workers and officials joined in because they did not want to work for foreign troops. The state paid their wages with printed money. That drove inflation to its peak.
+
+            **End of the resistance.** In September Reich Chancellor Gustav Stresemann ended the resistance because the state could no longer pay for it. The right accused him of betrayal.
+
+            **Uprisings.** The communists hoped that hardship would win them followers. In October their uprising in Hamburg failed. In Saxony and Thuringia they were part of the governments. The Reich government feared an uprising there too and sent the Reichswehr.
+
+            **Hitler putsch.** Adolf Hitler, the leader of the National Socialists, also wanted to use the anger. On 8 and 9 November 1923 he tried to seize power in Munich and overthrow the government. The Reichswehr and the police opposed the putsch, and most people did not join in. The police stopped the march of his armed followers in front of the Feldherrnhalle with gunfire. Hitler was sentenced to five years in prison but was released after about nine months.
+
+            **Rescue.** People needed money they could trust again. So in November the government introduced the Rentenmark, secured by land and industry. The inflation ended.
+      - type: definition
+        term:
+          de: Passiver Widerstand
+          en: Passive resistance
+        explanation:
+          de: Widerstand ohne Waffen, zum Beispiel indem man nicht arbeitet oder Befehle nicht befolgt.
+          en: Resistance without weapons, for example by not working or not following orders.
+      - type: definition
+        term:
+          de: Rentenmark
+          en: Rentenmark
+        explanation:
+          de: Die neue Währung vom November 1923, gedeckt durch Land und Industrie. Eine Rentenmark entsprach einer
+            Billion Papiermark (eine Billion sind tausend Milliarden).
+          en: The new currency of November 1923, backed by land and industry. One Rentenmark equalled one trillion paper
+            marks.
+  - type: section
+    id: kurve
+    title:
+      de: "Die Fieberkurve: 1923"
+      en: "The fever chart: 1923"
+    blocks:
+      - type: text
+        text:
+          de: "Wie ernst war die Lage 1923? Schätze in der Übung das Jahr 1923 ein."
+          en: "How serious was the situation in 1923? Estimate the year 1923 in the practice."
+      - type: vue-component
+        component: VerlaufskurveAnzeige
+        props:
+          stufen:
+            - de: stabil
+              en: stable
+            - de: angespannt
+              en: tense
+            - de: Krise
+              en: crisis
+            - de: große Krise
+              en: major crisis
+            - de: "sehr große Krise"
+              en: "very major crisis"
+          punkte:
+            - jahr: 1918
+              name:
+                de: Revolution
+                en: Revolution
+              stufe: 4
+            - jahr: 1919
+              name:
+                de: Verfassung
+                en: Constitution
+              stufe: 3
+            - jahr: 1920
+              name:
+                de: Kapp-Putsch
+                en: Kapp putsch
+              stufe: 4
+          offen:
+            jahr: 1923
+            name:
+              de: Krisenjahr
+              en: Crisis year
+          texte:
+            titel:
+              de: Fieberkurve der Republik
+              en: Fever chart of the republic
+            satz:
+              de: "Kurve der Lage der Weimarer Republik, fünf Stufen von stabil bis sehr große Krise."
+              en: "Chart of the situation of the Weimar Republic, five levels from stable to very major crisis."
+            offen:
+              de: "Noch offen:"
+              en: "Still open:"
+            figuren:
+              de: "Die Figuren:"
+              en: "The figures:"
+        nojs:
+          de: "Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise. Offen ist 1923, Krisenjahr."
+          en: "Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis. Open is 1923, crisis year."
+  - type: section
+    id: uebung
+    title:
+      de: Übung
+      en: Practice
+    blocks:
+      - type: ordering
+        id: folge
+        text:
+          de: Bring die Ereignisse von 1923 in die richtige Reihenfolge.
+          en: Put the events of 1923 in the right order.
+        items:
+          - de: Truppen besetzen das Ruhrgebiet
+            en: Troops occupy the Ruhr area
+          - de: Die Regierung beendet den passiven Widerstand
+            en: The government ends the passive resistance
+          - de: Hitler versucht in München zu putschen
+            en: Hitler tries a putsch in Munich
+          - de: Die Rentenmark wird eingeführt
+            en: The Rentenmark is introduced
+        explanation:
+          de: Die Besetzung im Januar löste die Kette aus. Im September endete der Widerstand, im November kamen Putsch
+            und Währungsreform.
+          en: The occupation in January set off the chain. The resistance ended in September, the putsch and currency
+            reform came in November.
+      - type: single-choice
+        id: widerstand
+        text:
+          de: Warum beendete die Regierung im September den passiven Widerstand?
+          en: Why did the government end the passive resistance in September?
+        options:
+          - text:
+              de: Der Staat konnte die Löhne nicht mehr zahlen, ohne die Inflation weiter anzutreiben.
+              en: The state could no longer pay the wages without driving inflation further.
+            correct: true
+            info:
+              de: Gedrucktes Geld zahlte den Widerstand und zerstörte die Währung.
+              en: Printed money paid for the resistance and destroyed the currency.
+          - text:
+              de: Frankreich und Belgien zogen ihre Truppen freiwillig ab.
+              en: France and Belgium withdrew their troops of their own accord.
+            correct: false
+            info:
+              de: Die Besetzung ging noch bis 1925 weiter.
+              en: The occupation went on until 1925.
+          - text:
+              de: Die Arbeiter im Ruhrgebiet wollten wieder für die Besatzer arbeiten.
+              en: The workers in the Ruhr wanted to work for the occupiers again.
+            correct: false
+            info:
+              de: Nicht die Arbeiter beendeten den Widerstand, sondern die Regierung.
+              en: It was not the workers who ended the resistance but the government.
+          - text:
+              de: Die Siegermächte hatten die Reparationen gestrichen.
+              en: The victorious powers had cancelled the reparations.
+            correct: false
+            info:
+              de: Die Reparationen blieben; erst 1924 wurden sie neu geordnet.
+              en: The reparations stayed; they were only reorganised in 1924.
+        explanation:
+          de: Der Widerstand zeigt, wie Politik, Geld und Besatzung zusammenhingen.
+          en: The resistance shows how politics, money and occupation were linked.
+      - type: single-choice
+        id: putsch-scheitert
+        text:
+          de: Warum scheiterte Hitlers Putsch in München?
+          en: Why did Hitler's putsch in Munich fail?
+        options:
+          - text:
+              de: Die Reichswehr half den Putschisten zuerst, wandte sich aber nach dem ersten Schuss ab.
+              en: The Reichswehr first helped the putschists but turned away after the first shot.
+            correct: false
+            info:
+              de: Die Reichswehr und die bayerische Polizei stellten sich von Anfang an gegen den Putsch.
+              en: The Reichswehr and the Bavarian police opposed the putsch from the start.
+          - text:
+              de: Die Putschisten hatten keine Waffen, deshalb konnte die Polizei sie leicht auflösen.
+              en: The putschists had no weapons, so the police could easily break them up.
+            correct: false
+            info:
+              de: Sie waren bewaffnet; mehrere Menschen starben.
+              en: They were armed; several people died.
+          - text:
+              de: Polizei und Reichswehr stellten sich gegen die Putschisten, und die Bevölkerung schloss sich nicht an.
+              en: Police and Reichswehr turned against the putschists and the population did not join in.
+            correct: true
+            info:
+              de: Trotz der Krise hatte die Republik 1923 noch genug Schutz.
+              en: Despite the crisis the republic still had enough protection in 1923.
+          - text:
+              de: Die Siegermächte besetzten München, weil sie einen neuen Krieg fürchteten.
+              en: The victors occupied Munich because they feared a new war.
+            correct: false
+            info:
+              de: Das war ein Konflikt unter Deutschen.
+              en: This was a conflict among Germans.
+        explanation:
+          de:
+            Der Putsch scheiterte, aber das milde Urteil zeigt, wie nachsichtig viele Gerichte gegenüber rechten Tätern
+            waren.
+          en: The putsch failed, but the mild sentence shows how lenient many courts were towards right-wing offenders.
+      - type: single-choice
+        id: stufe-1923
+        text:
+          de: "Die Fieberkurve hat fünf Stufen von stabil bis sehr große Krise. Wie ernst war die Lage der Republik 1923?"
+          en: "The fever chart has five levels from stable to very major crisis. How serious was the republic's situation in 1923?"
+        options:
+          - text:
+              de: "angespannt: Wegen der Besatzung gab es Streit, aber kaum wirtschaftliche Not."
+              en: "tense: the occupation caused dispute but hardly any economic hardship."
+            correct: false
+            info:
+              de: Die Inflation vernichtete die Ersparnisse vieler Menschen.
+              en: The inflation destroyed the savings of many people.
+          - text:
+              de: "Krise: Nur die Inflation war ein Problem, sonst blieb es ruhig."
+              en: "crisis: only the inflation was a problem, otherwise it stayed calm."
+            correct: false
+            info:
+              de: Es kamen Besatzung, Aufstände und ein Putschversuch dazu.
+              en: Occupation, uprisings and an attempted putsch came on top.
+          - text:
+              de: "große Krise: Besatzung und Inflation belasteten, aber der Staat hatte alles im Griff."
+              en: "major crisis: occupation and inflation weighed, but the state had everything under control."
+            correct: false
+            info:
+              de: Die Regierung verlor die Kontrolle über die Währung und über Teile des Landes.
+              en: The government lost control of the currency and of parts of the country.
+          - text:
+              de: "sehr große Krise: Besatzung, Inflation, Aufstände und Putschversuch trafen zusammen."
+              en: "very major crisis: occupation, inflation, uprisings and an attempted putsch came together."
+            correct: true
+            info:
+              de: "Viele Krisen zugleich: Die Republik stand am Rand, überlebte aber."
+              en: "Many crises at once: the republic stood on the edge but survived."
+        explanation:
+          de: Die Stufe ist ein Urteil; du begründest sie mit dem, was die Seite zeigt.
+          en: The level is a judgement; you give reasons from what the page shows.
