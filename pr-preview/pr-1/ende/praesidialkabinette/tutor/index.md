@@ -49,9 +49,9 @@ Wie die Regierung ab 1930 mit Notverordnungen ohne den Reichstag regierte.
 
 „Ausgehöhlt“ heißt: Die Verfassung galt weiter, aber der Reichstag hatte immer weniger zu sagen. Am Ende dieser Seite kannst du erklären, wie das mit Präsidialkabinetten und Notverordnungen geschah. Du kennst schon Artikel 48 der Verfassung und die Not der Weltwirtschaftskrise.
 
-Wann geschah das? Der Zeitstrahl zeigt die Jahre der Präsidialkabinette.
+Finde im Zeitstrahl: Wann wurde Brüning Kanzler, und wann Papen?
 
-Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1930 bis 1933.
+Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1930 bis 1933. Davor: 1929 Börsenkrach. Eingetragen: 1930 Brüning, 1932 Papen.
 
 ### Der Weg über Artikel 48
 
@@ -61,13 +61,15 @@ Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1930 bis 1933.
 
 **Die Neuwahl.** Im Juli 1930 hob der Reichstag eine Notverordnung auf, wie es Artikel 48 erlaubte. Hindenburg stand hinter Brünings Verordnung. Deshalb löste er den Reichstag auf. Bei der Neuwahl im September 1930 wurde die NSDAP, die Partei Adolf Hitlers, zweitstärkste Partei.
 
-**Weitere Kanzler.** Brüning wollte sparen und keine neue Inflation wie 1923. Seine Sparpolitik machte die Not aber größer. Hindenburg wollte nun eine Regierung, die weiter rechts stand. Deshalb entließ er Brüning im Mai 1932 und ernannte Franz von Papen. Weil Papen kaum Rückhalt fand, folgte im Dezember Kurt von Schleicher. Der Reichstag spielte kaum noch eine Rolle.
+**Weitere Kanzler.** Brüning wollte sparen und keine neue Inflation wie 1923. Seine Sparpolitik machte die Not aber größer. Hindenburg wollte nun eine Regierung, die weiter rechts stand. Deshalb entließ er Brüning im Mai 1932 und ernannte im Juni Franz von Papen. Weil Papen kaum Rückhalt fand, folgte im Dezember Kurt von Schleicher, der bis Januar 1933 Kanzler war. Der Reichstag spielte kaum noch eine Rolle.
+
+**Rechnen.** Wie viele Notverordnungen auf ein Gesetz kamen, findest du so: Teile die Notverordnungen durch die Gesetze.
 
 Bild: Schwarzweiß-Porträt Paul von Hindenburgs in Uniform mit Schnurrbart, eine Hand auf einer Karte. Bildunterschrift: Paul von Hindenburg als Generalfeldmarschall, um 1917. Von 1925 bis 1934 war er Reichspräsident.
 
-Wer durfte was nach der Verfassung? Das Schaubild zeigt, wie Reichspräsident, Reichstag und Reichskanzler zusammenhingen.
+Suche im Schaubild: Was darf der Reichstag gegen eine Notverordnung tun, und was darf das Staatsoberhaupt, der Reichspräsident, gegen den Reichstag?
 
-Interaktiv: Schaubild der Weimarer Verfassung: Der Reichspräsident ernennt und entlässt den Reichskanzler, löst den Reichstag auf und erlässt Notverordnungen nach Artikel 48. Der Reichstag kann den Kanzler stürzen und Notverordnungen aufheben.
+Interaktiv: Schaubild der Weimarer Verfassung: Die Wahlberechtigten wählen den Reichstag und den Reichspräsidenten. Der Reichspräsident ernennt und entlässt den Reichskanzler und löst den Reichstag auf. Der Reichstag kann den Reichskanzler stürzen. Der Reichspräsident erlässt Notverordnungen nach Artikel 48; der Reichstag kann sie aufheben.
 
 > Die Maßnahmen sind auf Verlangen des Reichstags außer Kraft zu setzen.
 >
@@ -83,9 +85,9 @@ Wer machte die Regeln: der Reichstag mit Gesetzen oder der Reichspräsident mit 
 
 ### Die Fieberkurve: 1930
 
-Wie ernst war die Lage 1930 im Vergleich zu früher? Die Fieberkurve zeigt, wie es der Republik bis 1929 ging. Schätze danach selbst das Jahr 1930.
+Wie ernst war die Lage 1930? Schätze in der Übung das Jahr 1930 ein.
 
-Interaktiv: Fieberkurve: bis 1929 Krise. Offen ist 1930, Brüning.
+Interaktiv: Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise, 1923 sehr große Krise, 1924 angespannt, 1926 stabil, 1929 Krise. Offen ist 1930, Brüning.
 
 ### Übung
 

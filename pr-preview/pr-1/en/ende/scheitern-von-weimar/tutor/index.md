@@ -81,9 +81,9 @@ Who made the poster, for whom and why? (source card: NSDAP poster):
 
 ### The fever chart: 1933
 
-How serious was the situation in 1933? The fever chart shows the years up to 1932. Estimate the last point.
+How serious was the situation in 1933? Estimate the year 1933 in the practice.
 
-Interactive: Fever chart up to 1932 very major crisis. Open is 1933, Hitler becomes chancellor.
+Interactive: Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis, 1923 very major crisis, 1924 tense, 1926 stable, 1929 crisis, 1930 major crisis, 1932 very major crisis. Open is 1933, Hitler Reich Chancellor.
 
 ### Weighing the causes
 

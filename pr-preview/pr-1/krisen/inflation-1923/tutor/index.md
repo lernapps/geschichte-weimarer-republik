@@ -55,13 +55,15 @@ Am Ende dieser Seite kannst du erklären, was eine Inflation ist und wie die Inf
 
 Bei einer **Inflation** steigen die Preise, und das Geld kauft immer weniger.
 
-**Zu viel Geld.** Im Krieg und danach brauchte der Staat mehr Geld, als er einnahm. Deshalb druckte er neues Papiergeld. Waren gab es aber nicht mehr als vorher.
+**Zu viel Geld.** Im Krieg und danach brauchte der Staat mehr Geld, als er einnahm. Deshalb druckte er neues Papiergeld. Waren gab es aber nicht mehr als vorher. Dazu kamen die Reparationen, die den Staat zusätzlich belasteten.
 
 **Die Ruhrbesetzung.** 1923 wurde es schlimmer. Frankreich und Belgien wollten die Reparationen erzwingen und besetzten das Ruhrgebiet. Die Regierung wollte sich nicht beugen und rief dazu auf, die Arbeit für die Besatzer zu verweigern. Damit die Menschen trotzdem Lohn bekamen, ließ sie noch mehr Geld drucken.
 
-**Der Alltag.** Die Preise stiegen von Stunde zu Stunde. Deshalb wurden Löhne täglich ausgezahlt, und die Menschen gaben das Geld sofort aus.
+**Der Alltag.** Die Preise stiegen von Stunde zu Stunde. Deshalb wurden Löhne täglich ausgezahlt, und die Menschen gaben das Geld sofort aus. Die Löhne stiegen erst nach den Preisen.
 
 **Verlierer und Gewinner.** Sparer und Rentner verloren, weil ihre Mark nichts mehr wert war. Gewinner waren Menschen mit Schulden, denn sie konnten sie mit wertlosem Geld bezahlen. Auch wer Land oder Fabriken besaß, behielt deren Wert.
+
+Um das Wievielfache ein Preis stieg, findest du so: Teile den neuen Preis durch den alten, ziehe nicht ab.
 
 Wie sah solches Geld aus? Das zeigt der Geldschein.
 
@@ -107,7 +109,7 @@ Wie wenig die Mark wert war, zeigt auch der Dollar: Mitte November 1923 kostete 
   - ✓ Die Zahl blieb gleich, aber das Geld kaufte am Ende kaum noch etwas. – Sparer verloren ihr Vermögen, ohne dass jemand es ihnen wegnahm: Der Wert verschwand.
   - ✗ Es verdoppelte sich jede Woche, weil die Zahlen auf den Scheinen immer größer wurden. – Größere Zahlen auf den Scheinen heißen nur: Die Preise steigen noch schneller.
   - ✗ Der Staat zog es ein und gab ihm dafür eine Fabrik. – Niemand nahm ihm das Geld weg; es verlor seinen Wert.
-  - ✗ Es blieb mehr wert, weil Sparbücher von der Inflation ausgenommen waren. – Auch Sparbücher und Kriegsanleihen verloren ihren Wert.
+  - ✗ Es blieb mehr wert, weil Sparbücher von der Inflation ausgenommen waren. – Auch Geld auf dem Sparbuch verlor seinen Wert.
 - Lösung: Die Zahl blieb gleich, aber das Geld kaufte am Ende kaum noch etwas.
 - Erklärung: Wer Geld auf der Bank hatte, verlor. Wer Sachwerte hatte, behielt sie.
 - Link: [../?via=tutor#verlierer](../?via=tutor#verlierer)
@@ -130,6 +132,6 @@ Wie wenig die Mark wert war, zeigt auch der Dollar: Mitte November 1923 kostete 
 
 - Aufgabe: Bring die Kette der Inflation in die richtige Reihenfolge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Staat gibt mehr aus, als er einnimmt, 2. Die Reichsbank druckt mehr Papiergeld, 3. Den Waren steht mehr Geld gegenüber, 4. Die Preise steigen, 5. Ersparnisse verlieren ihren Wert
+- Lösung: 1. Der Staat gibt mehr aus, als er einnimmt, 2. Der Staat lässt mehr Papiergeld drucken, 3. Den Waren steht mehr Geld gegenüber, 4. Die Preise steigen, 5. Ersparnisse verlieren ihren Wert
 - Erklärung: Eine Kette: Aus zu viel Geld folgen höhere Preise und der Verlust der Ersparnisse.
 - Link: [../?via=tutor#kette](../?via=tutor#kette)

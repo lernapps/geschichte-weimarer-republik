@@ -69,7 +69,7 @@ Who decides in a council system and who in a parliament?:
 - People outside factories and barracks are barely represented | All eligible voters have one vote
 - Voters can recall delegates at any time | Members stay in office until the next election
 
-**The councils choose an election.** In December 1918 the councils from all over Germany met at the National Congress of Councils. Most of them were close to the SPD and wanted the whole people to decide. So they voted by a large majority to have a **National Assembly** elected. Ebert wanted this too, so that an elected government could soon restore order. The election was held on 19 January 1919.
+**The councils choose an election.** In December 1918 the councils from all over Germany met at the National Congress of Councils. Most of them were close to the SPD and wanted the whole people to decide. So they voted by a large majority to have a **National Assembly** elected. Ebert wanted this too, so that an elected government could soon restore order. The election was held on 19 January 1919. From February the National Assembly met in the town of Weimar.
 
 **Part of the left rises up.** Parts of the radical left, among them the Spartacus League, wanted power to stay with the councils. When the government dismissed the left-wing police chief of Berlin in January, there were protests and then an uprising.
 
@@ -93,7 +93,7 @@ Who decides in a council system and who in a parliament?:
 
 - Task: In the winter of 1918/19 groups in Berlin argued about the new order. Match each group to its aim.
 - Answer format: match each item on the left with one on the right
-- Solution: Ebert and the majority of the SPD – Quickly elect a parliament to create order; The Spartacus League – Give power to the councils and rebuild the economy; The majority in the National Congress of Councils – Hand over their own power to a National Assembly
+- Solution: Ebert and the majority of the SPD – Quickly elect a parliament to create order; The Spartacus League – Leave power with the councils; The majority in the National Congress of Councils – Hand over their own power to a National Assembly
 - Explanation: The majority of the councils wanted a parliament themselves. So it came about through a decision, not through force.
 - Link: [../?via=tutor#gruppen-ziele](../?via=tutor#gruppen-ziele)
 

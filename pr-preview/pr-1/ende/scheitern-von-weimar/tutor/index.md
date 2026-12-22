@@ -81,9 +81,9 @@ Wer machte das Plakat, für wen und wozu? (Quellenkärtchen: NSDAP-Plakat):
 
 ### Die Fieberkurve: 1933
 
-Wie ernst war die Lage 1933? Die Fieberkurve zeigt die Jahre bis 1932. Schätze den letzten Punkt.
+Wie ernst war die Lage 1933? Schätze in der Übung das Jahr 1933 ein.
 
-Interaktiv: Fieberkurve bis 1932 sehr große Krise. Offen ist 1933, Hitler wird Kanzler.
+Interaktiv: Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise, 1923 sehr große Krise, 1924 angespannt, 1926 stabil, 1929 Krise, 1930 große Krise, 1932 sehr große Krise. Offen ist 1933, Hitler Reichskanzler.
 
 ### Ursachen gewichten
 

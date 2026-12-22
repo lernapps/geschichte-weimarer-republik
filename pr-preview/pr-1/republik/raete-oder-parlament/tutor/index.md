@@ -69,7 +69,7 @@ Wer bestimmt im Rätesystem und wer im Parlament?:
 - Wer nicht in Betrieb oder Kaserne ist, hat kaum eine Vertretung | Alle Wahlberechtigten haben eine Stimme
 - Die Wähler können Delegierte jederzeit abberufen | Abgeordnete bleiben bis zur nächsten Wahl im Amt
 
-**Die Räte entscheiden sich für die Wahl.** Im Dezember 1918 trafen sich die Räte aus ganz Deutschland zum Reichsrätekongress. Die meisten standen der SPD nahe und wollten, dass das ganze Volk entscheidet. Deshalb beschlossen sie mit großer Mehrheit, eine **Nationalversammlung** wählen zu lassen. Ebert wollte das auch, damit bald eine gewählte Regierung für Ordnung sorgen konnte. Die Wahl fand am 19. Januar 1919 statt.
+**Die Räte entscheiden sich für die Wahl.** Im Dezember 1918 trafen sich die Räte aus ganz Deutschland zum Reichsrätekongress. Die meisten standen der SPD nahe und wollten, dass das ganze Volk entscheidet. Deshalb beschlossen sie mit großer Mehrheit, eine **Nationalversammlung** wählen zu lassen. Ebert wollte das auch, damit bald eine gewählte Regierung für Ordnung sorgen konnte. Die Wahl fand am 19. Januar 1919 statt. Ab Februar tagte die Nationalversammlung in der Stadt Weimar.
 
 **Ein Teil der Linken erhebt sich.** Teile der radikalen Linken, darunter der Spartakusbund, wollten die Macht bei den Räten sehen. Als die Regierung im Januar den linken Berliner Polizeipräsidenten absetzte, kam es zu Protesten und dann zu einem Aufstand.
 
@@ -93,7 +93,7 @@ Wer bestimmt im Rätesystem und wer im Parlament?:
 
 - Aufgabe: Im Winter 1918/19 stritten Gruppen in Berlin über die neue Ordnung. Ordne jeder Gruppe ihr Ziel zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ebert und die Mehrheit der SPD – Schnell ein Parlament wählen, um Ordnung zu schaffen; Der Spartakusbund – Die Macht den Räten geben und die Wirtschaft umbauen; Die Mehrheit im Reichsrätekongress – Die eigene Macht an eine Nationalversammlung abgeben
+- Lösung: Ebert und die Mehrheit der SPD – Schnell ein Parlament wählen, um Ordnung zu schaffen; Der Spartakusbund – Die Macht bei den Räten lassen; Die Mehrheit im Reichsrätekongress – Die eigene Macht an eine Nationalversammlung abgeben
 - Erklärung: Die Mehrheit der Räte wollte selbst ein Parlament. Es setzte sich also durch einen Beschluss durch, nicht durch Gewalt.
 - Link: [../?via=tutor#gruppen-ziele](../?via=tutor#gruppen-ziele)
 

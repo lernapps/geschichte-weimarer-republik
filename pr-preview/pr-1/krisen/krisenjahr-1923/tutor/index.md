@@ -49,9 +49,9 @@ Ruhrbesetzung, Inflation, Aufstände und Hitlerputsch in einem Jahr, und wie die
 
 Am Ende dieser Seite kannst du die Krisen des Jahres 1923 beschreiben, zum Beispiel die Ruhrbesetzung und den Hitlerputsch. Du kennst die Inflation und die Feinde der Republik von den Seiten davor.
 
-Wo liegt das Jahr 1923? Das zeigt der Zeitstrahl.
+Finde im Zeitstrahl: Was geschah drei Jahre vor dem Krisenjahr?
 
-Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1920 bis 1929. Eingetragen: 1920 Kapp-Putsch, 1923 Krisenjahr, 1924 Dawes-Plan.
+Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1920 bis 1929. Eingetragen: 1920 Kapp-Putsch, 1923 Krisenjahr.
 
 ### Viele Krisen in einem Jahr
 
@@ -63,7 +63,7 @@ Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1920 bis 1929. Eingetragen:
 
 **Aufstände.** Die Kommunisten hofften, dass die Not ihnen Anhänger bringt. Im Oktober scheiterte ihr Aufstand in Hamburg. In Sachsen und Thüringen regierten sie mit. Die Reichsregierung fürchtete auch dort einen Aufstand und schickte die Reichswehr.
 
-**Hitlerputsch.** Auch Adolf Hitler, der Anführer der Nationalsozialisten, wollte die Empörung nutzen. Am 8. und 9. November 1923 versuchte er, in München die Macht an sich zu reißen und die Regierung zu stürzen. Die Polizei stoppte den Zug seiner Anhänger vor der Feldherrnhalle mit Schüssen. Hitler wurde zu fünf Jahren Festungshaft verurteilt, kam aber nach etwa neun Monaten frei.
+**Hitlerputsch.** Auch Adolf Hitler, der Anführer der Nationalsozialisten, wollte die Empörung nutzen. Am 8. und 9. November 1923 versuchte er, in München die Macht an sich zu reißen und die Regierung zu stürzen. Reichswehr und Polizei stellten sich gegen den Putsch, und die meisten Menschen machten nicht mit. Die Polizei stoppte den Zug seiner bewaffneten Anhänger vor der Feldherrnhalle mit Schüssen. Hitler wurde zu fünf Jahren Haft verurteilt, kam aber nach etwa neun Monaten frei.
 
 **Rettung.** Die Menschen brauchten wieder Geld, dem sie trauten. Deshalb führte die Regierung im November die Rentenmark ein, abgesichert durch Land und Industrie. Die Inflation endete.
 
@@ -73,7 +73,7 @@ Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1920 bis 1929. Eingetragen:
 
 ### Die Fieberkurve: 1923
 
-Wie ernst war die Lage der Republik? Die Kurve zeigt 1918 bis 1920. Schätze danach das Jahr 1923.
+Wie ernst war die Lage 1923? Schätze in der Übung das Jahr 1923 ein.
 
 Interaktiv: Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise. Offen ist 1923, Krisenjahr.
 
@@ -103,7 +103,7 @@ Interaktiv: Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise. Offen
   - ✓ Der Staat konnte die Löhne nicht mehr zahlen, ohne die Inflation weiter anzutreiben. – Gedrucktes Geld zahlte den Widerstand und zerstörte die Währung.
   - ✗ Frankreich und Belgien zogen ihre Truppen freiwillig ab. – Die Besetzung ging noch bis 1925 weiter.
   - ✗ Die Arbeiter im Ruhrgebiet wollten wieder für die Besatzer arbeiten. – Nicht die Arbeiter beendeten den Widerstand, sondern die Regierung.
-  - ✗ Die Reparationen wurden vom Völkerbund gestrichen. – Die Reparationen blieben; erst der Dawes-Plan 1924 ordnete sie neu.
+  - ✗ Die Siegermächte hatten die Reparationen gestrichen. – Die Reparationen blieben; erst 1924 wurden sie neu geordnet.
 - Lösung: Der Staat konnte die Löhne nicht mehr zahlen, ohne die Inflation weiter anzutreiben.
 - Erklärung: Der Widerstand zeigt, wie Politik, Geld und Besatzung zusammenhingen.
 - Link: [../?via=tutor#widerstand](../?via=tutor#widerstand)

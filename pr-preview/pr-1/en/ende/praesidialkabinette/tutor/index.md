@@ -49,9 +49,9 @@ How from 1930 the government ruled with emergency decrees without the Reichstag.
 
 “Hollowed out” means: the constitution still applied, but the Reichstag had less and less say. At the end of this page you can explain how presidential cabinets and emergency decrees brought this about. You already know Article 48 of the constitution and the hardship of the Great Depression.
 
-When did this happen? The timeline shows the years of the presidential cabinets.
+Find in the timeline: when did Brüning become chancellor, and when Papen?
 
-Interactive: Timeline of modern times with the section 1930 to 1933.
+Interactive: Timeline of modern times with the section 1930 to 1933. Before: 1929 stock crash. Marked: 1930 Brüning, 1932 Papen.
 
 ### The route through Article 48
 
@@ -61,13 +61,15 @@ Interactive: Timeline of modern times with the section 1930 to 1933.
 
 **The new election.** In July 1930 the Reichstag cancelled an emergency decree, as Article 48 allowed. Hindenburg backed Brüning's decree. So he dissolved the Reichstag. In the new election in September 1930 the Nazi Party (NSDAP), Adolf Hitler's party, became the second-strongest party.
 
-**More chancellors.** Brüning wanted to save money and to avoid a new inflation like that of 1923. But his cuts made the hardship worse. Hindenburg now wanted a government further to the right. So he dismissed Brüning in May 1932 and appointed Franz von Papen. Because Papen found little support, Kurt von Schleicher followed in December. The Reichstag hardly mattered any more.
+**More chancellors.** Brüning wanted to save money and to avoid a new inflation like that of 1923. But his cuts made the hardship worse. Hindenburg now wanted a government further to the right. So he dismissed Brüning in May 1932 and in June appointed Franz von Papen. Because Papen found little support, Kurt von Schleicher followed in December and stayed until January 1933. The Reichstag hardly mattered any more.
+
+**Calculating.** To find how many emergency decrees there were for each law, divide the decrees by the laws.
 
 Picture: Black and white portrait of Paul von Hindenburg in uniform with a moustache, one hand on a map. Caption: Paul von Hindenburg as field marshal, about 1917. From 1925 to 1934 he was Reich President.
 
-Who was allowed to do what under the constitution? The diagram shows how the Reich President, the Reichstag and the Reich Chancellor were connected.
+Look in the diagram: what may the Reichstag do against an emergency decree, and what may the head of state, the Reich President, do against the Reichstag?
 
-Interactive: Diagram of the Weimar constitution: the Reich President appoints and dismisses the Chancellor, dissolves the Reichstag and issues emergency decrees under Article 48. The Reichstag can topple the Chancellor and cancel emergency decrees.
+Interactive: Diagram of the Weimar constitution: The voters elect the Reichstag and the Reich President. The Reich President appoints and dismisses the Reich Chancellor and dissolves the Reichstag. The Reichstag can topple the Reich Chancellor. The Reich President issues emergency decrees under Article 48; the Reichstag can cancel them.
 
 > The measures must be cancelled at the request of the Reichstag.
 >
@@ -83,9 +85,9 @@ Who made the rules: the Reichstag with laws or the Reich President with emergenc
 
 ### The fever chart: 1930
 
-How serious was the situation in 1930 compared with earlier years? The fever chart shows how the republic was doing up to 1929. Then estimate the year 1930 yourself.
+How serious was the situation in 1930? Estimate the year 1930 in the practice.
 
-Interactive: Fever chart: up to 1929 crisis. Open is 1930, Brüning.
+Interactive: Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis, 1923 very major crisis, 1924 tense, 1926 stable, 1929 crisis. Open is 1930, Brüning.
 
 ### Practice
 

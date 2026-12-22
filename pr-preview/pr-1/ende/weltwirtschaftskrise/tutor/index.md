@@ -51,9 +51,9 @@ Hinweis: Diese Seite und die nächsten handeln von Not, politischer Gewalt und d
 
 Du weißt schon: Die deutsche Wirtschaft lebte von Krediten aus den USA. Am Ende dieser Seite kannst du erklären, warum deshalb ab 1929 so viele Menschen in Deutschland ihre Arbeit verloren und in Not gerieten. Diese Weltwirtschaftskrise traf viele Länder.
 
-Wann geschah das? Der Zeitstrahl zeigt die Jahre der Krise und das Ende der Republik.
+Finde im Zeitstrahl: Wie viele Jahre liegen zwischen dem Börsenkrach und Hitlers Ernennung zum Reichskanzler?
 
-Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1929 bis 1933.
+Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1929 bis 1933. Davor: 1924 Dawes-Plan. Eingetragen: 1929 Börsenkrach, 1933 Hitler Reichskanzler.
 
 ### Vom Börsenkrach zur Massenarbeitslosigkeit
 
@@ -61,7 +61,9 @@ Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1929 bis 1933.
 
 **Die Firmen.** Ohne dieses Geld konnten deutsche Firmen nicht mehr investieren, und viele gingen pleite. 1932 stellte die Industrie etwa 40 von 100 Waren weniger her als 1929. 1931 kam eine Bankenkrise dazu: Geldgeber zogen Kredite ab, große Firmen gingen pleite, und eine große Bank brach zusammen. Dann holten viele Sparer ihr Geld ab.
 
-**Die Menschen.** Wer weniger verkaufen konnte, entließ Arbeiter. Die Zahl der **Arbeitslosen** stieg von etwa 1,9 Millionen im Jahr 1929 auf etwa 5,6 Millionen im Jahr 1932 (Jahresdurchschnitt). Das war etwa jeder dritte Arbeiter. Die Arbeitslosenversicherung zahlte einige Monate. Danach gab es eine geringere Krisenunterstützung, am Ende oft nur die Fürsorge, eine sehr kleine Hilfe. Anders als 1923 stiegen die Preise nicht: Preise und Löhne sanken.
+**Die Menschen.** Wer weniger verkaufen konnte, entließ Arbeiter. Die Zahl der **Arbeitslosen** stieg von etwa 1,9 Millionen im Jahr 1929 auf etwa 5,6 Millionen im Jahr 1932 (Jahresdurchschnitt). Das war etwa jeder dritte Arbeiter. Die Arbeitslosenversicherung zahlte einige Monate. Danach gab es eine geringere Krisenunterstützung, am Ende oft nur die Fürsorge, eine sehr kleine Hilfe. Anders als 1923 stiegen die Preise nicht: Preise und Löhne sanken. Die Parteien der Republik fanden keine schnelle Hilfe. Deshalb trauten ihnen viele nicht mehr und wählten Parteien, die radikale Hilfe versprachen.
+
+**Rechnen.** Wie viel Mal so groß eine Zahl ist, findest du durch Teilen, nicht durch Abziehen.
 
 **Paul** (Sohn, erfunden) verliert 1931 seine Arbeit in einer Fabrik. Nun steht er stundenlang vor dem Arbeitsamt, weil er dringend wieder Geld verdienen will.
 
@@ -78,9 +80,9 @@ Wie viele Menschen hatten von 1929 bis 1932 keine Arbeit? (Jahresdurchschnitt, S
 
 ### Die Fieberkurve: 1929
 
-Wie ernst war die Lage 1929 im Vergleich zu früher? Die Fieberkurve zeigt, wie es der Republik bis 1926 ging. Schätze danach selbst das Jahr 1929.
+Neu eingetragen ist 1926: Deutschland kam in den Völkerbund. Wie ernst war die Lage 1929? Schätze in der Übung das Jahr 1929 ein.
 
-Interaktiv: Fieberkurve: 1924 angespannt, 1926 stabil. Offen ist 1929, Börsenkrach.
+Interaktiv: Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise, 1923 sehr große Krise, 1924 angespannt, 1926 stabil. Offen ist 1929, Börsenkrach.
 
 ### Übung
 
@@ -117,7 +119,7 @@ Interaktiv: Fieberkurve: 1924 angespannt, 1926 stabil. Offen ist 1929, Börsenkr
 - Aufgabe: Welche Kette erklärt, warum die Krise aus den USA Deutschland so hart traf?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die Reichsbank druckte wieder Geld, und die Inflation von 1923 kehrte zurück. – Die Krise 1929 brachte keine Inflation, sondern sinkende Preise und Arbeitslosigkeit.
+  - ✗ Der Staat druckte wieder Geld, und die Inflation von 1923 kehrte zurück. – Die Krise 1929 brachte keine Inflation, sondern sinkende Preise und Arbeitslosigkeit.
   - ✓ Amerikanische Banken riefen kurzfristige Kredite zurück, deutsche Firmen verloren Geld, und Arbeiter wurden entlassen. – Der Dawes-Plan hatte den Zufluss dieser Kredite ermöglicht.
   - ✗ Die Siegermächte erhöhten die Reparationen, bis Betriebe schließen mussten. – Die Reparationen waren neu geordnet worden und endeten 1932 faktisch.
   - ✗ Die Arbeiter streikten monatelang, und die Betriebe standen still. – Die Arbeiter wurden entlassen, sie streikten nicht.

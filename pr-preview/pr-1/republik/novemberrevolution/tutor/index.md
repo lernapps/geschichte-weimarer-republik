@@ -47,21 +47,23 @@ Wie 1918 das Kaiserreich endete und zwei Politiker zwei Republiken ausriefen. Mi
 
 **Leitfrage: Wie wurde aus dem Kaiserreich in wenigen Tagen eine Republik?**
 
-Im Kaiserreich herrschte ein Kaiser. In einer Republik gibt es keinen Kaiser oder König. Am Ende dieser Seite kannst du beschreiben, wie es 1918 zu diesem Wechsel kam. Die Ausgangslage kennst du schon: Der Krieg war fast verloren, und die Menschen hungerten.
+Eine Republik hat keinen Kaiser. Am Ende kannst du beschreiben, wie es 1918 dazu kam. Du weißt schon: Der Krieg war fast verloren, die Menschen hungerten.
 
-Wann in der Geschichte spielt die Weimarer Republik? Das zeigt der Zeitstrahl.
+Der **Zeitstrahl** zeigt als dunklen Balken die Zeit, um die es geht, darunter vergrößert. Die Liste erklärt die Nummern. Anklicken kannst du nichts. Finde das Jahr der Revolution.
 
 Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1918 bis 1933. Eingetragen: 1918 Revolution, 1919 Verfassung, 1933 Hitler wird Reichskanzler. Davor: 1914 Erster Weltkrieg.
 
 ### Vom Matrosenaufstand zur Republik
 
-**Matrosen verweigern den Befehl.** Ende Oktober 1918 sollte die Kriegsflotte noch einmal auslaufen, obwohl der Krieg verloren war. Die Matrosen wollten nicht in einer sinnlosen Schlacht sterben. Deshalb verweigerten sie in Kiel den Befehl.
+**Matrosen verweigern den Befehl.** Ende Oktober 1918 sollte die Flotte noch einmal auslaufen. Die Matrosen in Kiel wollten nicht sinnlos sterben und weigerten sich.
 
-**Der Aufstand breitet sich aus.** Viele Menschen hatten genug von Krieg und Hunger. Deshalb erfasste der Aufstand in wenigen Tagen viele Städte. Arbeiter und Soldaten bildeten **Räte**, die vor Ort die Macht übernahmen.
+**Der Aufstand breitet sich aus.** Viele hatten genug von Krieg und Hunger. Arbeiter und Soldaten bildeten **Räte**, die vor Ort die Macht übernahmen.
 
-**Der Kaiser verliert sein Amt.** Am 9. November 1918 gab Reichskanzler Max von Baden die **Abdankung** von Kaiser Wilhelm II. bekannt. So wollte er die Menschen beruhigen. Sein Amt übergab er Friedrich Ebert von der SPD, weil diese Arbeiterpartei noch Vertrauen genoss. Der Kaiser hatte keinen Rückhalt mehr und floh in die Niederlande.
+**Der Kaiser fällt.** Am 9. November gab Reichskanzler Max von Baden die **Abdankung** von Kaiser Wilhelm II. bekannt, um die Menschen zu beruhigen. Sein Amt übergab er Friedrich Ebert, weil dessen Arbeiterpartei SPD noch Vertrauen genoss. Der Kaiser floh in die Niederlande.
 
-**Zwei Republiken.** Am selben Nachmittag riefen zwei Politiker zwei verschiedene Republiken aus.
+**Zwei Republiken.** Am selben Tag riefen zwei Politiker Republiken aus. Philipp Scheidemann (SPD) wollte ein gewähltes Parlament, Karl Liebknecht eine sozialistische Republik der Arbeiter und Soldaten.
+
+**Kriegsende.** Am 11. November schloss die neue Regierung einen Waffenstillstand.
 
 - **Waffenstillstand**: Die Vereinbarung, nicht mehr zu kämpfen. Der Friedensvertrag folgt erst später.
 
@@ -80,6 +82,8 @@ Quellenkärtchen Zeitungsseite: Wer machte sie, wann und wozu?:
 - Wann? | 10. November 1918, einen Tag nach der Ausrufung
 - Für wen? | Für Leser in Berlin und ganz Deutschland
 - Warum? | Die Zeitung berichtete über die Revolution und wollte, dass Ruhe und Ordnung einkehren.
+
+Wer sich spät erinnert, kann sich irren oder sich gut darstellen.
 
 > Das Alte und Morsche, die Monarchie, ist zusammengebrochen. Es lebe das Neue. Es lebe die deutsche Republik!
 >
@@ -111,7 +115,7 @@ Quellenkärtchen Liebknecht: Wer sprach, zu wem und wozu?:
 
 ### Die Fieberkurve beginnt
 
-Wie ernst war die Lage der Republik? Das zeigt die **Fieberkurve**, die du über alle Kapitel zeichnest. Sie reicht von „stabil“ bis „sehr große Krise“. Der erste Punkt ist noch offen: das Jahr 1918. Schätze ihn unten ein.
+Die **Fieberkurve** zeigt, wie ernst die Lage war: unten „stabil“, oben „sehr große Krise“. Punkte stehen für Jahre, die Liste erklärt sie. Das Fragezeichen ist offen, seine Höhe sagt nichts. Anklicken kannst du nichts. 1918 schätzt du in der Übung.
 
 Interaktiv: Fieberkurve der Republik mit fünf Stufen von stabil bis sehr große Krise. Noch kein Punkt eingetragen; offen ist 1918, Revolution.
 
@@ -164,10 +168,10 @@ Interaktiv: Fieberkurve der Republik mit fünf Stufen von stabil bis sehr große
 - Aufgabe: Die Fieberkurve hat fünf Stufen von stabil bis sehr große Krise. Wie ernst war die Lage der Republik Ende 1918?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ angespannt: Der Krieg war vorbei, und die Lage beruhigte sich schnell. – Hunger, Räte und bewaffnete Gruppen blieben. Die Lage beruhigte sich nicht schnell.
-  - ✗ Krise: Die Regierung stand fest, und die Verwaltung arbeitete wie vorher. – Wer regieren sollte, war umstritten. Das ist mehr als eine einfache Krise.
-  - ✓ große Krise: Der Kaiser war weg, die Macht umstritten, viele trugen Waffen. – Die Lage war ernst, aber es gab eine Regierung unter Ebert.
-  - ✗ sehr große Krise: Der Staat war zerfallen, und niemand regierte mehr. – Es gab eine Regierung unter Ebert, und die Verwaltung arbeitete weiter.
-- Lösung: große Krise: Der Kaiser war weg, die Macht umstritten, viele trugen Waffen.
+  - ✗ angespannt: Der Krieg war vorbei, und die Lage beruhigte sich schnell. – Hunger und der Streit um die Macht blieben. Die Lage beruhigte sich nicht schnell.
+  - ✗ Krise: Die Regierung stand fest, und niemand stritt um die Macht. – Wer regieren sollte, war umstritten. Das ist mehr als eine einfache Krise.
+  - ✓ große Krise: Der Kaiser war weg, die Macht umstritten, viele hungerten. – Die Lage war ernst, aber es gab eine Regierung unter Ebert.
+  - ✗ sehr große Krise: Der Staat war zerfallen, und niemand regierte mehr. – Es gab eine Regierung unter Ebert.
+- Lösung: große Krise: Der Kaiser war weg, die Macht umstritten, viele hungerten.
 - Erklärung: Die Stufe ist dein Urteil. Begründe es mit dem, was die Seite zeigt.
 - Link: [../?via=tutor#stufe-1918](../?via=tutor#stufe-1918)

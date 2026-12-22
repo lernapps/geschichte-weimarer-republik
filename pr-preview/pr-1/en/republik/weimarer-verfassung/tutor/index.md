@@ -49,9 +49,9 @@ Who decided in the Weimar Republic and where the constitution had weaknesses. Wi
 
 A constitution sets out how a state is built and who may do what. At the end of this page you can explain strengths and weaknesses of the Weimar constitution.
 
-You already know: the National Assembly met in Weimar. Because Berlin was too unsafe, it wrote the constitution there in 1919.
+You already know: the National Assembly met in Weimar because Berlin was too unsafe.
 
-Who elects whom, and who can take power away from whom? The diagram shows it.
+Who elects whom, and who can take power away from whom? The **diagram** shows it. Boxes show groups, offices and orders. Arrows (on wide screens) and the sentences below connect them. “Art.” means article. There is nothing to click.
 
 Interactive: Diagram of the Weimar constitution: The voters elect the Reichstag and the Reich President. The Reich President appoints and dismisses the Reich Chancellor and dissolves the Reichstag. The Reichstag can topple the Reich Chancellor. The Reich President issues emergency decrees under Article 48; the Reichstag can cancel them.
 
@@ -87,7 +87,7 @@ Source card Article 48: who passed it, when and why?:
 
 ### The fever chart: 1919
 
-How serious was the situation in 1919? The fever chart shows a major crisis for 1918. Now the constitution has been passed. Estimate the year 1919 below.
+The fever chart shows 1918 as a major crisis. Now the constitution has been passed. But in 1919 there were still uprisings and hardship, and the Treaty of Versailles was signed. Estimate the year 1919 in the practice.
 
 Interactive: Fever chart: 1918 revolution at level major crisis. Open is 1919, constitution.
 
@@ -109,7 +109,7 @@ Interactive: Fever chart: 1918 revolution at level major crisis. Open is 1919, c
   - ✗ He could only dismiss him if the Reichstag had agreed by a majority. – The constitution demanded no agreement. So the Reich President had a lot of power here.
   - ✗ He could not, because the Reich Chancellor was elected by the people. – The people elected the Reichstag and the Reich President, not the Reich Chancellor.
   - ✓ He could dismiss him and appoint another, even without asking the Reichstag. – Article 53 allowed that. Only the new Reich Chancellor needed the confidence of the Reichstag (Article 54).
-  - ✗ He could only do it with the agreement of the Reichsrat, the representation of the states. – The Reichsrat had no say in this.
+  - ✗ He could only do it if the people had voted on it first. – No vote of the people was needed for this.
 - Solution: He could dismiss him and appoint another, even without asking the Reichstag.
 - Explanation: So the Reich President had a lot of power over the government. That became important later.
 - Link: [../?via=tutor#kanzler](../?via=tutor#kanzler)

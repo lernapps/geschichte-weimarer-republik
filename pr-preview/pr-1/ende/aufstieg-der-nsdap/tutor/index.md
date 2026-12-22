@@ -53,7 +53,7 @@ Am Ende dieser Seite kannst du erklären, warum die NSDAP, die Nationalsozialist
 
 ### Vier Wahlen im Vergleich
 
-Wie viele Menschen wählten die großen Parteien, und wie änderte sich das? Das Balkendiagramm vergleicht vier Reichstagswahlen. BVP und DNVP sind zwei weitere Parteien.
+Das **Balkendiagramm** zeigt je Partei vier Wahlen, von hell (1928) bis dunkel (November 1932), in Prozent der Stimmen. Anklicken kannst du nichts. BVP: Bayerische Volkspartei. DNVP: eine Partei ganz rechts. „Wie viel Mal so groß“ rechnest du durch Teilen.
 
 - **NSDAP**: Die Nationalsozialistische Deutsche Arbeiterpartei, geführt von Adolf Hitler. Sie hetzte gegen Juden und bekämpfte die Demokratie.
 
@@ -67,9 +67,7 @@ Woher kommen die Zahlen, und was kann man damit beweisen? (Quellenkärtchen: Wah
 - Für wen? | Für Regierung, Parteien und Öffentlichkeit
 - Warum? | Sie sollte genau zählen, wie das Volk gewählt hatte.
 
-**Eine kleine Partei.** 1928 bekam die NSDAP nur etwa 2,6 von 100 Stimmen.
-
-**Der Aufstieg.** Im September 1930 waren es 18,3. Im Juli 1932 wurde sie mit 37,3 die stärkste Partei. Im November 1932 verlor sie etwas und kam auf 33,1.
+**Der Aufstieg.** 1928 war die NSDAP klein. Im Juli 1932 war sie die stärkste Partei.
 
 **Keine Mehrheit.** Auch 1932 wählten also fast zwei Drittel eine andere Partei. In freien Wahlen hatte die NSDAP nie eine Mehrheit.
 
@@ -87,9 +85,9 @@ Woher kommen die Zahlen, und was kann man damit beweisen? (Quellenkärtchen: Wah
 
 ### Die Fieberkurve: 1932
 
-Wie ernst war die Lage zur Zeit der Wahlen 1932? Die Fieberkurve zeigt, wie es der Republik bis 1930 ging. Schätze danach selbst den Sommer 1932.
+Wie ernst war die Lage zur Zeit der Wahlen 1932? Schätze in der Übung den Sommer 1932 ein.
 
-Interaktiv: Fieberkurve bis 1930 große Krise. Offen ist 1932, Wahlen 1932.
+Interaktiv: Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise, 1923 sehr große Krise, 1924 angespannt, 1926 stabil, 1929 Krise, 1930 große Krise. Offen ist 1932, Wahlen 1932.
 
 ### Übung
 

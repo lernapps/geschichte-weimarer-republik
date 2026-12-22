@@ -81,7 +81,7 @@ Welche Verträge halfen Deutschland, und wie?:
 
 ### Die Fieberkurve: 1924
 
-Wie ernst war die Lage der Republik? Die Kurve zeigt 1918 bis 1923. Schätze danach 1924, das Jahr des Dawes-Plans.
+Wie ernst war die Lage 1924? Schätze in der Übung das Jahr 1924 ein.
 
 Interaktiv: Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise, 1923 sehr große Krise. Offen ist 1924, Dawes-Plan.
 
@@ -101,7 +101,7 @@ Interaktiv: Fieberkurve: 1918 große Krise, 1919 Krise, 1920 große Krise, 1923 
 
 - Aufgabe: Ordne jeden Vertrag seiner Wirkung zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Der Dawes-Plan – Reparationen nach Wirtschaftskraft, dazu Kredite aus den USA; Die Verträge von Locarno – Anerkennung der Westgrenzen durch Deutschland, Frankreich und Belgien; Die Aufnahme in den Völkerbund – Ein Platz am Tisch der Großmächte
+- Lösung: Der Dawes-Plan – Reparationen nach Wirtschaftskraft, dazu Kredite aus den USA; Die Verträge von Locarno – Anerkennung der Westgrenzen durch Deutschland, Frankreich und Belgien; Die Aufnahme in den Völkerbund – Ein ständiger Sitz im Rat des Völkerbunds
 - Erklärung: Alle drei Schritte machten Deutschland wieder zu einem anerkannten Partner.
 - Link: [../?via=tutor#vertraege](../?via=tutor#vertraege)
 

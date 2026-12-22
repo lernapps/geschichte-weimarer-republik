@@ -47,21 +47,23 @@ How the empire ended in 1918 and two politicians proclaimed two republics. With 
 
 **Key question: How did the empire become a republic within a few days?**
 
-In the empire an emperor ruled. A republic has no emperor or king. At the end of this page you can describe how this change happened in 1918. You already know the starting point: the war was almost lost, and people were starving.
+A republic has no emperor. At the end you can describe how this happened in 1918. You already know: the war was almost lost, and people were starving.
 
-When in history does the Weimar Republic take place? The timeline shows it.
+The **timeline** shows the time this is about as a dark bar, enlarged below. The list explains the numbers. There is nothing to click. Find the year of the revolution.
 
 Interactive: Timeline of modern times with the section 1918 to 1933. Marked: 1918 revolution, 1919 constitution, 1933 Hitler becomes Reich Chancellor. Before: 1914 First World War.
 
 ### From the sailors' revolt to the republic
 
-**Sailors refuse the order.** At the end of October 1918 the war fleet was to sail out once more, although the war was lost. The sailors did not want to die in a pointless battle. That is why they refused the order in Kiel.
+**Sailors refuse the order.** At the end of October 1918 the fleet was to sail out once more. The sailors in Kiel did not want to die for nothing and refused.
 
-**The revolt spreads.** Many people had had enough of war and hunger. So within days the revolt reached many towns. Workers and soldiers formed **councils** that took over power on the spot.
+**The revolt spreads.** Many had had enough of war and hunger. Workers and soldiers formed **councils** that took over power on the spot.
 
-**The emperor loses his office.** On 9 November 1918 Reich Chancellor Max von Baden announced the **abdication** of Emperor Wilhelm II. In this way he wanted to calm people down. He handed his office to Friedrich Ebert of the SPD, because people still trusted this workers' party. The emperor had no support left and fled to the Netherlands.
+**The emperor falls.** On 9 November Reich Chancellor Max von Baden announced the **abdication** of Emperor Wilhelm II to calm people down. He handed his office to Friedrich Ebert, because people still trusted his workers’ party, the SPD. The emperor fled to the Netherlands.
 
-**Two republics.** The same afternoon two politicians proclaimed two different republics.
+**Two republics.** The same day two politicians proclaimed republics. Philipp Scheidemann (SPD) wanted an elected parliament, Karl Liebknecht a socialist republic of workers and soldiers.
+
+**End of the war.** On 11 November the new government agreed an armistice.
 
 - **Armistice**: The agreement to stop fighting. The peace treaty only follows later.
 
@@ -80,6 +82,8 @@ Source card newspaper page: who made it, when and why?:
 - When? | 10 November 1918, a day after the proclamation
 - For whom? | For readers in Berlin and all over Germany
 - Why? | The paper reported on the revolution and wanted calm and order to return.
+
+Someone who remembers late can be wrong or show themselves in a good light.
 
 > The old and rotten thing, the monarchy, has collapsed. Long live the new. Long live the German republic!
 >
@@ -111,7 +115,7 @@ Source card Liebknecht: who spoke, to whom and why?:
 
 ### The fever chart begins
 
-How serious was the republic's situation? The **fever chart** shows this, and you draw it over all chapters. It ranges from “stable” to “very major crisis”. The first point is still open: the year 1918. Estimate it below.
+The **fever chart** shows how serious things were: “stable” at the bottom, “very major crisis” at the top. Points stand for years, and the list explains them. The question mark is open, and its height means nothing. There is nothing to click. You estimate 1918 in the practice.
 
 Interactive: Fever chart of the republic with five levels from stable to very major crisis. No point entered yet; open is 1918, revolution.
 
@@ -164,10 +168,10 @@ Interactive: Fever chart of the republic with five levels from stable to very ma
 - Task: The fever chart has five levels from stable to very major crisis. How serious was the republic's situation at the end of 1918?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ tense: the war was over and the situation calmed quickly. – Hunger, councils and armed groups remained. Things did not calm down quickly.
-  - ✗ crisis: the government stood firm and the administration worked as before. – Who should govern was disputed. That is more than a simple crisis.
-  - ✓ major crisis: the emperor was gone, power was disputed and many carried arms. – The situation was serious, but there was a government under Ebert.
-  - ✗ very major crisis: the state had collapsed and nobody governed any more. – There was a government under Ebert, and the administration kept working.
-- Solution: major crisis: the emperor was gone, power was disputed and many carried arms.
+  - ✗ tense: the war was over and the situation calmed quickly. – Hunger and the dispute about power remained. Things did not calm down quickly.
+  - ✗ crisis: the government stood firm and nobody disputed its power. – Who should govern was disputed. That is more than a simple crisis.
+  - ✓ major crisis: the emperor was gone, power was disputed and many were starving. – The situation was serious, but there was a government under Ebert.
+  - ✗ very major crisis: the state had collapsed and nobody governed any more. – There was a government under Ebert.
+- Solution: major crisis: the emperor was gone, power was disputed and many were starving.
 - Explanation: The level is your judgement. Give reasons from what this page shows.
 - Link: [../?via=tutor#stufe-1918](../?via=tutor#stufe-1918)

@@ -53,7 +53,7 @@ At the end of this page you can explain why the Nazi Party (NSDAP), the National
 
 ### Four elections compared
 
-How many people voted for the large parties, and how did that change? The bar chart compares four Reichstag elections. The BVP and DNVP are two other parties.
+The **bar chart** shows four elections for each party, from light (1928) to dark (November 1932), in per cent of the votes. There is nothing to click. BVP: Bavarian People’s Party. DNVP: a party on the far right. You work out “how many times as large” by dividing.
 
 - **NSDAP**: The National Socialist German Workers' Party, led by Adolf Hitler. It agitated against Jews and fought democracy.
 
@@ -67,9 +67,7 @@ Where do the figures come from, and what can they prove? (source card: election 
 - For whom? | For government, parties and the public
 - Why? | It was meant to count exactly how the people had voted.
 
-**A small party.** In 1928 the Nazi Party got only about 2.6 votes in 100.
-
-**The rise.** In September 1930 it got 18.3. In July 1932 it became the strongest party with 37.3. In November 1932 it lost a little and reached 33.1.
+**The rise.** In 1928 the Nazi Party was small. In July 1932 it was the strongest party.
 
 **No majority.** So even in 1932 almost two thirds voted for another party. The Nazi Party never had a majority in free elections.
 
@@ -87,9 +85,9 @@ Where do the figures come from, and what can they prove? (source card: election 
 
 ### The fever chart: 1932
 
-How serious was the situation at the time of the 1932 elections? The fever chart shows how the republic was doing up to 1930. Then estimate the summer of 1932 yourself.
+How serious was the situation at the time of the 1932 elections? Estimate the summer of 1932 in the practice.
 
-Interactive: Fever chart up to 1930 major crisis. Open is 1932, elections of 1932.
+Interactive: Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis, 1923 very major crisis, 1924 tense, 1926 stable, 1929 crisis, 1930 major crisis. Open is 1932, elections of 1932.
 
 ### Practice
 

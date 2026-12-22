@@ -49,11 +49,11 @@ Who fought the republic from the right and the left: stab-in-the-back myth, Kapp
 
 Note: This page speaks of political murders.
 
-At the end you can explain how the right and the left fought democracy. You know: many rejected the Treaty of Versailles, and the revolution had divided the country.
+At the end you can explain how the right and the left fought democracy.
 
-When did this happen? The timeline shows it.
+Find the year of the Kapp putsch in the timeline.
 
-Interactive: Timeline of modern times with the section 1920 to 1929. Marked: 1920 Kapp putsch, 1923 crisis year, 1924 Dawes Plan.
+Interactive: Timeline of modern times with the section 1920 to 1929. Before: 1919 constitution. Marked: 1920 Kapp putsch, 1923 crisis year.
 
 ### Enemies on the right
 
@@ -105,7 +105,7 @@ In 1924 the KPD promised higher wages, the eight-hour day and bread for children
 
 ### The fever chart: 1920
 
-How serious was the situation in 1920? The chart shows the years before.
+How serious was the situation in 1920?
 
 Interactive: Fever chart: 1918 major crisis, 1919 crisis. Open is 1920, Kapp putsch.
 

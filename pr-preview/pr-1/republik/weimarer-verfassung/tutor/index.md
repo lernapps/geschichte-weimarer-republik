@@ -49,9 +49,9 @@ Wer in der Weimarer Republik bestimmte und wo die Verfassung Schwächen hatte. M
 
 Die Verfassung legt fest, wie ein Staat aufgebaut ist und wer was darf. Am Ende dieser Seite kannst du Stärken und Schwächen der Weimarer Reichsverfassung erklären.
 
-Du weißt schon: Die Nationalversammlung trat in Weimar zusammen. Weil es in Berlin zu unsicher war, schrieb sie dort 1919 die Verfassung.
+Du weißt schon: Die Nationalversammlung tagte in Weimar, weil Berlin zu unsicher war.
 
-Wer wählt wen, und wer kann wem die Macht nehmen? Das zeigt das Schaubild.
+Wer wählt wen, und wer kann wem die Macht nehmen? Das zeigt das **Schaubild**. Kästen zeigen Gruppen, Ämter und Anordnungen. Pfeile (auf breiten Bildschirmen) und Sätze darunter verbinden sie. „Art.“ heißt Artikel. Anklicken kannst du nichts.
 
 Interaktiv: Schaubild der Weimarer Verfassung: Die Wahlberechtigten wählen den Reichstag und den Reichspräsidenten. Der Reichspräsident ernennt und entlässt den Reichskanzler und löst den Reichstag auf. Der Reichstag kann den Reichskanzler stürzen. Der Reichspräsident erlässt Notverordnungen nach Artikel 48; der Reichstag kann sie aufheben.
 
@@ -87,7 +87,7 @@ Quellenkärtchen Artikel 48: Wer beschloss ihn, wann und wozu?:
 
 ### Die Fieberkurve: 1919
 
-Wie ernst war die Lage 1919? Die Fieberkurve zeigt für 1918 eine große Krise. Jetzt ist die Verfassung beschlossen. Schätze unten das Jahr 1919 ein.
+1918 steht in der Fieberkurve als große Krise. Jetzt ist die Verfassung beschlossen. Aber 1919 gab es noch Aufstände und Not, und der Versailler Vertrag wurde unterzeichnet. Schätze in der Übung das Jahr 1919 ein.
 
 Interaktiv: Fieberkurve: 1918 Revolution auf Stufe große Krise. Offen ist 1919, Verfassung.
 
@@ -109,7 +109,7 @@ Interaktiv: Fieberkurve: 1918 Revolution auf Stufe große Krise. Offen ist 1919,
   - ✗ Er durfte ihn nur entlassen, wenn der Reichstag mit Mehrheit zugestimmt hatte. – Die Verfassung verlangte keine Zustimmung. Deshalb hatte der Reichspräsident hier viel Macht.
   - ✗ Er durfte es nicht, denn der Reichskanzler wurde vom Volk gewählt. – Das Volk wählte den Reichstag und den Reichspräsidenten, nicht den Reichskanzler.
   - ✓ Er durfte ihn entlassen und einen anderen ernennen, auch ohne den Reichstag zu fragen. – Artikel 53 erlaubte das. Erst der neue Reichskanzler brauchte das Vertrauen des Reichstags (Artikel 54).
-  - ✗ Er durfte es nur mit Zustimmung des Reichsrats, der Vertretung der Länder. – Der Reichsrat hatte dabei kein Mitspracherecht.
+  - ✗ Er durfte es nur, wenn das Volk vorher darüber abgestimmt hatte. – Eine Abstimmung des Volkes war dafür nicht nötig.
 - Lösung: Er durfte ihn entlassen und einen anderen ernennen, auch ohne den Reichstag zu fragen.
 - Erklärung: Der Reichspräsident hatte also viel Macht über die Regierung. Das wurde später wichtig.
 - Link: [../?via=tutor#kanzler](../?via=tutor#kanzler)

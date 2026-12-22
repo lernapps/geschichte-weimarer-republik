@@ -55,13 +55,15 @@ At the end of this page you can explain what inflation is and how the inflation 
 
 In an **inflation** prices rise and money buys less and less.
 
-**Too much money.** During and after the war the state needed more money than it took in. So it printed new paper money. But there were no more goods than before.
+**Too much money.** During and after the war the state needed more money than it took in. So it printed new paper money. But there were no more goods than before. The reparations were an additional burden on the state.
 
 **The occupation of the Ruhr.** In 1923 things got worse. France and Belgium wanted to force Germany to pay reparations and occupied the Ruhr area. The government did not want to give in and called on people to refuse to work for the occupiers. So that they still got wages, it had even more money printed.
 
-**Daily life.** Prices rose from hour to hour. So wages were paid daily, and people spent the money at once.
+**Daily life.** Prices rose from hour to hour. So wages were paid daily, and people spent the money at once. Wages only rose after prices.
 
 **Losers and winners.** Savers and pensioners lost because their marks were worth nothing any more. People with debts won, because they could pay them off with worthless money. Those who owned land or factories also kept their value.
+
+To find by what factor a price rose, divide the new price by the old one; do not subtract.
 
 What did such money look like? The banknote shows it.
 
@@ -107,7 +109,7 @@ The dollar also shows how little the mark was worth: in mid-November 1923 it cos
   - ✓ The number stayed the same, but in the end the money bought hardly anything. – Savers lost their wealth without anyone taking it: the value vanished.
   - ✗ It doubled every week because the numbers on the notes got ever bigger. – Bigger numbers on the notes only mean that prices rise even faster.
   - ✗ The state took it and gave him a factory for it. – Nobody took his money away; it lost its value.
-  - ✗ It stayed worth more because savings books were exempt from inflation. – Savings books and war bonds lost their value too.
+  - ✗ It stayed worth more because savings books were exempt from inflation. – Money in savings books lost its value too.
 - Solution: The number stayed the same, but in the end the money bought hardly anything.
 - Explanation: Whoever had money in the bank lost. Whoever held real assets kept them.
 - Link: [../?via=tutor#verlierer](../?via=tutor#verlierer)
@@ -130,6 +132,6 @@ The dollar also shows how little the mark was worth: in mid-November 1923 it cos
 
 - Task: Put the chain of inflation in the right order.
 - Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The state spends more than it takes in, 2. The Reichsbank prints more paper money, 3. More money chases the same goods, 4. Prices rise, 5. Savings lose their value
+- Solution: 1. The state spends more than it takes in, 2. The state has more paper money printed, 3. More money chases the same goods, 4. Prices rise, 5. Savings lose their value
 - Explanation: A chain: too much money leads to higher prices and the loss of savings.
 - Link: [../?via=tutor#kette](../?via=tutor#kette)

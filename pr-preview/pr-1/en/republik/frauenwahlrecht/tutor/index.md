@@ -77,7 +77,7 @@ Source card election poster: whom did the party want to win over, and how?:
 
 **Women vote.** From 12 November 1918 women could vote and be elected. Many now wanted to have a say: on 19 January 1919 about 82 out of 100 eligible women voted.
 
-**Women in parliament.** Of the 423 members of the National Assembly, 37 were women. On 19 February 1919 the SPD member Marie Juchacz spoke there as the first woman to speak in parliament. She began with the words “Meine Herren und Damen!” (in English “Ladies and gentlemen!”, but with the gentlemen first).
+**Women in parliament.** Of the 423 members of the National Assembly, 37 were women. You find the share in per cent like this: divide the number of women by the number of all members and multiply by 100. On 19 February 1919 the SPD member Marie Juchacz spoke there as the first woman to speak in parliament. She began with the words “Meine Herren und Damen!” (in English “Ladies and gentlemen!”, but with the gentlemen first).
 
 **Much stayed unequal.** Many people still thought that a woman belonged mainly to her family. Under the Civil Code the husband often had the last word in a marriage. With a court's permission he could even give notice to end his wife's job. Women teachers and civil servants often had to resign when they married. Women also earned less than men.
 

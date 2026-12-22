@@ -49,9 +49,9 @@ Occupation of the Ruhr, inflation, uprisings and the Hitler putsch in one year, 
 
 At the end of this page you can describe the crises of 1923, for example the occupation of the Ruhr and the Hitler putsch. You know the inflation and the enemies of the republic from the pages before.
 
-Where is the year 1923? The timeline shows it.
+Find in the timeline: what happened three years before the crisis year?
 
-Interactive: Timeline of modern times with the section 1920 to 1929. Marked: 1920 Kapp putsch, 1923 crisis year, 1924 Dawes Plan.
+Interactive: Timeline of modern times with the section 1920 to 1929. Marked: 1920 Kapp putsch, 1923 crisis year.
 
 ### Many crises in one year
 
@@ -63,7 +63,7 @@ Interactive: Timeline of modern times with the section 1920 to 1929. Marked: 192
 
 **Uprisings.** The communists hoped that hardship would win them followers. In October their uprising in Hamburg failed. In Saxony and Thuringia they were part of the governments. The Reich government feared an uprising there too and sent the Reichswehr.
 
-**Hitler putsch.** Adolf Hitler, the leader of the National Socialists, also wanted to use the anger. On 8 and 9 November 1923 he tried to seize power in Munich and overthrow the government. The police stopped the march of his followers in front of the Feldherrnhalle with gunfire. Hitler was sentenced to five years in a fortress prison but was released after about nine months.
+**Hitler putsch.** Adolf Hitler, the leader of the National Socialists, also wanted to use the anger. On 8 and 9 November 1923 he tried to seize power in Munich and overthrow the government. The Reichswehr and the police opposed the putsch, and most people did not join in. The police stopped the march of his armed followers in front of the Feldherrnhalle with gunfire. Hitler was sentenced to five years in prison but was released after about nine months.
 
 **Rescue.** People needed money they could trust again. So in November the government introduced the Rentenmark, secured by land and industry. The inflation ended.
 
@@ -73,7 +73,7 @@ Interactive: Timeline of modern times with the section 1920 to 1929. Marked: 192
 
 ### The fever chart: 1923
 
-How serious was the republic's situation? The chart shows 1918 to 1920. Then estimate the year 1923.
+How serious was the situation in 1923? Estimate the year 1923 in the practice.
 
 Interactive: Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis. Open is 1923, crisis year.
 
@@ -103,7 +103,7 @@ Interactive: Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis. Ope
   - ✓ The state could no longer pay the wages without driving inflation further. – Printed money paid for the resistance and destroyed the currency.
   - ✗ France and Belgium withdrew their troops of their own accord. – The occupation went on until 1925.
   - ✗ The workers in the Ruhr wanted to work for the occupiers again. – It was not the workers who ended the resistance but the government.
-  - ✗ The reparations were cancelled by the League of Nations. – The reparations stayed; only the Dawes Plan of 1924 reorganised them.
+  - ✗ The victorious powers had cancelled the reparations. – The reparations stayed; they were only reorganised in 1924.
 - Solution: The state could no longer pay the wages without driving inflation further.
 - Explanation: The resistance shows how politics, money and occupation were linked.
 - Link: [../?via=tutor#widerstand](../?via=tutor#widerstand)

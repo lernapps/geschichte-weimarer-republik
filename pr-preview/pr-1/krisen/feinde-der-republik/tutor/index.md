@@ -51,9 +51,9 @@ Hinweis: Es geht um politische Morde.
 
 Am Ende kannst du erklären, wie Rechte und Linke die Demokratie bekämpften.
 
-Der Zeitstrahl zeigt, wann.
+Finde im Zeitstrahl das Jahr des Kapp-Putschs.
 
-Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1920 bis 1929. Eingetragen: 1920 Kapp-Putsch, 1923 Krisenjahr, 1924 Dawes-Plan.
+Interaktiv: Zeitstrahl der Neuzeit mit dem Abschnitt 1920 bis 1929. Davor: 1919 Verfassung. Eingetragen: 1920 Kapp-Putsch, 1923 Krisenjahr.
 
 ### Feinde von rechts
 
@@ -105,7 +105,7 @@ Die KPD versprach 1924 höhere Löhne, den Achtstundentag und Brot für Kinder (
 
 ### Die Fieberkurve: 1920
 
-Wie ernst war die Lage 1920? Die Kurve zeigt die Jahre davor.
+Wie ernst war die Lage 1920?
 
 Interaktiv: Fieberkurve: 1918 große Krise, 1919 Krise. Offen ist 1920, Kapp-Putsch.
 

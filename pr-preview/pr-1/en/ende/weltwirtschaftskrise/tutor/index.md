@@ -51,9 +51,9 @@ Note: This page and the next ones deal with hardship, political violence and the
 
 You already know: the German economy lived on loans from the USA. At the end of this page you can explain why so many people in Germany therefore lost their jobs and fell into hardship from 1929. This Great Depression hit many countries.
 
-When did this happen? The timeline shows the years of the crisis and the end of the republic.
+Find in the timeline: how many years lie between the stock market crash and Hitler’s appointment as Reich Chancellor?
 
-Interactive: Timeline of modern times with the section 1929 to 1933.
+Interactive: Timeline of modern times with the section 1929 to 1933. Before: 1924 Dawes Plan. Marked: 1929 stock crash, 1933 Hitler Reich Chancellor.
 
 ### From the stock crash to mass unemployment
 
@@ -61,7 +61,9 @@ Interactive: Timeline of modern times with the section 1929 to 1933.
 
 **The firms.** Without this money German firms could no longer invest, and many went bankrupt. In 1932 industry made about 40 in 100 goods less than in 1929. In 1931 a banking crisis followed: lenders withdrew loans, large firms went bankrupt and a big bank collapsed. Then many savers took out their money.
 
-**The people.** Those who could sell less dismissed workers. The number of **unemployed** rose from about 1.9 million in 1929 to about 5.6 million in 1932 (yearly average). That was about one in three workers. Unemployment insurance paid for some months. After that there was a smaller crisis benefit, in the end often only welfare, a very small support. Unlike in 1923, prices did not rise: prices and wages fell.
+**The people.** Those who could sell less dismissed workers. The number of **unemployed** rose from about 1.9 million in 1929 to about 5.6 million in 1932 (yearly average). That was about one in three workers. Unemployment insurance paid for some months. After that there was a smaller crisis benefit, in the end often only welfare, a very small support. Unlike in 1923, prices did not rise: prices and wages fell. The parties of the republic found no quick help. So many no longer trusted them and voted for parties that promised radical help.
+
+**Calculating.** You find how many times as large a number is by dividing, not by subtracting.
 
 **Paul** (son, invented) loses his job in a factory in 1931. Now he stands for hours in front of the employment office, because he urgently wants to earn money again.
 
@@ -78,9 +80,9 @@ How many people had no job from 1929 to 1932? (yearly average, statistics):
 
 ### The fever chart: 1929
 
-How serious was the situation in 1929 compared with earlier years? The fever chart shows how the republic was doing up to 1926. Then estimate the year 1929 yourself.
+Newly entered is 1926: Germany joined the League of Nations. How serious was the situation in 1929? Estimate the year 1929 in the practice.
 
-Interactive: Fever chart: 1924 tense, 1926 stable. Open is 1929, stock crash.
+Interactive: Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis, 1923 very major crisis, 1924 tense, 1926 stable. Open is 1929, stock crash.
 
 ### Practice
 
@@ -117,7 +119,7 @@ Interactive: Fever chart: 1924 tense, 1926 stable. Open is 1929, stock crash.
 - Task: Which chain explains why the crisis from the USA hit Germany so hard?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ The Reichsbank printed money again, and the inflation of 1923 returned. – The crisis of 1929 brought no inflation but falling prices and unemployment.
+  - ✗ The state printed money again, and the inflation of 1923 returned. – The crisis of 1929 brought no inflation but falling prices and unemployment.
   - ✓ American banks called in short-term loans, German firms lost money and workers were laid off. – The Dawes Plan had made the flow of these loans possible.
   - ✗ The victorious powers raised the reparations until firms had to close. – Reparations had been rearranged and in effect ended in 1932.
   - ✗ The workers went on strike for months and the firms stood idle. – Workers were laid off; they did not strike.

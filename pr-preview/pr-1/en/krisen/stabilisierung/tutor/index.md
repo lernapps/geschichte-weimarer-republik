@@ -81,7 +81,7 @@ Which treaties helped Germany, and how?:
 
 ### The fever chart: 1924
 
-How serious was the republic's situation? The chart shows 1918 to 1923. Then estimate 1924, the year of the Dawes Plan.
+How serious was the situation in 1924? Estimate the year 1924 in the practice.
 
 Interactive: Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis, 1923 very major crisis. Open is 1924, Dawes Plan.
 
@@ -101,7 +101,7 @@ Interactive: Fever chart: 1918 major crisis, 1919 crisis, 1920 major crisis, 192
 
 - Task: Match each treaty to its effect.
 - Answer format: match each item on the left with one on the right
-- Solution: The Dawes Plan – Reparations according to economic strength, plus loans from the USA; The Locarno treaties – Recognition of the western borders by Germany, France and Belgium; Admission to the League of Nations – A place at the table of the great powers
+- Solution: The Dawes Plan – Reparations according to economic strength, plus loans from the USA; The Locarno treaties – Recognition of the western borders by Germany, France and Belgium; Admission to the League of Nations – A permanent seat on the Council of the League
 - Explanation: All three steps made Germany a recognised partner again.
 - Link: [../?via=tutor#vertraege](../?via=tutor#vertraege)
 

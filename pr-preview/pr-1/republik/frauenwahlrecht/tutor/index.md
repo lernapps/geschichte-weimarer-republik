@@ -77,7 +77,7 @@ Quellenkärtchen Wahlplakat: Wen wollte die Partei gewinnen, und wie?:
 
 **Frauen wählen.** Seit dem 12. November 1918 durften Frauen wählen und gewählt werden. Viele wollten nun mitbestimmen: Am 19. Januar 1919 gingen etwa 82 von 100 wahlberechtigten Frauen zur Wahl.
 
-**Frauen im Parlament.** Von den 423 Abgeordneten der Nationalversammlung waren 37 Frauen. Am 19. Februar 1919 sprach dort die SPD-Abgeordnete Marie Juchacz als erste Frau im Parlament. Sie begann mit den Worten: „Meine Herren und Damen!“
+**Frauen im Parlament.** Von den 423 Abgeordneten der Nationalversammlung waren 37 Frauen. Den Anteil in Prozent findest du so: Teile die Zahl der Frauen durch die Zahl aller Abgeordneten und nimm das Ergebnis mal 100. Am 19. Februar 1919 sprach dort die SPD-Abgeordnete Marie Juchacz als erste Frau im Parlament. Sie begann mit den Worten: „Meine Herren und Damen!“
 
 **Vieles blieb ungleich.** Viele Menschen fanden weiter, eine Frau gehöre vor allem zur Familie. Nach dem Bürgerlichen Gesetzbuch hatte in der Ehe der Mann oft das letzte Wort. Er konnte sogar mit Erlaubnis eines Gerichts die Arbeitsstelle seiner Frau kündigen. Lehrerinnen und Beamtinnen mussten oft kündigen, wenn sie heirateten. Außerdem verdienten Frauen weniger als Männer.
 
