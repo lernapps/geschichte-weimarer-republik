@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 1
-failedChecks: { app-content-guide: 1, checks-pass: 2 }
+failedChecks: { app-content-guide: 1, checks-pass: 3 }
 ---
 
 # Plan: geschichte-weimarer-republik, first version
